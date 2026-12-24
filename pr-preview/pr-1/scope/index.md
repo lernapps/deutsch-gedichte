@@ -18,6 +18,13 @@ getrennt. Ein Vers ist kein Satz: Ein Satz kann über zwei Verse laufen, und in 
 Die Kinder zählen Verse und Strophen in selbst gebauten Versen und lesen „Die drei Spatzen“ von Christian
 Morgenstern (fünf Strophen mit je zwei Versen, zehn Verse).
 
+### Reime finden
+
+Zwei Wörter reimen sich rein, wenn sie ab dem betonten Vokal gleich klingen (Haus, Maus; singen, klingen). Klingen
+sie nur ähnlich (Haus, Bauch) oder sehen sie nur ähnlich aus (Weg, weg), ist es kein reiner Reim, in der App heißt
+das „fast ein Reim“. Reimbuchstaben: Verse mit gleichem Reim bekommen denselben Buchstaben. Lesegedicht ist
+„Die Ameisen“ von Joachim Ringelnatz (sechs Verse, Reimpaare zwei Ameisen/reisen, Chaussee/weh, weise/Reise).
+
 ## Gehört nicht dazu
 
 - Metrum, Versmaß und Betonung
