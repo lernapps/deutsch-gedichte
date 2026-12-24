@@ -61,11 +61,17 @@ Nach dieser Seite erkennst du, nach welchem Muster sich die Verse einer Strophe 
 Gib jedem Versende einen Buchstaben. Gleicher Klang bekommt denselben Buchstaben. Der erste Klang heißt a,
 der nächste neue b.
 
+- **Paarreim**: Zwei benachbarte Verse reimen sich, a a b b.
+
+- **Kreuzreim**: Die Reime wechseln sich ab, a b a b.
+
+- **Umarmender Reim**: Ein Reimpaar steht zwischen den Versen des anderen, a b b a.
+
 Die drei Reimformen:
-- Reimform | Buchstaben | Merke
-- Paarreim | a a b b | Zwei Nachbarn reimen sich
-- Kreuzreim | a b a b | Die Reime wechseln sich ab
-- umarmender Reim | a b b a | Ein Paar steckt in der Mitte
+- Reimform | Buchstaben
+- Paarreim (Nachbarn reimen sich) | a a b b
+- Kreuzreim (Reime wechseln) | a b a b
+- umarmender Reim (Paar in der Mitte) | a b b a
 
 **Merke: Typischer Fehler**
 

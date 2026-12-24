@@ -45,13 +45,17 @@ Die Form eines Vorbilds erkennen und mit eigenen Wörtern nachbauen.
 
 ### Gleiche Form, neue Wörter
 
-Nach dieser Seite kannst du ein eigenes Gedicht nach einem Vorbild schreiben. Das ist das Vorbild.
+Nach dieser Seite kannst du ein eigenes Gedicht nach einem Vorbild schreiben. Das Vorbild kennst du schon aus „Reime finden“.
 
 Interaktiv: In Hamburg lebten zwei Ameisen, Die wollten nach Australien reisen. Bei Altona auf der Chaussee Da taten ihnen die Beine weh, Und da verzichteten sie weise Dann auf den letzten Teil der Reise.
 
 - Aufgabe `pg-form` (unten)
 
 ### So baust du nach
+
+- **Parallelgedicht**: Ein eigenes Gedicht in der Form eines Vorbilds.
+
+Das Vorbild hat Paarreime. Es erzählt in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben.
 
 **Beispiel: Die Form bleibt, die Wörter ändern sich**
 
@@ -94,7 +98,7 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
 - Aufgabe: Ein neues Gedicht beginnt: „Zwei Kinder aus der Stadt am Rhein, die wollten einmal Forscher sein.“ Welche zwei Verse gehen so weiter wie das Vorbild?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Schon bald, da kamen beide an / und badeten im Ozean. – Die Verse reimen sich, aber sie springen ans Ende. Im Vorbild kommt erst ein Problem unterwegs.
+  - ✗ Schon bald, da waren beide dort / und blieben lange an dem Ort. – Die Verse reimen sich, aber sie springen ans Ende. Im Vorbild kommt erst ein Problem unterwegs.
   - ✓ Am Gartenzaun, gleich nebenan, / da fing der Fuß zu brennen an. – Ein naher Ort und das Problem, dazu ein Paarreim. Genauso gehen Vers 3 und 4 des Vorbilds.
   - ✗ Am Gartenzaun, gleich nebenan, / da taten ihnen die Füße weh. – Ort und Problem stimmen, aber die zwei Verse reimen sich nicht.
 - Lösung: Am Gartenzaun, gleich nebenan, / da fing der Fuß zu brennen an.
@@ -109,7 +113,7 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
   - P1 (Inhalt) Mein Gedicht hat sechs Verse wie das Vorbild. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
   - P2 (Inhalt) Immer zwei Nachbarverse reimen sich. Quelle: [/reimformen/reimformen/#regel](../../../reimformen/reimformen/#regel)
   - P3 (Inhalt) Es gibt ein sprachliches Bild. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
-  - P4 (Form) Die Überschrift passt zum Gedicht.
+  - P4 (Inhalt) Die Überschrift passt zum Gedicht. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
 - Musterantwort: Zum Beispiel: **Die Forscher** Zwei Kinder aus der Stadt am Rhein,\ die wollten einmal Forscher sein.\ Sie liefen mutig in den Wald,\ da wurde ihnen ziemlich kalt.\ Sie kehrten um, und das war klug,\ zu Haus war warmer Tee genug.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#pg-eigenes](../?via=tutor#pg-eigenes)

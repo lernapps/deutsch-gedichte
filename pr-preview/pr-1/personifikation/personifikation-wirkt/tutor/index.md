@@ -65,7 +65,7 @@ müde oder fröhlich.
 
 ### Ein Kuss in der Nacht
 
-Markiere in der ersten Strophe von „Mondnacht“, was Himmel und Erde tun, als wären sie Menschen.
+Markiere in der ersten Strophe von „Mondnacht“, was Himmel und Erde tun, als wären sie Menschen. Der Satz mit „als hätt’“ ist ein Vergleich, und darin steckt eine Personifikation, denn der Himmel küsst.
 
 - Aufgabe `pw-markieren` (unten)
 
@@ -110,7 +110,7 @@ Zum Schluss findest du Bilder aller drei Arten in einem Gedicht.
 - Link zu Nummer n: `../?pw-markieren=n&via=tutor#pw-markieren`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Markiere in der ersten Strophe das Wort, mit dem der Himmel wie ein Mensch handelt. Es war, als hätt’ der Himmel Die Erde still geküsst, Dass sie im Blütenschimmer Von ihm nun träumen müsst’. Die Luft ging durch die Felder, Die Ähren wogten sacht, Es rauschten leis die Wälder, So sternklar war die Nacht. Und meine Seele spannte Weit ihre Flügel aus, Flog durch die stillen Lande, Als flöge sie nach Haus. → Lösung: - Z. 2: „geküsst,“
-  - Nr. 2: Markiere in der ersten Strophe das Wort, das sagt, was die Erde wie ein Mensch tun soll. Es war, als hätt’ der Himmel Die Erde still geküsst, Dass sie im Blütenschimmer Von ihm nun träumen müsst’. Die Luft ging durch die Felder, Die Ähren wogten sacht, Es rauschten leis die Wälder, So sternklar war die Nacht. Und meine Seele spannte Weit ihre Flügel aus, Flog durch die stillen Lande, Als flöge sie nach Haus. → Lösung: - Z. 4: „träumen“
+  - Nr. 2: Markiere in der ersten Strophe das Wort, mit dem die Erde etwas tut wie ein Mensch. Es war, als hätt’ der Himmel Die Erde still geküsst, Dass sie im Blütenschimmer Von ihm nun träumen müsst’. Die Luft ging durch die Felder, Die Ähren wogten sacht, Es rauschten leis die Wälder, So sternklar war die Nacht. Und meine Seele spannte Weit ihre Flügel aus, Flog durch die stillen Lande, Als flöge sie nach Haus. → Lösung: - Z. 4: „träumen“
 
 ### Aufgabe pw-kuss
 

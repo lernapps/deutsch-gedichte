@@ -51,6 +51,8 @@ Nach dieser Seite erkennst du, ob ein Satz vergleicht oder ein Bild an die Stell
 
 ### Zwei Arten von Bildern
 
+- **Sprachliches Bild**: Wörter, die etwas wie gemalt zeigen. Vergleich und Metapher sind zwei Arten davon.
+
 - **Vergleich**: Zwei Dinge stehen nebeneinander, verbunden mit „wie“, „als ob“ oder „als“.
 
 - **Metapher**: Das Bild steht ohne Vergleichswort an der Stelle der Sache.
@@ -111,8 +113,8 @@ Suche die Bilder jetzt in vier Versen.
 - Aufgabe: „Und meine Seele spannte weit ihre Flügel aus.“ Welches Bild steckt darin?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Vergleich, denn die Seele ist wie ein Vogel. – Im Satz steht kein „wie“. Der Vogel wird nicht einmal genannt.
-  - ✗ Kein Bild, denn eine Seele hat Flügel. – Eine Seele hat keine Federn. Die Flügel sind ein Bild.
+  - ✗ Ein Vergleich, denn die Seele ist in diesem Vers wie ein kleiner Vogel. – Im Satz steht kein „wie“. Der Vogel wird nicht einmal genannt.
+  - ✗ Kein Bild, denn auch eine Seele hat Flügel, die sie ausbreiten kann. – Eine Seele hat keine Federn. Die Flügel sind ein Bild.
   - ✓ Eine Metapher, denn die Flügel stehen für das Gefühl, leicht zu sein. – Die Seele wird ohne „wie“ zu etwas, das fliegen kann.
 - Lösung: Eine Metapher, denn die Flügel stehen für das Gefühl, leicht zu sein.
 - Erklärung: Kein Vergleichswort, aber ein Bild an der Stelle der Sache. Das ist eine Metapher.
@@ -293,7 +295,8 @@ Suche die Bilder jetzt in vier Versen.
   - Nr. 37: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Oma singt leise ein Schlaflied, 2. Die Wolken sind Kissen aus Watte, 3. Der Hund bellt laut im Hof, 4. Der Ball ist rot und neu. → Lösung: - 2: „Kissen aus Watte“, Metapher
   - Nr. 38: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Hund bellt laut im Hof, 2. Am Abend regnet es stark, 3. Seine Hände sind kalt wie Eis, 4. Oma singt leise ein Schlaflied. → Lösung: - 3: „wie Eis“, Vergleich
   - Nr. 39: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Wolken sind Kissen aus Watte, 2. Mein Vater kocht eine Suppe, 3. Die Katze trinkt ihre Milch, 4. Am Abend regnet es stark. → Lösung: - 1: „Kissen aus Watte“, Metapher
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 40: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Katze trinkt ihre Milch, 2. Am Abend regnet es stark, 3. Oma singt leise ein Schlaflied, 4. Der Mond ist ein Käse am Himmel. → Lösung: - 4: „ein Käse“, Metapher
+- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vm-finden-2
 
@@ -344,5 +347,4 @@ Suche die Bilder jetzt in vier Versen.
   - Nr. 36: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Mond ist rund wie ein Käse, 2. Sie rennt, als hätte sie Flügel, 3. Die Lehrerin lacht über den Witz, 4. Oma singt leise ein Schlaflied. → Lösung: - 1: „wie ein Käse“, Vergleich - 2: „als hätte sie Flügel“, Vergleich
   - Nr. 37: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Ball ist rot und neu, 2. Wie heißt dein neuer Hund? 3. Der Schnee ist eine weiße Decke, 4. Unser Garten ist ein Dschungel. → Lösung: - 3: „eine weiße Decke“, Metapher - 4: „ein Dschungel“, Metapher
   - Nr. 38: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Mein Vater kocht eine Suppe, 2. Vor uns liegt ein Meer aus Blumen, 3. Oma singt leise ein Schlaflied, 4. Der Mond ist rund wie ein Käse. → Lösung: - 2: „ein Meer aus Blumen“, Metapher - 4: „wie ein Käse“, Vergleich
-  - Nr. 39: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Auf der Autobahn steht eine Blechlawine, 2. Der Hund bellt laut im Hof, 3. Mein Vater kocht eine Suppe, 4. Der Mond ist ein Käse am Himmel. → Lösung: - 1: „eine Blechlawine“, Metapher - 4: „ein Käse“, Metapher
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

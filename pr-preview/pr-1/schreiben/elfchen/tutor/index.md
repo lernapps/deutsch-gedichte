@@ -59,6 +59,8 @@ Nach dieser Seite kannst du ein Elfchen prüfen und selbst eines schreiben. Lies
 
 ### Der Bauplan
 
+- **Elfchen**: Ein Gedicht aus elf Wörtern in fünf Versen, mit 1, 2, 3, 4 und 1 Wort.
+
 So baust du ein Elfchen:
 - Vers | Wörter | Inhalt
 - 1 | 1 | eine Farbe oder Eigenschaft
@@ -77,7 +79,7 @@ So baust du ein Elfchen:
 
 - Aufgabe `el-pruefen-2` (unten)
 
-Ein Gedicht entsteht in vier Schritten. Ordne die Karten den Stationen zu.
+Ein Gedicht entsteht in vier Schritten. Ordne die Karten den Stationen zu. Der Adressat ist, wer dein Gedicht lesen soll.
 
 - Aufgabe `el-fahrplan` (unten)
 
@@ -239,7 +241,7 @@ Interaktiv: Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei W
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Mein Elfchen hat 1, 2, 3, 4 und 1 Wort. Quelle: [/schreiben/elfchen/#regel](../../../schreiben/elfchen/#regel)
   - P2 (Inhalt) Es gibt ein sprachliches Bild. Quelle: [/personifikation/personifikation-finden/#regel](../../../personifikation/personifikation-finden/#regel)
-  - P3 (Form) Die Überschrift passt zum Gedicht.
+  - P3 (Inhalt) Die Überschrift passt zum Gedicht. Quelle: [/schreiben/elfchen/#regel](../../../schreiben/elfchen/#regel)
 - Musterantwort: Zum Beispiel: **Die Lampe** Gelb\ die Lampe\ wacht am Bett\ sie hält mich warm\ Nachtfreundin Die Lampe „wacht“ wie ein Mensch: eine Personifikation.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#el-eigenes](../?via=tutor#el-eigenes)
