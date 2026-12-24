@@ -1,0 +1,169 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was ein Bild zeigt
+description: Die Gemeinsamkeit in einem sprachlichen Bild finden und seine Wirkung beschreiben.
+competencies: [vergleich-und-metapher]
+scope: |
+  Ein sprachliches Bild verbindet zwei Dinge, die etwas gemeinsam haben (Form, Farbe, Klang, Gefühl). Diese
+  Gemeinsamkeit hebt das Bild hervor: So wirkt es. Zum Beschreiben: Was wird verglichen? Was haben beide gemeinsam?
+  Was sieht, hört oder fühlt man dadurch genauer? Lesegedicht ist die dritte Strophe von „Mondnacht“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Warum gerade dieses Bild?
+    blocks:
+      - type: text
+        text: Nach dieser Seite kannst du sagen, was ein sprachliches Bild dich sehen oder fühlen lässt.
+      - type: single-choice
+        id: bw-probe
+        text: „Die Katze ist leise wie eine Feder.“ Was haben Katze und Feder hier gemeinsam?
+        options:
+          - text: Beide machen kaum ein Geräusch.
+            correct: true
+            info: Die Feder fällt lautlos, die Katze schleicht lautlos.
+          - text: Beide haben ein weiches Fell.
+            correct: false
+            info: Eine Feder hat kein Fell. Außerdem geht es um „leise“.
+          - text: Beide können hoch fliegen.
+            correct: false
+            info: Katzen fliegen nicht. Lies, was der Satz über die Katze sagt.
+        explanation: Die Gemeinsamkeit ist das, was der Satz hervorhebt.
+  - type: section
+    id: regel
+    title: In drei Schritten
+    blocks:
+      - type: example
+        title: „Der Schnee liegt wie eine Decke auf dem Feld.“
+        blocks:
+          - type: text
+            text: |
+              1. **Was wird verglichen?** Der Schnee und eine Decke.
+              2. **Was haben sie gemeinsam?** Beide bedecken, was darunter liegt.
+              3. **Was wirkt dadurch stärker?** Man sieht, dass der Schnee alles zudeckt und versteckt.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Das Bild macht den Text schöner“ sagt noch nichts. Nenne, was man durch das Bild genauer sieht, hört oder
+              fühlt.
+  - type: section
+    id: beispiel
+    title: Die Bilder markieren
+    blocks:
+      - type: text
+        text: Markiere in „Mondnacht“ erst den Vergleich in der letzten Strophe, dann die Metapher.
+      - type: vue-component
+        id: bw-markieren
+        component: MarkingExercise
+        props:
+          text: { file: mondnacht }
+          credit: { file: mondnacht, as: credit }
+          tasks:
+            - task: Markiere in der letzten Strophe den Vergleich.
+              category: Vergleich
+              share: 0.2
+              passages:
+                - Als flöge sie nach Haus
+            - task: Markiere in der letzten Strophe das Wort, das als Metapher für die Seele steht.
+              category: Metapher
+              share: 0.2
+              passages:
+                - Flügel
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - { quote: Als flöge sie nach Haus }
+          rejected:
+            - seed: 1
+              answer:
+                - { quote: Flog durch die stillen Lande }
+  - type: section
+    id: uebung
+    title: Gemeinsamkeit und Wirkung
+    blocks:
+      - type: vue-component
+        id: bw-gemeinsam
+        component: GedichtWahl
+        props:
+          modus: gemeinsam
+          stufe: 1
+          bilder: { data: bilder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 3 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: vue-component
+        id: bw-wirkung
+        component: GedichtWahl
+        props:
+          modus: wirkung
+          stufe: 2
+          bilder: { data: bilder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: text
+        text: Manchmal musst du ein Bild erst umbauen.
+      - type: vue-component
+        id: bw-umbau
+        component: GedichtWahl
+        props:
+          modus: umbau
+          stufe: 2
+          bilder: { data: bilder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: text
+        text: Zum Schluss findest du die Bilder wieder selbst, mit zwei pro Gedicht.
+      - type: vue-component
+        id: bw-finden
+        component: GedichtRaster
+        props:
+          modus: bild
+          stufe: 3
+          saetze: { data: saetze }
+          arten: [vergleich, metapher]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "bilder":
+                      [
+                        { "vers": 0, "von": 3, "bis": 6, "art": "metapher" },
+                        { "vers": 2, "von": 3, "bis": 6, "art": "vergleich" },
+                      ],
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: { "bilder": [] } }
+      - type: open-task
+        id: bw-eigene
+        task: |
+          Schreib zu etwas in deinem Zimmer einen Vergleich und eine Metapher. Schreib dazu in einem Satz, was man
+          dadurch genauer sieht oder fühlt.
+        points:
+          - { text: "Mein Vergleich hat „wie“, „als ob“ oder „als“.", source: /bilder/vergleich-metapher/#regel }
+          - { text: "Meine Metapher hat kein Vergleichswort.", source: /bilder/vergleich-metapher/#regel }
+          - { text: "Ich nenne, was die beiden gemeinsam haben.", source: /bilder/bilder-wirken/#regel }
+          - { text: "Ich sage, was man dadurch genauer sieht oder fühlt.", source: /bilder/bilder-wirken/#regel }
+        solution: |
+          Zum Beispiel:
+
+          **Vergleich:** Meine Lampe leuchtet wie eine kleine Sonne.
+
+          **Metapher:** Meine Lampe ist eine kleine Sonne auf dem Schreibtisch.
+
+          Beide leuchten warm und hell. So spürt man, wie gemütlich das Licht ist.

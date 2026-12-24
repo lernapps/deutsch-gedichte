@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vergleich und Metapher
+summary: Gedichte malen mit Wörtern. Du findest Vergleiche und Metaphern, wandelst sie um und beschreibst, was sie zeigen.
+pages: [vergleich-metapher, bilder-wirken]
