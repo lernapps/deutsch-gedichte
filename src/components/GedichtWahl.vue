@@ -23,7 +23,7 @@ const props = defineProps<{
   /** 1 leicht bis 3 schwer. */
   stufe: number;
   gruppen?: { id: string; verse: string[]; fast: string[] }[];
-  augen?: { id: string; vers: string; falle: string; rein: string }[];
+  augen?: { id: string; vers: string; falle: string; falle2: string; rein: string }[];
   saetze?: { id: string; art: string; stufe: number; satz: string; grund: string }[];
   bilder?: {
     id: string;

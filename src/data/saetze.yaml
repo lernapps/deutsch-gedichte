@@ -43,9 +43,9 @@
     "id": "x6",
     "art": "vergleich",
     "stufe": 2,
-    "satz": "Der See liegt still, als ob er schliefe",
-    "kern": "als ob er schliefe",
-    "grund": "„als ob“ vergleicht den stillen See mit jemandem, der schläft.",
+    "satz": "Der See liegt still, als ob er aus Glas wäre",
+    "kern": "als ob er aus Glas wäre",
+    "grund": "„als ob“ vergleicht den stillen See mit Glas.",
   }
 - {
     "id": "x7",
@@ -325,7 +325,7 @@
     "stufe": 1,
     "satz": "Der Mond guckt neugierig ins Zimmer",
     "kern": "guckt neugierig",
-    "grund": "Neugierig gucken können nur Lebewesen mit Augen, so wie Menschen.",
+    "grund": "Neugierig gucken ist etwas, das Menschen tun. Der Mond hat keine Augen.",
   }
 - {
     "id": "x42",

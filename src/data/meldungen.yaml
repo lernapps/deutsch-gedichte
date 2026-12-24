@@ -155,3 +155,8 @@
     "text": "Reimprobe: „{a}“ und „{b}“. Klingt das Ende gleich? Wenn nicht, ist hier die Form verlassen.",
   }
 - { "id": "bauplan.verlassen", "text": "Hier verlässt die Länge das Vorbild: Vers {nr}." }
+- {
+    "id": "umbau.anderesBild",
+    "text": "Das ist ein Vergleich, aber mit einem anderen Bild. Behalte das Bild der Metapher.",
+  }
+- { "id": "teilen.strophe", "text": "Hier endet auch die Strophe. Tippe nach „{wort}“ noch einmal." }

@@ -325,7 +325,8 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   }
   if (task.modus === "teilen" && "marken" in answer) {
     const i = task.marken.findIndex((m, j) => j < task.marken.length - 1 && (answer.marken[j] ?? 0) !== m);
-    return i < 0 ? undefined : t("teilen.falsch", { wort: task.woerter[i] ?? "" });
+    const strophe = task.marken[i] === 2 && answer.marken[i] === 1;
+    return i < 0 ? undefined : t(strophe ? "teilen.strophe" : "teilen.falsch", { wort: task.woerter[i] ?? "" });
   }
   if ((task.modus === "reim" || task.modus === "form") && "buchstaben" in answer) {
     const { verse } = task;

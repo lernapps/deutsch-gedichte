@@ -78,7 +78,7 @@ export interface Props {
   modus: Modus;
   stufe: number;
   gruppen?: Gruppe[] | undefined;
-  augen?: { id: string; vers: string; falle: string; rein: string }[] | undefined;
+  augen?: { id: string; vers: string; falle: string; falle2: string; rein: string }[] | undefined;
   saetze?: { id: string; art: string; stufe: number; satz: string; grund: string }[] | undefined;
   bilder?: Bild[] | undefined;
   personifikationen?: Perso[] | undefined;
@@ -145,14 +145,13 @@ function fastreim(props: Props, t: T, next: () => number): Task {
   // Zwei Verse, die nur fast klingen, und höchstens ein ganz fremder: Die Wahl braucht das genaue Hören.
   // Ein Vers mit demselben Reimwort wie ein gezeigter wäre ein gleicher, kein falscher Reim.
   const schon = new Set([vers, gut].map((v) => reimwort(v).toLowerCase()));
-  const andere = (paar ? [einer(g.fast, next)] : mischen(g.fast, next)).filter(
-    (v) => !schon.has(reimwort(v).toLowerCase()),
-  );
-  const fast = paar ? [paar.falle, ...andere] : andere;
+  const fast = paar
+    ? [paar.falle, paar.falle2]
+    : mischen(g.fast, next).filter((v) => !schon.has(reimwort(v).toLowerCase()));
   return aus(
     t("fast.aufgabe"),
     [vers],
-    [{ text: gut, ok: true, grund: "" }, ...fast.map(nein), ...fremd.map(nein)],
+    [{ text: gut, ok: true, grund: "" }, ...fast.map(nein), ...(paar ? [] : fremd).map(nein)],
     next,
   );
 }
@@ -284,7 +283,9 @@ function bildfrage(props: Props, t: T, next: () => number): Task {
     return aus(
       t(vergleich ? "umbauM.aufgabe" : "umbauV.aufgabe"),
       [punkt(vergleich ? b.vergleich : b.metapher)],
-      vierAngebote(punkt(vergleich ? b.metapher : b.vergleich), falsch.map(punkt), () => t("umbau.falsch")),
+      vierAngebote(punkt(vergleich ? b.metapher : b.vergleich), falsch.map(punkt), (x) =>
+        t(x === punkt(b.wieFalsch) ? "umbau.anderesBild" : "umbau.falsch"),
+      ),
       next,
     );
   }
