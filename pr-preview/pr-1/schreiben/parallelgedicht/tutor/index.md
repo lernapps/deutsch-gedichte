@@ -114,10 +114,10 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
 - Aufgabe: Die neuen Forscher sind im Wald, und ihnen ist kalt. Welche zwei Verse passen als Schluss zum Vorbild?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Da kehrten sie beim Abendschein / noch um und ließen Forschen sein. – Die zwei geben auf, wie die Ameisen, und die Verse reimen sich.
+  - ✓ Da kehrten sie beim Abendschein / noch um und ließen alles Forschen sein. – Die zwei geben auf, wie die Ameisen, und die Verse reimen sich.
   - ✗ Sie liefen weiter Stück für Stück / und fanden dort ein großes Glück. – Die Verse reimen sich, aber die Ameisen machen nicht weiter. Sie geben auf.
   - ✗ Da kehrten sie nach Hause um / und saßen lange auf der Bank. – Das Aufgeben stimmt, aber „um“ und „Bank“ reimen sich nicht.
-- Lösung: Da kehrten sie beim Abendschein / noch um und ließen Forschen sein.
+- Lösung: Da kehrten sie beim Abendschein / noch um und ließen alles Forschen sein.
 - Erklärung: Der Schluss braucht das Aufgeben und einen Paarreim.
 - Link: [../?via=tutor#pg-ende](../?via=tutor#pg-ende)
 
