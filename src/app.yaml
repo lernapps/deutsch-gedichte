@@ -6,7 +6,7 @@ intro: |
   Wie ist ein Gedicht gebaut? Hier liegt es als Raster vor dir, wie ein Röntgenbild: Jeder Vers ist eine Zeile, jede
   Strophe ein Block. Du zählst sie, findest die Reime und die Bilder aus Wörtern. Am Ende schreibst du selbst ein Gedicht.
 languages: [de]
-chapters: [verse, reimformen, bilder, personifikation]
+chapters: [verse, reimformen, bilder, personifikation, schreiben]
 sources:
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/

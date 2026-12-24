@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Parallelgedicht
+description: Die Form eines Vorbilds erkennen und mit eigenen Wörtern nachbauen.
+competencies: [gedicht-schreiben]
+scope: |
+  Ein Parallelgedicht übernimmt die Form eines Vorbilds (Versanzahl, ungefähr die Länge der Verse, Reimform) und setzt
+  eigene Wörter ein. Vorbild ist „Die Ameisen“ von Joachim Ringelnatz: sechs Verse in drei Paarreimen (aabbcc), zwei
+  Figuren brechen zu einer weiten Reise auf und geben unterwegs auf. Die App zählt nur, ob Verse dastehen und ungefähr
+  so lang sind wie im Vorbild; Reim, Bild und Überschrift prüft das Kind mit der Checkliste.
+blocks:
+  - type: section
+    id: einstieg
+    title: Gleiche Form, neue Wörter
+    blocks:
+      - type: text
+        text: Nach dieser Seite kannst du ein eigenes Gedicht nach einem Vorbild schreiben. Das ist das Vorbild.
+      - type: vue-component
+        id: pg-lesen
+        component: TextReader
+        props:
+          id: die-ameisen-vorbild
+          name: Die Ameisen von Joachim Ringelnatz
+          numberEvery: 1
+          categories:
+            - { id: reim, name: Reimwort }
+          text: { file: die-ameisen }
+          credit: { file: die-ameisen, as: credit }
+        nojs: { file: die-ameisen }
+      - type: single-choice
+        id: pg-form
+        text: Welche Form hat das Vorbild?
+        options:
+          - text: Sechs Verse, immer zwei Nachbarn reimen sich
+            correct: true
+            info: Ameisen und reisen, Chaussee und weh, weise und Reise.
+          - text: Sechs Verse, die Reime wechseln sich ab
+            correct: false
+            info: Vers 1 und Vers 3 reimen sich nicht.
+          - text: Vier Verse, der erste reimt mit dem letzten
+            correct: false
+            info: Zähle die Verse noch einmal.
+        explanation: Die Form ist dreimal Paarreim, also aabbcc.
+  - type: section
+    id: regel
+    title: So baust du nach
+    blocks:
+      - type: example
+        title: Die Form bleibt, die Wörter ändern sich
+        blocks:
+          - type: text
+            text: |
+              **Vorbild:** In Hamburg lebten zwei Ameisen, / Die wollten nach Australien reisen.
+
+              **Neu:** In Bremen wohnten einmal drei Schnecken, / die wollten die weite Welt entdecken.
+
+              Behalte: wer, wohin, was passiert, und den Reim am Ende der Nachbarverse.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: Wenn die Verse sich nicht mehr reimen, ist die Form verlassen. Lies laut und höre nach.
+  - type: section
+    id: uebung
+    title: Die Form üben
+    blocks:
+      - type: text
+        text: Ergänze zuerst einen Vers im Paarreim, so wie ihn das Vorbild verwendet.
+      - type: vue-component
+        id: pg-reim
+        component: GedichtWahl
+        props:
+          modus: luecke
+          stufe: 1
+          gruppen: { data: reimgruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 1 }
+          rejected:
+            - { seed: 1, answer: 0 }
+  - type: section
+    id: schreiben
+    title: Dein Parallelgedicht
+    blocks:
+      - type: vue-component
+        id: pg-anzeige
+        component: SchreibfahrplanAnzeige
+        props:
+          station: 2
+          planHinweis: "Dein Plan: das leere Raster darunter"
+          auftrag:
+            { anlass: "Für die Gedichtwand im Klassenzimmer", adressat: deine Klasse, schreibform: Gedicht nach Muster }
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Art
+            duBistHier: Du bist hier
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Wörter und Bilder brauche ich?" }
+              - { nr: 3, name: Schreiben, frage: "Wie fülle ich das Raster?" }
+              - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
+          checkliste:
+            - Stimmt die Form des Musters (Versanzahl, Wortzahl oder Reimform)?
+            - Gibt es ein Bild?
+            - Passt die Überschrift?
+        nojs: "Der Schreibfahrplan: Ziel und Adressat, Plan, Schreiben, Überarbeiten."
+      - type: vue-component
+        id: pg-bauplan
+        component: GedichtBauplan
+        props:
+          modus: parallel
+          vorbild:
+            - In Hamburg lebten zwei Ameisen,
+            - Die wollten nach Australien reisen.
+            - Bei Altona auf der Chaussee
+            - Da taten ihnen die Beine weh,
+            - Und da verzichteten sie weise
+            - Dann auf den letzten Teil der Reise.
+          texte: { data: meldungen }
+        nojs: "Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie im Vorbild."
+      - type: open-task
+        id: pg-eigenes
+        task: |
+          Schreib dein Parallelgedicht mit Überschrift auf. Überarbeite es mit der Liste und baue ein Bild ein.
+        points:
+          - { text: "Mein Gedicht hat sechs Verse wie das Vorbild.", source: /schreiben/parallelgedicht/#regel }
+          - { text: "Immer zwei Nachbarverse reimen sich.", source: /reimformen/reimformen/#regel }
+          - { text: "Es gibt ein sprachliches Bild.", source: /bilder/vergleich-metapher/#regel }
+          - { text: "Die Überschrift passt zum Gedicht.", kind: form }
+        solution: |
+          Zum Beispiel:
+
+          **Die Schnecken**
+
+          In Bremen wohnten drei Schnecken,\
+          die wollten die Welt entdecken.\
+          Sie krochen mutig bis zum Tor,\
+          das kam wie ein Gebirge vor.\
+          Da sagten alle drei: Genug,\
+          wir warten auf den nächsten Zug.

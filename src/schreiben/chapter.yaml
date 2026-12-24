@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gedichte schreiben
+summary: Das leere Raster wird dein Bauplan. Du schreibst ein Elfchen und ein Parallelgedicht.
+pages: [elfchen, parallelgedicht]
