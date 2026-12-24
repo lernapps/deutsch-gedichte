@@ -55,7 +55,7 @@ Interaktiv: In Hamburg lebten zwei Ameisen, Die wollten nach Australien reisen. 
 
 - **Parallelgedicht**: Ein eigenes Gedicht in der Form eines Vorbilds.
 
-Das Vorbild hat Paarreime. Es erzählt in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben.
+Eine passende Überschrift nennt, worum es geht, oder macht neugierig. Das Vorbild hat Paarreime. Es erzählt in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben.
 
 **Beispiel: Die Form bleibt, die Wörter ändern sich**
 
@@ -72,6 +72,10 @@ Wenn die Verse sich nicht mehr reimen, ist die Form verlassen. Lies laut und hö
 ### Die Form üben
 
 - Aufgabe `pg-weiter` (unten)
+
+- Aufgabe `pg-ende` (unten)
+
+- Aufgabe `pg-fehler` (unten)
 
 ### Dein Parallelgedicht
 
@@ -105,6 +109,30 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
 - Erklärung: Die Form besteht aus Paarreimen und aus den Schritten Aufbruch, Problem unterwegs, Aufgeben.
 - Link: [../?via=tutor#pg-weiter](../?via=tutor#pg-weiter)
 
+### Aufgabe pg-ende
+
+- Aufgabe: Die neuen Forscher sind im Wald, und ihnen ist kalt. Welche zwei Verse passen als Schluss zum Vorbild?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Da kehrten sie beim Abendschein / noch um und ließen Forschen sein. – Die zwei geben auf, wie die Ameisen, und die Verse reimen sich.
+  - ✗ Sie liefen weiter Stück für Stück / und fanden dort ein großes Glück. – Die Verse reimen sich, aber die Ameisen machen nicht weiter. Sie geben auf.
+  - ✗ Da kehrten sie nach Hause um / und saßen lange auf der Bank. – Das Aufgeben stimmt, aber „um“ und „Bank“ reimen sich nicht.
+- Lösung: Da kehrten sie beim Abendschein / noch um und ließen Forschen sein.
+- Erklärung: Der Schluss braucht das Aufgeben und einen Paarreim.
+- Link: [../?via=tutor#pg-ende](../?via=tutor#pg-ende)
+
+### Aufgabe pg-fehler
+
+- Aufgabe: „Zwei Hunde aus dem Nachbarhaus, / die wollten in die Welt hinaus. / Am Bach, da wurden sie sehr nass / und fanden das nicht schön.“ Wo wird die Form verlassen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ In Vers 1 und 2, sie reimen sich nicht – „Nachbarhaus“ und „hinaus“ reimen sich.
+  - ✗ Bei der Verszahl, das Gedicht ist schon fertig – Es fehlen noch zwei Verse. Gefragt ist aber, was an den vier Versen nicht passt.
+  - ✓ In Vers 3 und 4, sie reimen sich nicht – „nass“ und „schön“ klingen verschieden. Der Paarreim fehlt.
+- Lösung: In Vers 3 und 4, sie reimen sich nicht
+- Erklärung: Prüfe jedes Paar für sich, so findest du die Stelle.
+- Link: [../?via=tutor#pg-fehler](../?via=tutor#pg-fehler)
+
 ### Aufgabe pg-eigenes
 
 - Aufgabe: Schreib dein Parallelgedicht mit Überschrift auf. Überarbeite es mit der Liste und baue ein Bild ein.
@@ -112,8 +140,9 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Mein Gedicht hat sechs Verse wie das Vorbild. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
   - P2 (Inhalt) Immer zwei Nachbarverse reimen sich. Quelle: [/reimformen/reimformen/#regel](../../../reimformen/reimformen/#regel)
-  - P3 (Inhalt) Es gibt ein sprachliches Bild. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
-  - P4 (Inhalt) Die Überschrift passt zum Gedicht. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
+  - P3 (Inhalt) Mein Gedicht geht in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
+  - P4 (Inhalt) Es gibt ein sprachliches Bild. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
+  - P5 (Inhalt) Die Überschrift passt zum Gedicht. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
 - Musterantwort: Zum Beispiel: **Die Forscher** Zwei Kinder aus der Stadt am Rhein,\ die wollten einmal Forscher sein.\ Sie liefen mutig in den Wald,\ da wurde ihnen ziemlich kalt.\ Sie kehrten um, und das war klug,\ zu Haus war warmer Tee genug.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#pg-eigenes](../?via=tutor#pg-eigenes)
