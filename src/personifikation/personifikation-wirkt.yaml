@@ -190,7 +190,8 @@ blocks:
       - type: open-task
         id: pw-deuten
         task: |
-          In „Mondnacht“ hat „der Himmel die Erde still geküsst“. Erkläre, wie die Nacht dadurch wirkt. Sag, welches Wort
+          In „Mondnacht“ heißt es: „Es war, als hätt’ der Himmel / Die Erde still geküsst.“
+          Erkläre, wie die Nacht dadurch wirkt. Sag, welches Wort
           dir das zeigt und wie sich ein Mensch fühlt, dem das geschieht.
         points:
           - { text: Ich nenne das menschliche Tun., source: /personifikation/personifikation-finden/#regel }

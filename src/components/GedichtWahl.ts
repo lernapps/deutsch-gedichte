@@ -135,6 +135,7 @@ function fastreim(props: Props, t: T, next: () => number): Task {
   const paar = props.stufe >= 2 && augen.length > 0 ? einer(augen, next) : undefined;
   const [a, b] = mischen(g.verse, next) as [string, string];
   const vers = paar ? paar.vers : a;
+  const gut = paar ? paar.rein : b;
   const nein = (text: string): Angebot => ({
     text,
     ok: false,
@@ -142,11 +143,16 @@ function fastreim(props: Props, t: T, next: () => number): Task {
   });
   const fremd = rest.slice(0, 1).map((x) => einer(x.verse, next));
   // Zwei Verse, die nur fast klingen, und höchstens ein ganz fremder: Die Wahl braucht das genaue Hören.
-  const fast = paar ? [paar.falle, einer(g.fast, next)] : mischen(g.fast, next).slice(0, 2);
+  // Ein Vers mit demselben Reimwort wie ein gezeigter wäre ein gleicher, kein falscher Reim.
+  const schon = new Set([vers, gut].map((v) => reimwort(v).toLowerCase()));
+  const andere = (paar ? [einer(g.fast, next)] : mischen(g.fast, next)).filter(
+    (v) => !schon.has(reimwort(v).toLowerCase()),
+  );
+  const fast = paar ? [paar.falle, ...andere] : andere;
   return aus(
     t("fast.aufgabe"),
     [vers],
-    [{ text: paar ? paar.rein : b, ok: true, grund: "" }, ...fast.map(nein), ...fremd.map(nein)],
+    [{ text: gut, ok: true, grund: "" }, ...fast.map(nein), ...fremd.map(nein)],
     next,
   );
 }

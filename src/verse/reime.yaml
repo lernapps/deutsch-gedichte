@@ -84,7 +84,7 @@ blocks:
             info: „weise“ reimt sich auf „Reise“.
           - text: Ameisen
             correct: false
-            info: „Ameisen“ steht zu „reisen“.
+            info: „Ameisen“ gehört zu „reisen“, die Enden klingen gleich.
           - text: Altona
             correct: false
             info: „Altona“ steht mitten im Vers und endet auf a.

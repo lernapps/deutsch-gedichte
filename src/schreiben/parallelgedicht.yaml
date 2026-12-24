@@ -86,7 +86,7 @@ blocks:
         id: pg-ende
         text: "Die neuen Forscher sind im Wald, und ihnen ist kalt. Welche zwei Verse passen als Schluss zum Vorbild?"
         options:
-          - text: "Da kehrten sie beim Abendschein / noch um und ließen Forschen sein."
+          - text: "Da kehrten sie beim Abendschein / noch um und ließen alles Forschen sein."
             correct: true
             info: Die zwei geben auf, wie die Ameisen, und die Verse reimen sich.
           - text: "Sie liefen weiter Stück für Stück / und fanden dort ein großes Glück."

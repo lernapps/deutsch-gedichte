@@ -2,13 +2,13 @@
 - {
     "id": "maschine",
     "nuechtern": "Die Waschmaschine brummt",
-    "person": "Die Waschmaschine summt uns in den Schlaf",
+    "person": "Die Waschmaschine summt uns leise ein Lied",
     "vergleich": "Die Waschmaschine brummt wie ein Bär",
     "metapher": "Die Waschmaschine ist ein Bär",
     "sachlich": "Die Waschmaschine brummt sehr laut",
     "mensch": "Der Onkel summt neben der Waschmaschine",
     "wirkung": "sanft",
-    "probe": "jemanden in den Schlaf summen",
+    "probe": "jemandem leise ein Lied summen",
     "stufe": 1,
   }
 - {
@@ -38,13 +38,13 @@
 - {
     "id": "wasser",
     "nuechtern": "Das Wasser schaukelt das Boot",
-    "person": "Der See wiegt das kleine Boot in den Schlaf",
+    "person": "Der See wiegt das kleine Boot behutsam",
     "vergleich": "Der See ist glatt wie Glas",
     "metapher": "Der See ist ein Spiegel",
     "sachlich": "Der See schaukelt das Boot ein wenig",
-    "mensch": "Die Fischerin wiegt ihr Kind im Boot",
+    "mensch": "Die Fischerin wiegt behutsam ihr Kind",
     "wirkung": "sanft",
-    "probe": "ein Kind in den Schlaf wiegen",
+    "probe": "behutsam wiegen",
     "stufe": 1,
   }
 - {
@@ -62,13 +62,13 @@
 - {
     "id": "ast",
     "nuechtern": "Ein Ast steht vor dem Fenster",
-    "person": "Der kahle Ast droht an die Scheibe",
+    "person": "Der kahle Ast klopft drohend an die Scheibe",
     "vergleich": "Der Ast sieht aus wie eine Kralle",
     "metapher": "Der Ast ist eine schwarze Kralle",
     "sachlich": "Der Ast ist lang und kahl",
-    "mensch": "Ein Mann droht vor der Scheibe",
+    "mensch": "Ein Mann klopft drohend an die Scheibe",
     "wirkung": "bedrohlich",
-    "probe": "jemandem drohen",
+    "probe": "drohend klopfen",
     "stufe": 1,
   }
 - {

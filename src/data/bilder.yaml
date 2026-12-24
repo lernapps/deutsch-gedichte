@@ -9,9 +9,9 @@
     "neben": "Neben dem Käse liegt ein Messer",
     "wieFalsch": "Der Mond ist rund wie ein Fußball",
     "sache": "der Mond",
-    "sacheFalsch": ["die Sonne", "eine Lampe", "ein Teller"],
+    "sacheFalsch": ["eine Wolke", "eine Lampe", "ein Teller"],
     "gemeinsam": "Beide sind rund und gelb.",
-    "falsch": ["Beide kann man essen.", "Beide leuchten nachts.", "Beide haben viele kleine Löcher."],
+    "falsch": ["Beide kann man essen.", "Beide leuchten nachts.", "Beide riechen ziemlich stark."],
     "wirkung": "Man sieht genauer, wie rund und gelb er ist.",
     "wirkungFalsch":
       [
@@ -47,7 +47,7 @@
     "vergleich": "Der Schnee liegt wie eine Decke auf dem Feld",
     "metapher": "Der Schnee ist eine Decke auf dem Feld",
     "wie2": "Der Schnee sieht aus wie eine Decke",
-    "meta2": "Auf dem Feld liegt eine weiße Decke aus Schnee",
+    "meta2": "Auf dem Feld liegt eine dicke weiße Decke",
     "steigerung": "Der Schnee ist heute tiefer als gestern",
     "neben": "Auf dem Sofa liegt eine Decke",
     "wieFalsch": "Der Schnee ist wie ein Teller auf dem Feld",
@@ -55,7 +55,7 @@
     "sacheFalsch": ["der Nebel", "das Gras", "der Sand"],
     "gemeinsam": "Beide bedecken, was darunter liegt.",
     "falsch":
-      ["Beide kann man leicht waschen.", "Beide schmelzen schnell in der Sonne.", "Beide sind oft hell und weiß."],
+      ["Beide kann man leicht waschen.", "Beide schmelzen schnell in der Sonne.", "Beide sind aus weicher Wolle."],
     "wirkung": "Man sieht genauer, wie er alles zudeckt.",
     "wirkungFalsch":
       [
@@ -90,12 +90,12 @@
     "vergleich": "Mein Bruder liest so viel wie ein Bücherwurm",
     "metapher": "Mein Bruder ist ein Bücherwurm",
     "wie2": "Mein Bruder frisst Bücher wie ein Wurm",
-    "meta2": "Bei uns wohnt ein Bücherwurm",
+    "meta2": "Mein Zimmer teile ich mit einem Bücherwurm",
     "steigerung": "Mein Bruder ist älter als ich",
     "neben": "Im Garten kriecht ein Wurm",
     "wieFalsch": "Mein Bruder ist wie ein Regenwurm",
     "sache": "mein Bruder",
-    "sacheFalsch": ["mein Hund", "mein Vater", "ein Käfer"],
+    "sacheFalsch": ["mein Hund", "mein Goldfisch", "ein Käfer"],
     "gemeinsam": "Beide stecken tief in Büchern.",
     "falsch": ["Beide graben gern in der Erde.", "Beide gehen morgens zur Schule.", "Beide sind ziemlich dünn."],
     "wirkung": "Man sieht genauer, wie viel er liest.",
@@ -116,9 +116,10 @@
     "neben": "Im Winter rollt eine Lawine ins Tal",
     "wieFalsch": "Die Autos sind wie eine Schneeflocke",
     "sache": "die vielen Autos",
-    "sacheFalsch": ["die vielen Busse", "die vielen Leute", "die vielen Steine"],
+    "sacheFalsch": ["die vielen Dosen", "die vielen Leute", "die vielen Steine"],
     "gemeinsam": "Beide sind eine Masse, die schiebt.",
-    "falsch": ["Beide sind aus lauter Schnee.", "Beide haben jeweils vier große Räder.", "Beide sind ziemlich laut."],
+    "falsch":
+      ["Beide sind aus lauter Schnee.", "Beide haben jeweils vier große Räder.", "Beide sind heute ganz still."],
     "wirkung": "Man sieht genauer, wie dicht sie drängen.",
     "wirkungFalsch":
       [
@@ -132,7 +133,7 @@
     "vergleich": "Die Wiese blüht wie ein buntes Meer",
     "metapher": "Die Wiese ist ein Meer aus Blumen",
     "wie2": "Die Wiese sieht aus wie ein Meer",
-    "meta2": "Vor uns wogt ein Meer aus Blumen",
+    "meta2": "Vor uns wogt ein buntes Meer bis zum Waldrand",
     "steigerung": "Die Wiese ist breiter als der Weg",
     "neben": "Im Sommer fahren wir ans Meer",
     "wieFalsch": "Die Wiese ist wie ein Sandkasten",
@@ -143,7 +144,7 @@
       [
         "Beide sind voller kleiner Fische darin.",
         "Beide duften im Sommer ganz besonders süß.",
-        "Beide bewegen sich, wenn der Wind weht.",
+        "Beide sind voller großer, weißer Segelschiffe.",
       ],
     "wirkung": "Man sieht genauer, wie endlos weit es blüht.",
     "wirkungFalsch":
@@ -163,9 +164,9 @@
     "neben": "Im Flur hängt ein Spiegel",
     "wieFalsch": "Die nasse Straße ist wie ein Teppich",
     "sache": "die nasse Straße",
-    "sacheFalsch": ["das Fenster", "der Teich", "das Dach"],
+    "sacheFalsch": ["das Fenster", "der Zaun", "das Dach"],
     "gemeinsam": "Beide werfen ein Bild zurück.",
-    "falsch": ["Beide hängen an der Wand.", "Auf beiden fahren viele Autos.", "Beide sind ganz hart."],
+    "falsch": ["Beide hängen an der Wand.", "Auf beiden fahren viele Autos.", "Beide sind aus Holz."],
     "wirkung": "Man sieht genauer, wie stark sie glänzt.",
     "wirkungFalsch":
       [
@@ -184,7 +185,7 @@
     "neben": "Vor dem Tor steht ein Wächter",
     "wieFalsch": "Die Laterne ist wie ein Läufer",
     "sache": "die Laterne",
-    "sacheFalsch": ["der Polizist", "der Baum", "die Ampel"],
+    "sacheFalsch": ["der Polizist", "der Baum", "der Zaun"],
     "gemeinsam": "Beide stehen still und passen auf.",
     "falsch": ["Beide tragen eine Uniform.", "Beide gehen die ganze Nacht auf und ab.", "Beide sind ziemlich groß."],
     "wirkung": "Man sieht genauer, wie still sie wacht.",
@@ -207,7 +208,7 @@
     "sache": "ihr Haar",
     "sacheFalsch": ["ihre Kette", "ihr Ring", "ihr Kleid"],
     "gemeinsam": "Beide glänzen hell und gelb.",
-    "falsch": ["Beide kosten sehr viel Geld.", "Beide wachsen jeden Tag.", "Beide kann man schneiden."],
+    "falsch": ["Beide kosten sehr viel Geld.", "Beide wachsen jeden Tag ein Stück.", "Beide riechen nach Shampoo."],
     "wirkung": "Man sieht genauer, wie hell es glänzt.",
     "wirkungFalsch":
       [
@@ -221,12 +222,12 @@
     "vergleich": "Die Klasse ist laut wie ein Bienenstock",
     "metapher": "Die Klasse ist ein Bienenstock",
     "wie2": "In der Klasse klingt es wie in einem Bienenstock",
-    "meta2": "Hier summt ein ganzer Bienenstock",
+    "meta2": "Beim Gruppenarbeiten summt ein Bienenstock",
     "steigerung": "Die Klasse ist lauter als gestern",
     "neben": "Vor der Klasse steht ein Bienenstock",
     "wieFalsch": "Die Klasse ist wie ein Aquarium",
     "sache": "die Klasse",
-    "sacheFalsch": ["der Garten", "der Wald", "die Küche"],
+    "sacheFalsch": ["die Pause", "der Ausflug", "die Küche"],
     "gemeinsam": "Überall summt und wuselt es.",
     "falsch": ["Überall tropft süßer Honig.", "Alle tragen gelbe Streifen.", "Alle sitzen still auf Stühlen."],
     "wirkung": "Man hört genauer, wie alle durcheinander summen.",
@@ -249,7 +250,7 @@
     "sache": "der Rucksack",
     "sacheFalsch": ["die Jacke", "der Pulli", "der Mantel"],
     "gemeinsam": "Beide drücken schwer nach unten.",
-    "falsch": ["Beide sind grau und voller Moos.", "Beide liegen lange im Bach.", "Beide sind außen ziemlich fest."],
+    "falsch": ["Beide sind grau und voller Moos.", "Beide liegen lange im Bach.", "Beide haben lange Reißverschlüsse."],
     "wirkung": "Man spürt genauer, wie schwer er drückt.",
     "wirkungFalsch":
       [
@@ -270,7 +271,7 @@
     "sache": "die Suppe",
     "sacheFalsch": ["der Ofen", "die Kerze", "der Toast"],
     "gemeinsam": "Beide verbrennen einem den Mund.",
-    "falsch": ["Beide geben nachts helles Licht.", "Beide brauchen trockenes Holz.", "Beide wärmen kalte Hände."],
+    "falsch": ["Beide geben nachts helles Licht.", "Beide brauchen trockenes Holz.", "Beide riechen stark nach Rauch."],
     "wirkung": "Man spürt genauer, wie heiß sie ist.",
     "wirkungFalsch":
       [
@@ -291,7 +292,7 @@
     "sache": "die Sterne",
     "sacheFalsch": ["die Fenster", "die Tropfen", "die Lampions"],
     "gemeinsam": "Beide funkeln hell und klar.",
-    "falsch": ["Beide kosten sehr viel Geld.", "Beide stecken an einem Ring.", "Beide sind ganz klein zu sehen."],
+    "falsch": ["Beide kosten sehr viel Geld.", "Beide stecken an einem Ring.", "Beide sind warm wie ein Ofen."],
     "wirkung": "Man sieht genauer, wie hell sie funkeln.",
     "wirkungFalsch":
       [
@@ -312,7 +313,8 @@
     "sache": "die Treppe",
     "sacheFalsch": ["die Leiter", "die Mauer", "die Brücke"],
     "gemeinsam": "Beide sind mühsam hinaufzusteigen.",
-    "falsch": ["Beide haben oben eine Schneedecke.", "Auf beiden weiden viele Kühe.", "Beide bestehen oft aus Stein."],
+    "falsch":
+      ["Beide haben oben eine Schneedecke.", "Auf beiden weiden viele Kühe.", "Beide haben ganz oben ein Gipfelkreuz."],
     "wirkung": "Man sieht genauer, wie mühsam der Aufstieg ist.",
     "wirkungFalsch":
       [
