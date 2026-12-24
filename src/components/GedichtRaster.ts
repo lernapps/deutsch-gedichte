@@ -341,7 +341,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
       if (!deckt(m, v)) return t("bild.ganz", werte);
     }
     const i = task.verse.findIndex((v, j) => v.kern !== undefined && !answer.bilder.some((m) => m.vers === j));
-    if (i >= 0) return t("bild.fehlt", { nr: i + 1 });
+    if (i >= 0) return t(task.arten.includes("personifikation") ? "bild.fehltPerso" : "bild.fehlt", { nr: i + 1 });
     return undefined;
   }
   return undefined;

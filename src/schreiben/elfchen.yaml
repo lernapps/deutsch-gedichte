@@ -16,11 +16,11 @@ blocks:
         text: Nach dieser Seite kannst du ein Elfchen prüfen und selbst eines schreiben. Lies dieses hier.
       - type: quote
         text: |
-          Grün  
-          die Gurke  
-          tanzt im Regen  
-          ich lache mit ihr  
-          Gurkenwalzer
+          Gelb  
+          die Sonne  
+          wärmt den Garten  
+          ich sitze im Gras  
+          Sommertag
         origin: { author: Für diese App geschrieben }
         source: Eigener Text
         licence: CC-BY-4.0
@@ -36,7 +36,7 @@ blocks:
             info: Zusammen sind es elf Wörter. Daher der Name Elfchen.
           - text: 1, 2, 4, 3, 1
             correct: false
-            info: „tanzt im Regen“ sind drei Wörter, „ich lache mit ihr“ sind vier.
+            info: „wärmt den Garten“ sind drei Wörter, „ich sitze im Gras“ sind vier.
         explanation: Ein Elfchen hat fünf Verse mit 1, 2, 3, 4 und 1 Wort.
   - type: section
     id: regel
@@ -55,7 +55,7 @@ blocks:
         title: Typischer Fehler
         blocks:
           - type: text
-            text: „Gurkenwalzer“ ist ein Wort, auch wenn zwei darin stecken. „Ein Walzer“ sind zwei Wörter.
+            text: „Sommertag“ ist ein Wort, auch wenn zwei darin stecken. „Ein Tag“ sind zwei Wörter.
   - type: section
     id: uebung
     title: Elfchen prüfen

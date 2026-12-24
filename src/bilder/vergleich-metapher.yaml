@@ -12,24 +12,24 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: Ein Käse am Himmel
+    title: Eine weiße Decke
     blocks:
       - type: text
         text: Nach dieser Seite erkennst du, ob ein Satz vergleicht oder ein Bild an die Stelle einer Sache setzt.
       - type: single-choice
         id: vm-probe
-        text: „Der Mond ist ein Käse am Himmel.“ Was ist damit gemeint?
+        text: „Der Schnee ist eine weiße Decke.“ Was ist damit gemeint?
         options:
-          - text: Der Mond besteht wirklich aus Käse.
+          - text: Aus dem Schnee wurde Stoff.
             correct: false
             info: Das glaubt niemand. Der Satz malt nur ein Bild.
-          - text: Der Mond sieht rund und gelb aus wie Käse.
+          - text: Der Schnee deckt alles zu, wie ein Tuch.
             correct: true
-            info: Der Käse steht für das Aussehen des Mondes. So ein Bild heißt Metapher.
-          - text: Neben dem Mond liegt ein Käse.
+            info: Die Decke steht dafür, dass alles bedeckt ist. So ein Bild heißt Metapher.
+          - text: Neben dem Schnee liegt eine Decke.
             correct: false
-            info: Es geht nur um eine Sache, den Mond.
-        explanation: Das Bild „Käse“ steht an der Stelle von etwas, das der Mond ist, nämlich rund und gelb.
+            info: Es geht nur um eine Sache, den Schnee.
+        explanation: Das Bild „Decke“ steht an der Stelle von etwas, das der Schnee tut, er deckt alles zu.
   - type: section
     id: regel
     title: Zwei Arten von Bildern

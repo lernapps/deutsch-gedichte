@@ -53,6 +53,10 @@
 - { "id": "bild.markiert", "text": "Markiert: Vers {nr}, „{wort}“ als {art}" }
 - {
     "id": "bild.fehlt",
+    "text": "In Vers {nr} fehlt noch etwas: Prüfe, ob dort etwas verglichen wird oder ein Bild für etwas anderes steht.",
+  }
+- {
+    "id": "bild.fehltPerso",
     "text": "In Vers {nr} fehlt noch etwas: Prüfe, ob dort etwas verglichen wird, für etwas anderes steht oder wie ein Mensch handelt.",
   }
 - { "id": "bild.zuViel", "text": "„{wort}“ in Vers {nr} gehört zu keinem sprachlichen Bild. {grund}" }
@@ -86,7 +90,11 @@
 - { "id": "art.keins", "text": "kein sprachliches Bild" }
 - {
     "id": "art.falsch",
-    "text": "{grund} Probe: Steht ein Vergleichswort da, das etwas vergleicht? Steht ein Bild an der Stelle der Sache? Tut ein Ding etwas, das nur Menschen tun?",
+    "text": "{grund} Probe: Steht ein Vergleichswort da, das etwas vergleicht? Steht ein Bild an der Stelle der Sache?",
+  }
+- {
+    "id": "art.falschPerso",
+    "text": "{grund} Probe: Steht ein Vergleichswort da? Steht ein Bild an der Stelle der Sache? Tut ein Ding etwas, das nur Menschen tun?",
   }
 - { "id": "gemeinsam.aufgabe", "text": "Was haben die beiden in diesem Bild gemeinsam?" }
 - { "id": "gemeinsam.falsch", "text": "Prüfe beide Seiten: Gilt „{wahl}“ für die Sache und auch für das Bild?" }

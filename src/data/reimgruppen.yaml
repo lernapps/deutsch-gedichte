@@ -3,10 +3,10 @@
     "id": "garten",
     "verse":
       [
-        "Die Gurke tanzt im Garten",
-        "Drei Igel spielen Karten",
-        "Die Schnecke will nicht warten",
-        "Ein Floh will gerade starten",
+        "Wir spielen heute im Garten",
+        "Die Kinder spielen Karten",
+        "Mein Bruder will nicht warten",
+        "Das Rennen will gleich starten",
       ],
     "fast": ["Der Koch wäscht zwei Tomaten"],
   }
@@ -15,17 +15,17 @@
     "verse":
       [
         "Der Kater schleicht ums Haus",
-        "Im Keller niest die Maus",
-        "Die Socke will hier raus",
-        "Der Kuchen geht bald aus",
+        "Im Keller piepst die Maus",
+        "Der Hund will nun hinaus",
+        "Das Licht geht langsam aus",
       ],
-    "fast": ["Der Otter putzt den Bauch"],
+    "fast": ["Der Vater reibt den Bauch"],
   }
 - {
     "id": "baum",
     "verse":
       [
-        "Die Eule sitzt im Baum",
+        "Die Amsel singt im Baum",
         "Der Dackel bellt im Traum",
         "Die Wanne ist voll Schaum",
         "Das Sofa braucht viel Raum",
@@ -35,16 +35,16 @@
 - {
     "id": "nacht",
     "verse":
-      ["Der Frosch ruft in der Nacht", "Der dicke Kater lacht", "Die Suppe ist gemacht", "Die Uhr schlägt leise acht"],
+      ["Der Uhu ruft bei Nacht", "Das kleine Mädchen lacht", "Die Suppe ist gemacht", "Die Uhr schlägt leise acht"],
     "fast": ["Der Kater sitzt am Dach"],
   }
 - {
     "id": "hose",
     "verse":
       [
-        "Der Dachs trägt eine Hose",
+        "Der Opa flickt die Hose",
         "Die Tante malt die Rose",
-        "Im Schrank klappert die Dose",
+        "Im Schrank steht eine Dose",
         "Die Schraube sitzt ganz lose",
       ],
     "fast": ["Die Schnecke kriecht durchs Moos"],
@@ -52,19 +52,24 @@
 - {
     "id": "buch",
     "verse":
-      ["Die Tulpe liest ein Buch", "Der Käse trägt ein Tuch", "Das Pony kommt zu Besuch", "Die Hexe übt den Fluch"],
-    "fast": ["Der Dackel meldet einen Bruch"],
+      [
+        "Die Lehrerin liest ein Buch",
+        "Die Mutter trägt ein Tuch",
+        "Die Tante kommt zu Besuch",
+        "Die Hexe übt den Fluch",
+      ],
+    "fast": ["Der Arzt verbindet den Bruch"],
   }
 - {
     "id": "tisch",
     "verse":
       [
-        "Ein Hering deckt den Tisch",
-        "Im Eimer schwimmt ein Fisch",
+        "Der Vater deckt den Tisch",
+        "Im Teich schwimmt ein Fisch",
         "Das Brot ist heute frisch",
         "Der Teig wird zum Gemisch",
       ],
-    "fast": ["Der Igel kehrt den Mist"],
+    "fast": ["Der Bauer fährt den Mist"],
   }
 - {
     "id": "see",
@@ -75,56 +80,52 @@
         "Im Winter fällt der Schnee",
         "Am Waldrand grast ein Reh",
       ],
-    "fast": ["Der Zwerg geht seinen Weg"],
+    "fast": ["Der Wanderer kennt den Weg"],
   }
 - {
     "id": "eis",
     "verse":
       [
-        "Der Pinguin schleckt ein Eis",
-        "Der Hamster kocht sich Reis",
+        "Mein Freund schleckt ein Eis",
+        "Die Köchin kocht den Reis",
         "Der Ofen ist sehr heiß",
         "Die Kinder stehn im Kreis",
       ],
-    "fast": ["Der Clown würfelt eine Eins"],
+    "fast": ["Mein Bruder würfelt eine Eins"],
   }
 - {
     "id": "schuh",
-    "verse": ["Ein Hase sucht den Schuh", "Am Zaun steht eine Kuh", "Die Tür fällt leise zu", "Der Bär will seine Ruh"],
-    "fast": ["Der Esel liest genug"],
+    "verse":
+      ["Der Junge sucht den Schuh", "Am Zaun steht eine Kuh", "Die Tür fällt leise zu", "Die Oma will jetzt Ruh"],
+    "fast": ["Wir haben Brot genug"],
   }
 - {
     "id": "ball",
     "verse":
       [
-        "Der Elefant sucht den Ball",
+        "Der Torwart hält den Ball",
         "Das Fohlen schläft im Stall",
         "Im Hof gibt es einen Knall",
         "Die Blätter liegen überall",
       ],
-    "fast": ["Der Ritter putzt den Stahl"],
+    "fast": ["Der Schmied erhitzt den Stahl"],
   }
 - {
     "id": "hund",
     "verse":
-      [
-        "Im Körbchen liegt der Hund",
-        "Der Frosch hat einen Mund",
-        "Der Regenschirm ist bunt",
-        "Die Torte ist ganz rund",
-      ],
-    "fast": ["Die Tante wäscht den Mond"],
+      ["Im Körbchen liegt der Hund", "Das Baby öffnet den Mund", "Der Regenschirm ist bunt", "Die Torte ist ganz rund"],
+    "fast": ["Am Himmel steht der Mond"],
   }
 - {
     "id": "kanne",
     "verse":
       [
         "Der Tee ist in der Kanne",
-        "Die Ente hockt in der Wanne",
+        "Das Kind sitzt in der Wanne",
         "Ein Specht klopft an die Tanne",
-        "Der Roller hat eine Panne",
+        "Das Auto hat eine Panne",
       ],
-    "fast": ["Der Dachs schwenkt eine Fahne"],
+    "fast": ["Der Fan schwenkt eine Fahne"],
   }
 - {
     "id": "stein",
@@ -133,28 +134,28 @@
         "Die Kröte hockt am Stein",
         "Der Storch hebt nun ein Bein",
         "Im Stroh wühlt ein Schwein",
-        "Die Maus ist viel zu klein",
+        "Die Jacke ist zu klein",
       ],
-    "fast": ["Die Eule zählt bis neun"],
+    "fast": ["Das Kind zählt schon bis neun"],
   }
 - {
     "id": "sonne",
     "verse": ["Die Katze döst in der Sonne", "Der Spatz sitzt auf der Tonne", "Das Bad ist eine Wonne"],
-    "fast": ["Am Himmel leuchtet eine Krone"],
+    "fast": ["Der König trägt eine Krone"],
   }
 - {
     "id": "roller",
     "verse":
       [
-        "Ein Pinguin fährt Roller",
-        "Das Brot wird immer toller",
+        "Der Nachbar fährt Roller",
+        "Das Fest wird immer toller",
         "Der Eimer wird noch voller",
         "Der Kobold kriegt den Koller",
       ],
-    "fast": ["Ein Wolf gräbt einen Stollen"],
+    "fast": ["Der Bergmann gräbt einen Stollen"],
   }
 - {
     "id": "turm",
     "verse": ["Im Apfel wohnt ein Wurm", "Die Fahne weht vom Turm", "Die Möwe liebt den Sturm"],
-    "fast": ["Der Uhu lüftet seinen Schirm"],
+    "fast": ["Der Mann vergisst den Schirm"],
   }

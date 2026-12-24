@@ -16,10 +16,10 @@ blocks:
         text: Nach dieser Seite erkennst du, nach welchem Muster sich die Verse einer Strophe reimen.
       - type: quote
         text: |
-          Ein Fisch trägt einen Hut,  
-          er sitzt auf einem Stein.  
-          Der Hut, der steht ihm gut,  
-          nur ist er viel zu klein.
+          Mein Hund hat einen Ball,  
+          er spielt mit ihm im Garten.  
+          Er holt ihn aus dem Stall,  
+          ich muss nicht lange warten.
         origin: { author: Für diese App geschrieben }
         source: Eigener Text
         licence: CC-BY-4.0
@@ -29,13 +29,13 @@ blocks:
         options:
           - text: Vers 1 mit 2 und Vers 3 mit 4
             correct: false
-            info: „Hut“ und „Stein“ klingen verschieden.
+            info: „Ball“ und „Garten“ klingen verschieden.
           - text: Vers 1 mit 3 und Vers 2 mit 4
             correct: true
-            info: Hut und gut, Stein und klein. Die Reime wechseln sich ab.
+            info: Ball und Stall, Garten und warten. Die Reime wechseln sich ab.
           - text: Vers 1 mit 4 und Vers 2 mit 3
             correct: false
-            info: „Hut“ und „klein“ klingen verschieden.
+            info: „Ball“ und „warten“ klingen verschieden.
         explanation: Die Reime wechseln sich ab. Das nennt man Kreuzreim.
   - type: section
     id: regel

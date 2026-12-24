@@ -51,7 +51,7 @@ blocks:
             text: |
               **Vorbild:** In Hamburg lebten zwei Ameisen, / Die wollten nach Australien reisen.
 
-              **Neu:** In Bremen wohnten einmal drei Schnecken, / die wollten die weite Welt entdecken.
+              **Neu:** Zwei Kinder aus der Stadt am Rhein, / die wollten einmal Forscher sein.
 
               Behalte: wer, wohin, was passiert, und den Reim am Ende der Nachbarverse.
       - type: note
@@ -65,9 +65,9 @@ blocks:
     blocks:
       - type: single-choice
         id: pg-weiter
-        text: "Ein neues Gedicht beginnt: „In Bremen wohnten einmal drei Schnecken, die wollten die weite Welt entdecken.“ Welche zwei Verse gehen so weiter wie das Vorbild?"
+        text: "Ein neues Gedicht beginnt: „Zwei Kinder aus der Stadt am Rhein, die wollten einmal Forscher sein.“ Welche zwei Verse gehen so weiter wie das Vorbild?"
         options:
-          - text: "Schon bald, da kamen alle an / und badeten im Ozean."
+          - text: "Schon bald, da kamen beide an / und badeten im Ozean."
             correct: false
             info: Die Verse reimen sich, aber sie springen ans Ende. Im Vorbild kommt erst ein Problem unterwegs.
           - text: "Am Gartenzaun, gleich nebenan, / da fing der Fuß zu brennen an."
@@ -130,11 +130,11 @@ blocks:
         solution: |
           Zum Beispiel:
 
-          **Die Schnecken**
+          **Die Forscher**
 
-          In Bremen wohnten drei Schnecken,\
-          die wollten die Welt entdecken.\
-          Sie krochen mutig bis zum Tor,\
-          das kam ihnen wie ein Gebirge vor.\
-          Da sagten alle drei: Genug,\
-          wir warten auf den nächsten Zug.
+          Zwei Kinder aus der Stadt am Rhein,\
+          die wollten einmal Forscher sein.\
+          Sie liefen mutig in den Wald,\
+          da wurde ihnen ziemlich kalt.\
+          Sie kehrten um, und das war klug,\
+          zu Haus war warmer Tee genug.

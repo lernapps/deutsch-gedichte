@@ -8,6 +8,10 @@ intro: |
 languages: [de]
 chapters: [verse, reimformen, bilder, personifikation, schreiben]
 sources:
+  - title: Elfchen (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Elfchen
+  - title: Hamburg-Altona (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Hamburg-Altona
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/
   - title: Christian Morgenstern, „Die drei Spatzen“ (Wikisource)

@@ -244,7 +244,11 @@ function art(props: Props, t: T, next: () => number): Task {
   return fest(
     t("art.aufgabe"),
     [punkt(satz.satz)],
-    arten.map((a) => ({ text: t(`art.${a}`), ok: a === soll, grund: t("art.falsch", { grund: satz.grund }) })),
+    arten.map((a) => ({
+      text: t(`art.${a}`),
+      ok: a === soll,
+      grund: t(arten.includes("personifikation") ? "art.falschPerso" : "art.falsch", { grund: satz.grund }),
+    })),
   );
 }
 

@@ -50,6 +50,8 @@ blocks:
             text: |
               „Der Weg“ und „weg“ sehen fast gleich aus. Sprich beide: Beim Weg ist das e lang, bei weg kurz. Das ist
               kein reiner Reim.
+
+              In den Übungen bekommt jedes Versende einen Buchstaben, Verse mit Reim denselben.
   - type: section
     id: beispiel
     title: Zwei Ameisen
@@ -191,7 +193,6 @@ blocks:
                         0,
                         0,
                         0,
-                        0,
                         2,
                       ],
                   },
@@ -241,7 +242,6 @@ blocks:
                         0,
                         0,
                         0,
-                        0,
                         2,
                       ],
                   },
@@ -257,7 +257,7 @@ blocks:
         solution: |
           Zum Beispiel:
 
-          Ein Frosch sitzt auf dem Dach,\
-          er ist seit gestern wach.\
-          Er zählt die Sterne leis\
-          und kühlt den Fuß mit Eis.
+          Ich hole mir ein Eis,\
+          die Sonne brennt so heiß.\
+          Dann lauf ich in das Haus\
+          und ruhe mich dort aus.
