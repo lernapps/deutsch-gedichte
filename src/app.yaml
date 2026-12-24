@@ -17,9 +17,9 @@ sources:
   - title: Heinrich Heine, „Du bist wie eine Blume“ (Wikisource)
     url: https://de.wikisource.org/wiki/Du_bist_wie_eine_Blume
   - title: Joseph von Eichendorff, „Mondnacht“ (Wikisource)
-    url: https://de.wikisource.org/wiki/Mondnacht_(Eichendorff)
+    url: https://de.wikisource.org/wiki/Mondnacht
   - title: Matthias Claudius, „Abendlied“ (Wikisource)
-    url: https://de.wikisource.org/wiki/Abendlied_(Claudius)
+    url: https://de.wikisource.org/wiki/Abendlied_(Matthias_Claudius)
 scope:
   text: |
     Die App erklärt den Bau von Gedichten: Vers und Strophe, reiner Reim, Paarreim, Kreuzreim und umarmender Reim,

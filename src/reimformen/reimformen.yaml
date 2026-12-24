@@ -93,7 +93,7 @@ blocks:
           - text: Vers 2 und Vers 4
             correct: true
             info: „rein“ und „hinein“ klingen ab dem ei gleich.
-        explanation: Nur jeder zweite Vers reimt sich. So eine Strophe ist weder Paarreim noch Kreuzreim.
+        explanation: Nur jeder zweite Vers reimt sich. Keine der drei Formen passt ganz. Manche nennen das einen halben Kreuzreim.
   - type: section
     id: uebung
     title: Form bestimmen
@@ -127,18 +127,18 @@ blocks:
           rejected:
             - { seed: 1, answer: { "buchstaben": ["a", "a", "b", "b"], "form": "kreuz" } }
       - type: text
-        text: Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
+        text: Zum Schluss setzt du nur die Buchstaben. Manche Verse klingen fast gleich, hör genau hin.
       - type: vue-component
-        id: rf-form-3
+        id: rf-buchstaben
         component: GedichtRaster
         props:
-          modus: form
+          modus: reim
           stufe: 3
           gruppen: { data: reimgruppen }
           augen: { data: augenreime }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 1, answer: { "buchstaben": ["a", "b", "a", "b"], "form": "kreuz" } }
+            - { seed: 1, answer: { "buchstaben": ["a", "b", "b", "c"] } }
           rejected:
-            - { seed: 1, answer: { "buchstaben": ["a", "b", "a", "b"], "form": "paar" } }
+            - { seed: 1, answer: { "buchstaben": ["a", "a", "a", "a"] } }

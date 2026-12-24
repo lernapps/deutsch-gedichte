@@ -8,6 +8,7 @@
     "sachlich": "Die Waschmaschine brummt sehr laut",
     "wirkung": "sanft",
     "probe": "singen",
+    "mensch": "Der Onkel singt neben der Waschmaschine",
   }
 - {
     "id": "wind",
@@ -18,6 +19,7 @@
     "sachlich": "Der Wind weht heute stark",
     "wirkung": "sanft",
     "probe": "höflich klopfen",
+    "mensch": "Der Nachbar klopft höflich ans Fenster",
   }
 - {
     "id": "gewitter",
@@ -28,6 +30,7 @@
     "sachlich": "Der Donner ist heute laut",
     "wirkung": "bedrohlich",
     "probe": "schimpfen",
+    "mensch": "Opa schimpft über das Gewitter",
   }
 - {
     "id": "meer",
@@ -38,16 +41,18 @@
     "sachlich": "Die Wellen sind heute hoch",
     "wirkung": "bedrohlich",
     "probe": "gierig greifen",
+    "mensch": "Der Fischer greift rasch nach dem Boot",
   }
 - {
     "id": "baum",
     "nuechtern": "Der Baum hat hängende Zweige",
-    "person": "Der Baum lässt müde die Arme hängen",
+    "person": "Der Baum lässt schlaff die Arme hängen",
     "vergleich": "Die Zweige hängen wie Seile herab",
     "metapher": "Die Zweige sind grüne Seile",
     "sachlich": "Die Zweige sind sehr lang",
     "wirkung": "müde",
-    "probe": "müde die Arme hängen lassen",
+    "probe": "schlaff die Arme hängen lassen",
+    "mensch": "Der Gärtner sägt müde die Zweige ab",
   }
 - {
     "id": "kerze",
@@ -58,6 +63,7 @@
     "sachlich": "Die Kerze ist fast abgebrannt",
     "wirkung": "müde",
     "probe": "gähnen und einnicken",
+    "mensch": "Oma gähnt neben der Kerze und nickt ein",
   }
 - {
     "id": "blume",
@@ -68,6 +74,7 @@
     "sachlich": "Die Blumen blühen rot und gelb",
     "wirkung": "fröhlich",
     "probe": "tanzen und kichern",
+    "mensch": "Die Kinder tanzen und kichern zwischen den Blumen",
   }
 - {
     "id": "bach",
@@ -78,4 +85,5 @@
     "sachlich": "Der Bach fließt sehr schnell",
     "wirkung": "fröhlich",
     "probe": "lachend hüpfen",
+    "mensch": "Ein Mädchen hüpft lachend über die Steine",
   }

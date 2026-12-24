@@ -13,7 +13,7 @@
 - { "id": "zaehlen.offen", "text": "Trag beide Zahlen ein." }
 - {
     "id": "teilen.aufgabe",
-    "text": "Aus diesem Gedicht ist Fließtext geworden. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende).",
+    "text": "Aus diesem Gedicht ist Fließtext geworden: Satzzeichen fehlen, und Verse beginnen klein. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende).",
   }
 - {
     "id": "teilen.falsch",
@@ -55,7 +55,7 @@
     "id": "bild.fehlt",
     "text": "In Vers {nr} fehlt noch etwas: Prüfe, ob dort etwas verglichen wird, für etwas anderes steht oder wie ein Mensch handelt.",
   }
-- { "id": "bild.zuViel", "text": "„{wort}“ in Vers {nr} ist kein sprachliches Bild in deinem Sinn. {grund}" }
+- { "id": "bild.zuViel", "text": "„{wort}“ in Vers {nr} gehört zu keinem sprachlichen Bild. {grund}" }
 - { "id": "bild.art", "text": "„{wort}“ in Vers {nr}: Das Etikett passt nicht. {grund}" }
 - {
     "id": "bild.ganz",
@@ -70,7 +70,7 @@
 - { "id": "luecke.aufgabe", "text": "Die Strophe soll ein {form} werden. Welcher Vers passt in die Lücke?" }
 - {
     "id": "luecke.falsch",
-    "text": "Mit diesem Vers endet Vers {nr} auf „{b}“. Schreib die Buchstaben auf: Welcher Vers muss denselben Buchstaben bekommen wie Vers {nr}, und reimt er sich rein?",
+    "text": "Dann endet Vers {luecke} auf „{b}“. Er soll denselben Buchstaben bekommen wie Vers {nr}. Reimen sich die beiden rein?",
   }
 - { "id": "tausch.aufgabe", "text": "Welche zwei Verse musst du tauschen, damit ein {form} entsteht?" }
 - { "id": "tausch.option", "text": "Vers {a} und Vers {b} tauschen" }
@@ -90,7 +90,7 @@
   }
 - { "id": "gemeinsam.aufgabe", "text": "Was haben die beiden in diesem Bild gemeinsam?" }
 - { "id": "gemeinsam.falsch", "text": "Prüfe beide Seiten: Gilt „{wahl}“ für die Sache und auch für das Bild?" }
-- { "id": "wirkung.aufgabe", "text": "Was sieht oder fühlst du durch das Bild genauer?" }
+- { "id": "wirkung.aufgabe", "text": "Was siehst oder fühlst du durch das Bild genauer?" }
 - { "id": "wirkung.falsch", "text": "Überlege zuerst, was die beiden gemeinsam haben. Genau das hebt das Bild hervor." }
 - { "id": "umbauM.aufgabe", "text": "Mach aus dem Vergleich eine Metapher. Welcher Satz ist es?" }
 - { "id": "umbauV.aufgabe", "text": "Mach aus der Metapher einen Vergleich. Welcher Satz ist es?" }

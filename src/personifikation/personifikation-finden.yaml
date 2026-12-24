@@ -136,7 +136,7 @@ blocks:
           rejected:
             - { seed: 1, answer: 0 }
       - type: text
-        text: Suche die Bilder in einem ganzen Gedicht. Es können alle drei Arten vorkommen.
+        text: Suche die Bilder in vier Versen. Es können alle drei Arten vorkommen.
       - type: vue-component
         id: pf-finden-1
         component: GedichtRaster
@@ -148,7 +148,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 1, answer: { "bilder": [{ "vers": 1, "von": 3, "bis": 5, "art": "metapher" }] } }
+            - { seed: 1, answer: { "bilder": [{ "vers": 1, "von": 4, "bis": 6, "art": "vergleich" }] } }
           rejected:
             - { seed: 1, answer: { "bilder": [] } }
       - type: vue-component
@@ -168,8 +168,8 @@ blocks:
                   {
                     "bilder":
                       [
-                        { "vers": 0, "von": 3, "bis": 4, "art": "metapher" },
-                        { "vers": 1, "von": 2, "bis": 5, "art": "vergleich" },
+                        { "vers": 2, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 3, "von": 4, "bis": 6, "art": "vergleich" },
                       ],
                   },
               }

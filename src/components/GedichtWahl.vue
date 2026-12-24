@@ -36,6 +36,7 @@ const props = defineProps<{
     falsch: string[];
     wirkung: string;
     wirkungFalsch: string[];
+    wieFalsch: string;
   }[];
   personifikationen?: {
     id: string;
@@ -46,6 +47,7 @@ const props = defineProps<{
     sachlich: string;
     wirkung: string;
     probe: string;
+    mensch: string;
   }[];
   elfchen?: {
     id: string;

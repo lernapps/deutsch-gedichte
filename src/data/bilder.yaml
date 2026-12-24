@@ -16,6 +16,7 @@
       ],
     "wie2": "Der Mond sieht aus wie ein Käse",
     "meta2": "Am Himmel hängt ein Käse",
+    "wieFalsch": "Der Mond ist rund wie ein Fußball",
   }
 - {
     "id": "wolke",
@@ -34,6 +35,7 @@
       ],
     "wie2": "Die Wolke sieht aus wie ein Kissen",
     "meta2": "Am Himmel schwebt ein Kissen",
+    "wieFalsch": "Die Wolke ist weich wie ein Stein",
   }
 - {
     "id": "schnee",
@@ -52,6 +54,7 @@
       ],
     "wie2": "Der Schnee sieht aus wie eine Decke",
     "meta2": "Auf dem Feld liegt eine weiße Decke aus Schnee",
+    "wieFalsch": "Der Schnee ist wie ein Teller auf dem Feld",
   }
 - {
     "id": "haende",
@@ -69,7 +72,8 @@
         "Man spürt genauer, wie rau die Hände sind.",
       ],
     "wie2": "Seine Hände fühlen sich an wie Eis",
-    "meta2": "Er hat zwei Eiszapfen an den Armen",
+    "meta2": "Zwei Eiszapfen greifen nach der Tasse",
+    "wieFalsch": "Seine Hände sind warm wie Eis",
   }
 - {
     "id": "bruder",
@@ -88,6 +92,7 @@
       ],
     "wie2": "Mein Bruder frisst Bücher wie ein Wurm",
     "meta2": "Bei uns wohnt ein Bücherwurm",
+    "wieFalsch": "Mein Bruder ist wie ein Regenwurm",
   }
 - {
     "id": "autos",
@@ -106,6 +111,7 @@
       ],
     "wie2": "Der Stau sieht aus wie eine Lawine",
     "meta2": "Durch die Stadt rollt eine Blechlawine",
+    "wieFalsch": "Die Autos sind wie eine Schneeflocke",
   }
 - {
     "id": "blumen",
@@ -124,6 +130,7 @@
       ],
     "wie2": "Die Wiese sieht aus wie ein Meer",
     "meta2": "Vor uns wogt ein Meer aus Blumen",
+    "wieFalsch": "Die Wiese ist wie ein Sandkasten",
   }
 - {
     "id": "strasse",
@@ -142,6 +149,7 @@
       ],
     "wie2": "Die Straße sieht aus wie ein Spiegel",
     "meta2": "Vor dem Haus liegt ein Spiegel aus Regen",
+    "wieFalsch": "Die nasse Straße ist wie ein Teppich",
   }
 - {
     "id": "lampe",
@@ -160,6 +168,7 @@
       ],
     "wie2": "Die Laterne wacht wie ein Polizist",
     "meta2": "An der Ecke hält ein Wächter sein Licht hoch",
+    "wieFalsch": "Die Laterne ist wie ein Läufer",
   }
 - {
     "id": "haar",
@@ -178,4 +187,5 @@
       ],
     "wie2": "Ihr Haar leuchtet wie die Sonne",
     "meta2": "Auf ihrem Kopf liegt pures Gold",
+    "wieFalsch": "Ihr Haar glänzt wie Sand",
   }

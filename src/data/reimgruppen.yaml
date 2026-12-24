@@ -47,12 +47,12 @@
         "Im Schrank klappert die Dose",
         "Die Schraube sitzt ganz lose",
       ],
-    "fast": ["Die Schnecke kriecht im Moose"],
+    "fast": ["Die Schnecke kriecht durchs Moos"],
   }
 - {
     "id": "buch",
     "verse":
-      ["Die Tulpe liest ein Buch", "Der Käse trägt ein Tuch", "Das Pony kommt zu Besuch", "Die Hexe kennt den Spruch"],
+      ["Die Tulpe liest ein Buch", "Der Käse trägt ein Tuch", "Das Pony kommt zu Besuch", "Die Hexe übt den Fluch"],
     "fast": ["Der Dackel meldet einen Bruch"],
   }
 - {
@@ -155,12 +155,6 @@
   }
 - {
     "id": "turm",
-    "verse":
-      [
-        "Im Apfel wohnt ein Wurm",
-        "Die Fahne weht vom Turm",
-        "Die Möwe liebt den Sturm",
-        "Im Gras schläft ein Lindwurm",
-      ],
+    "verse": ["Im Apfel wohnt ein Wurm", "Die Fahne weht vom Turm", "Die Möwe liebt den Sturm"],
     "fast": ["Der Uhu lüftet seinen Schirm"],
   }

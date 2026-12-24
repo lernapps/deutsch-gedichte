@@ -76,18 +76,18 @@ blocks:
         id: vs-spatzen
         text: Welche der ersten vier Strophen der „Drei Spatzen“ besteht aus zwei Sätzen?
         options:
-          - text: In der ersten Strophe
+          - text: Die erste Strophe
             correct: false
             info: Die erste Strophe ist ein einziger Satz über zwei Verse.
-          - text: In der zweiten Strophe
+          - text: Die zweite Strophe
             correct: false
             info: Die zweite Strophe ist ein einziger Satz über zwei Verse.
-          - text: In der dritten Strophe
+          - text: Die dritte Strophe
             correct: false
             info: Die dritte Strophe ist ein einziger Satz über zwei Verse.
-          - text: In der vierten Strophe
+          - text: Die vierte Strophe
             correct: true
-            info: "„Sie rücken zusammen dicht an dicht.“ und „So warm wie der Hans hats niemand nicht.“ sind zwei Sätze."
+            info: "„Sie rücken zusammen dicht an dicht.“ und „So warm wie der Hans hat’s niemand nicht.“ sind zwei Sätze."
         explanation: Sätze enden mit einem Punkt, Verse am Zeilenende. Beides muss nicht zusammenfallen.
   - type: section
     id: uebung
@@ -106,11 +106,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - seed: 1
-              answer: { verse: 6, strophen: 2 }
+            - { seed: 1, answer: { "verse": 8, "strophen": 3 } }
           rejected:
-            - seed: 1
-              answer: { verse: 1, strophen: 1 }
+            - { seed: 1, answer: { "verse": 9, "strophen": 3 } }
       - type: text
         text: Jetzt läuft auch mal ein Satz über zwei Verse. Zähle Zeilen, nicht Sätze.
       - type: vue-component
@@ -124,11 +122,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - seed: 1
-              answer: { verse: 11, strophen: 4 }
+            - { seed: 1, answer: { "verse": 9, "strophen": 3 } }
           rejected:
-            - seed: 1
-              answer: { verse: 1, strophen: 1 }
+            - { seed: 1, answer: { "verse": 10, "strophen": 3 } }
       - type: text
         text: Zum Schluss stehen auch zwei Sätze in einem Vers.
       - type: vue-component
@@ -142,11 +138,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - seed: 1
-              answer: { verse: 9, strophen: 3 }
+            - { seed: 1, answer: { "verse": 12, "strophen": 4 } }
           rejected:
-            - seed: 1
-              answer: { verse: 1, strophen: 1 }
+            - { seed: 1, answer: { "verse": 13, "strophen": 4 } }
       - type: open-task
         id: vs-eigene
         task: Schreib zwei Strophen mit je zwei Versen. In einer Strophe soll ein Satz über beide Verse laufen.

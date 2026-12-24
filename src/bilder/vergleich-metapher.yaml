@@ -151,7 +151,7 @@ blocks:
           rejected:
             - { seed: 1, answer: 0 }
       - type: text
-        text: Suche die Bilder jetzt in einem ganzen Gedicht.
+        text: Suche die Bilder jetzt in vier Versen.
       - type: vue-component
         id: vm-finden-1
         component: GedichtRaster
@@ -163,7 +163,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 1, answer: { "bilder": [{ "vers": 3, "von": 3, "bis": 5, "art": "vergleich" }] } }
+            - { seed: 1, answer: { "bilder": [{ "vers": 1, "von": 3, "bis": 5, "art": "vergleich" }] } }
           rejected:
             - { seed: 1, answer: { "bilder": [] } }
       - type: vue-component
@@ -183,8 +183,8 @@ blocks:
                   {
                     "bilder":
                       [
-                        { "vers": 0, "von": 3, "bis": 4, "art": "metapher" },
-                        { "vers": 3, "von": 4, "bis": 5, "art": "metapher" },
+                        { "vers": 0, "von": 4, "bis": 5, "art": "vergleich" },
+                        { "vers": 1, "von": 4, "bis": 6, "art": "vergleich" },
                       ],
                   },
               }

@@ -41,6 +41,7 @@ export interface Bild {
   falsch: string[];
   wirkung: string;
   wirkungFalsch: string[];
+  wieFalsch: string;
 }
 
 export interface Perso {
@@ -52,6 +53,7 @@ export interface Perso {
   sachlich: string;
   wirkung: string;
   probe: string;
+  mensch: string;
 }
 
 export interface Elfchen {
@@ -164,7 +166,7 @@ function luecke(props: Props, t: T, next: () => number): Task {
   const nein = (text: string): Angebot => ({
     text,
     ok: false,
-    grund: t("luecke.falsch", { nr: partner + 1, b: reimwort(text) }),
+    grund: t("luecke.falsch", { nr: partner + 1, luecke: k + 1, b: reimwort(text) }),
   });
   const offen = texte.map((v, i) => (i === k ? LUECKE : v));
   const angebote = [
@@ -253,9 +255,10 @@ const vierAngebote = (richtig: string, falsch: string[], grund: (x: string) => s
 
 function bildfrage(props: Props, t: T, next: () => number): Task {
   const b = einer(props.bilder ?? [], next);
-  const vergleich = next() < 0.5;
+  // Die Wirkung wird immer an der Metapher gefragt: Im Vergleich steht die Eigenschaft oft schon im Satz.
+  const vergleich = next() < 0.5 && props.modus !== "wirkung";
   if (props.modus === "umbau") {
-    const falsch = [vergleich ? b.wie2 : b.meta2, b.steigerung, b.neben];
+    const falsch = vergleich ? [b.wie2, b.steigerung, b.neben] : [b.meta2, b.wieFalsch, b.steigerung];
     return aus(
       t(vergleich ? "umbauM.aufgabe" : "umbauV.aufgabe"),
       [punkt(vergleich ? b.vergleich : b.metapher)],
@@ -299,7 +302,9 @@ function perso(props: Props, t: T, next: () => number): Task {
   return aus(
     t("persoBau.aufgabe"),
     [punkt(p.nuechtern)],
-    vierAngebote(punkt(p.person), [p.vergleich, p.metapher, p.sachlich].map(punkt), () => t("persoBau.falsch")),
+    vierAngebote(punkt(p.person), [p.mensch, p.sachlich, next() < 0.5 ? p.vergleich : p.metapher].map(punkt), () =>
+      t("persoBau.falsch"),
+    ),
     next,
   );
 }

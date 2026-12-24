@@ -26,7 +26,7 @@
     "karten":
       [
         { "id": "ge-k1", "text": "Ich überlege, wer mein Gedicht lesen wird.", "stationen": [1] },
-        { "id": "ge-k2", "text": "Ich entscheide, worüber mein Gedicht sein soll.", "stationen": [1] },
+        { "id": "ge-k2", "text": "Ich entscheide, worüber mein Gedicht sein soll.", "stationen": [1, 2] },
         { "id": "ge-k3", "text": "Ich sehe mir an, wie viele Verse das Muster hat.", "stationen": [2] },
         { "id": "ge-k4", "text": "Ich sammle Wörter und ein Bild zu meinem Thema.", "stationen": [2] },
         { "id": "ge-k5", "text": "Ich schreibe meine Verse in das leere Raster.", "stationen": [3] },

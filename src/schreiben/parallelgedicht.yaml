@@ -63,21 +63,20 @@ blocks:
     id: uebung
     title: Die Form üben
     blocks:
-      - type: text
-        text: Ergänze zuerst einen Vers im Paarreim, so wie ihn das Vorbild verwendet.
-      - type: vue-component
-        id: pg-reim
-        component: GedichtWahl
-        props:
-          modus: luecke
-          stufe: 1
-          gruppen: { data: reimgruppen }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { seed: 1, answer: 1 }
-          rejected:
-            - { seed: 1, answer: 0 }
+      - type: single-choice
+        id: pg-weiter
+        text: "Ein neues Gedicht beginnt: „In Bremen wohnten einmal drei Schnecken, die wollten die weite Welt entdecken.“ Welche zwei Verse gehen so weiter wie das Vorbild?"
+        options:
+          - text: "Schon bald, da kamen alle an / und badeten im Ozean."
+            correct: false
+            info: Die Verse reimen sich, aber sie springen ans Ende. Im Vorbild kommt erst ein Problem unterwegs.
+          - text: "Am Gartenzaun, gleich nebenan, / da fing der Fuß zu brennen an."
+            correct: true
+            info: Ein naher Ort und das Problem, dazu ein Paarreim. Genauso gehen Vers 3 und 4 des Vorbilds.
+          - text: "Am Gartenzaun, gleich nebenan, / da taten ihnen die Füße weh."
+            correct: false
+            info: Ort und Problem stimmen, aber die zwei Verse reimen sich nicht.
+        explanation: Die Form besteht aus Paarreimen und aus den Schritten Aufbruch, Problem unterwegs, Aufgeben.
   - type: section
     id: schreiben
     title: Dein Parallelgedicht
@@ -136,6 +135,6 @@ blocks:
           In Bremen wohnten drei Schnecken,\
           die wollten die Welt entdecken.\
           Sie krochen mutig bis zum Tor,\
-          das kam wie ein Gebirge vor.\
+          das kam ihnen wie ein Gebirge vor.\
           Da sagten alle drei: Genug,\
           wir warten auf den nächsten Zug.

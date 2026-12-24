@@ -57,7 +57,7 @@ blocks:
       - type: text
         text: |
           Lies „Die Ameisen“ laut. Markiere, wenn du magst, die Wörter am Versende, die sich reimen. „Chaussee“ spricht
-          man „Schossee“, das ist eine Landstraße. Altona ist ein Teil von Hamburg.
+          man „Schossee“, das ist eine Landstraße. „Ameisen“ und „reisen“ klingen am Ende gleich, ab dem ei. Altona ist ein Teil von Hamburg.
       - type: vue-component
         id: re-lesen
         component: TextReader

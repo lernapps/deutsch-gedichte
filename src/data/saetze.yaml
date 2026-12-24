@@ -4,7 +4,7 @@
     "art": "vergleich",
     "stufe": 1,
     "satz": "Der Mond ist rund wie ein Käse",
-    "kern": "rund wie ein Käse",
+    "kern": "wie ein Käse",
     "grund": "„wie“ verbindet den Mond mit einem Käse.",
   }
 - {
@@ -12,7 +12,7 @@
     "art": "vergleich",
     "stufe": 1,
     "satz": "Die Wolke ist weich wie ein Kissen",
-    "kern": "weich wie ein Kissen",
+    "kern": "wie ein Kissen",
     "grund": "„wie“ verbindet die Wolke mit einem Kissen.",
   }
 - {
@@ -28,7 +28,7 @@
     "art": "vergleich",
     "stufe": 1,
     "satz": "Seine Hände sind kalt wie Eis",
-    "kern": "kalt wie Eis",
+    "kern": "wie Eis",
     "grund": "„wie“ verbindet die Hände mit Eis.",
   }
 - {
@@ -59,9 +59,9 @@
     "id": "x8",
     "art": "vergleich",
     "stufe": 3,
-    "satz": "Der Roboter spricht wie ein Mensch",
-    "kern": "wie ein Mensch",
-    "grund": "„wie“ verbindet den Roboter mit einem Menschen. Mit einem Vergleichswort ist es ein Vergleich, keine Personifikation.",
+    "satz": "Der Roboter steht da wie eine Säule",
+    "kern": "wie eine Säule",
+    "grund": "„wie“ verbindet den Roboter mit einer Säule. Mit einem Vergleichswort ist es ein Vergleich.",
   }
 - {
     "id": "x9",
@@ -76,7 +76,7 @@
     "art": "metapher",
     "stufe": 1,
     "satz": "Der Mond ist ein Käse am Himmel",
-    "kern": "ein Käse am Himmel",
+    "kern": "ein Käse",
     "grund": "Der Mond ist in Wirklichkeit kein Käse, und kein Vergleichswort steht da.",
   }
 - {
@@ -140,7 +140,7 @@
     "art": "personifikation",
     "stufe": 1,
     "satz": "Die Sonne lacht über den Dächern",
-    "kern": "lacht über den Dächern",
+    "kern": "lacht",
     "grund": "Die Sonne tut etwas, das nur Menschen tun: lachen.",
   }
 - {
@@ -148,7 +148,7 @@
     "art": "personifikation",
     "stufe": 1,
     "satz": "Der Wind flüstert ein Geheimnis",
-    "kern": "flüstert ein Geheimnis",
+    "kern": "flüstert",
     "grund": "Flüstern können nur Menschen, nicht der Wind.",
   }
 - {
@@ -156,7 +156,7 @@
     "art": "personifikation",
     "stufe": 1,
     "satz": "Die Waschmaschine singt ein Schlaflied",
-    "kern": "singt ein Schlaflied",
+    "kern": "singt",
     "grund": "Eine Maschine kann nicht singen, nur ein Mensch.",
   }
 - {
@@ -164,7 +164,7 @@
     "art": "personifikation",
     "stufe": 2,
     "satz": "Der alte Baum streckt müde seine Arme aus",
-    "kern": "streckt müde seine Arme aus",
+    "kern": "streckt müde seine Arme",
     "grund": "Ein Baum hat keine Arme und ist nicht müde.",
   }
 - {
@@ -179,16 +179,16 @@
     "id": "x23",
     "art": "personifikation",
     "stufe": 2,
-    "satz": "Der Nebel schleicht durch die Gassen",
-    "kern": "schleicht durch die Gassen",
-    "grund": "Schleichen ist hier ein Tun wie bei einem Menschen.",
+    "satz": "Der Nebel tastet sich durch die Gassen",
+    "kern": "tastet sich",
+    "grund": "Sich vorwärtstasten kann nur, wer Hände hat und sucht.",
   }
 - {
     "id": "x24",
     "art": "personifikation",
     "stufe": 3,
     "satz": "Mein Wecker schimpft schon früh am Morgen",
-    "kern": "schimpft schon früh am Morgen",
+    "kern": "schimpft",
     "grund": "Schimpfen können nur Menschen.",
   }
 - {
@@ -196,7 +196,7 @@
     "art": "personifikation",
     "stufe": 3,
     "satz": "Der Kühlschrank träumt vom Sommer",
-    "kern": "träumt vom Sommer",
+    "kern": "träumt",
     "grund": "Träumen kann ein Kühlschrank nicht.",
   }
 - {
@@ -219,7 +219,7 @@
     "id": "x28",
     "art": "keins",
     "stufe": 1,
-    "satz": "Wie spät ist es schon",
+    "satz": "Wie spät ist es schon?",
     "kern": "-",
     "grund": "Dieses „wie“ fragt nur. Es vergleicht nichts.",
   }
@@ -227,7 +227,7 @@
     "id": "x29",
     "art": "keins",
     "stufe": 2,
-    "satz": "Wie heißt dein neuer Hund",
+    "satz": "Wie heißt dein neuer Hund?",
     "kern": "-",
     "grund": "Dieses „wie“ fragt nur. Es vergleicht nichts.",
   }
@@ -270,4 +270,108 @@
     "satz": "Wie man Waffeln backt, weiß ich",
     "kern": "-",
     "grund": "Dieses „wie“ heißt „auf welche Weise“. Es vergleicht nichts.",
+  }
+- {
+    "id": "x35",
+    "art": "vergleich",
+    "stufe": 1,
+    "satz": "Der Ball ist rot wie eine Kirsche",
+    "kern": "wie eine Kirsche",
+    "grund": "„wie“ verbindet den Ball mit einer Kirsche.",
+  }
+- {
+    "id": "x36",
+    "art": "vergleich",
+    "stufe": 2,
+    "satz": "Die Kinder wuseln wie Ameisen umher",
+    "kern": "wie Ameisen",
+    "grund": "„wie“ verbindet die Kinder mit Ameisen.",
+  }
+- {
+    "id": "x37",
+    "art": "vergleich",
+    "stufe": 2,
+    "satz": "Es ist so still, als ob alle schliefen",
+    "kern": "als ob alle schliefen",
+    "grund": "„als ob“ leitet einen Vergleich ein.",
+  }
+- {
+    "id": "x38",
+    "art": "metapher",
+    "stufe": 1,
+    "satz": "Die Sterne sind Laternen der Nacht",
+    "kern": "Laternen der Nacht",
+    "grund": "Sterne sind keine Laternen, und „wie“ fehlt.",
+  }
+- {
+    "id": "x39",
+    "art": "metapher",
+    "stufe": 2,
+    "satz": "Unser Garten ist ein Dschungel",
+    "kern": "ein Dschungel",
+    "grund": "Der Garten ist kein Dschungel, und „wie“ fehlt.",
+  }
+- {
+    "id": "x40",
+    "art": "metapher",
+    "stufe": 3,
+    "satz": "Vor der Kasse wartet eine Schlange aus Menschen",
+    "kern": "eine Schlange aus Menschen",
+    "grund": "Keine echte Schlange wartet dort. Das Bild steht für die lange Reihe.",
+  }
+- {
+    "id": "x41",
+    "art": "personifikation",
+    "stufe": 1,
+    "satz": "Die Sonne lacht vom Himmel",
+    "kern": "lacht",
+    "grund": "Lachen ist etwas, das Menschen tun.",
+  }
+- {
+    "id": "x42",
+    "art": "personifikation",
+    "stufe": 2,
+    "satz": "Die alte Treppe jammert bei jedem Schritt",
+    "kern": "jammert",
+    "grund": "Jammern können nur Menschen.",
+  }
+- {
+    "id": "x43",
+    "art": "keins",
+    "stufe": 1,
+    "satz": "Der Ball ist rot und neu",
+    "kern": "-",
+    "grund": "Der Satz sagt nur, wie der Ball aussieht.",
+  }
+- {
+    "id": "x44",
+    "art": "keins",
+    "stufe": 1,
+    "satz": "Mein Vater kocht eine Suppe",
+    "kern": "-",
+    "grund": "Ein Mensch kocht. Nichts wird verglichen.",
+  }
+- {
+    "id": "x45",
+    "art": "keins",
+    "stufe": 1,
+    "satz": "Am Abend regnet es stark",
+    "kern": "-",
+    "grund": "Der Satz sagt nur, was passiert.",
+  }
+- {
+    "id": "x46",
+    "art": "keins",
+    "stufe": 1,
+    "satz": "Die Katze trinkt ihre Milch",
+    "kern": "-",
+    "grund": "Katzen trinken wirklich.",
+  }
+- {
+    "id": "x47",
+    "art": "keins",
+    "stufe": 2,
+    "satz": "Die Lehrerin lacht über den Witz",
+    "kern": "-",
+    "grund": "Die Lehrerin ist ein Mensch. Menschen dürfen lachen.",
   }
