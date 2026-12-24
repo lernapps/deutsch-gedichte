@@ -40,7 +40,7 @@
 - { "id": "form.umarmend", "text": "umarmender Reim" }
 - {
     "id": "form.falsch",
-    "text": "Deine Buchstaben ergeben {muster}. Vergleiche: Paarreim aabb, Kreuzreim abab, umarmender Reim abba.",
+    "text": "Deine Buchstaben ergeben {muster}. Vergleiche: Paarreim aabb, Kreuzreim abab, umarmender Reim abba. Alles andere ist keine der drei Formen.",
   }
 - {
     "id": "bild.aufgabe",
@@ -144,3 +144,14 @@
 - { "id": "bauplan.z4", "text": "vier Wörter: etwas über dich" }
 - { "id": "bauplan.z5", "text": "ein Schlusswort" }
 - { "id": "bauplan.standElf", "text": "{ist} von {soll} Versen haben die richtige Wortzahl." }
+- { "id": "form.keine", "text": "keine der drei Formen" }
+- { "id": "gemeint.aufgabe", "text": "Was ist mit dem Bild gemeint?" }
+- {
+    "id": "gemeint.falsch",
+    "text": "Frag: Was sieht im Satz so aus oder verhält sich so wie das Bild? Lies, wo das Bild ist.",
+  }
+- {
+    "id": "bauplan.reimprobe",
+    "text": "Reimprobe: „{a}“ und „{b}“. Klingt das Ende gleich? Wenn nicht, ist hier die Form verlassen.",
+  }
+- { "id": "bauplan.verlassen", "text": "Hier verlässt die Länge das Vorbild: Vers {nr}." }

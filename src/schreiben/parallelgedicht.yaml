@@ -48,7 +48,7 @@ blocks:
         term: Parallelgedicht
         explanation: Ein eigenes Gedicht in der Form eines Vorbilds.
       - type: text
-        text: "Das Vorbild hat Paarreime. Es erzählt in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben."
+        text: "Eine passende Überschrift nennt, worum es geht, oder macht neugierig. Das Vorbild hat Paarreime. Es erzählt in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben."
       - type: example
         title: Die Form bleibt, die Wörter ändern sich
         blocks:
@@ -82,6 +82,34 @@ blocks:
             correct: false
             info: Ort und Problem stimmen, aber die zwei Verse reimen sich nicht.
         explanation: Die Form besteht aus Paarreimen und aus den Schritten Aufbruch, Problem unterwegs, Aufgeben.
+      - type: single-choice
+        id: pg-ende
+        text: "Die neuen Forscher sind im Wald, und ihnen ist kalt. Welche zwei Verse passen als Schluss zum Vorbild?"
+        options:
+          - text: "Da kehrten sie beim Abendschein / noch um und ließen Forschen sein."
+            correct: true
+            info: Die zwei geben auf, wie die Ameisen, und die Verse reimen sich.
+          - text: "Sie liefen weiter Stück für Stück / und fanden dort ein großes Glück."
+            correct: false
+            info: Die Verse reimen sich, aber die Ameisen machen nicht weiter. Sie geben auf.
+          - text: "Da kehrten sie nach Hause um / und saßen lange auf der Bank."
+            correct: false
+            info: Das Aufgeben stimmt, aber „um“ und „Bank“ reimen sich nicht.
+        explanation: Der Schluss braucht das Aufgeben und einen Paarreim.
+      - type: single-choice
+        id: pg-fehler
+        text: "„Zwei Hunde aus dem Nachbarhaus, / die wollten in die Welt hinaus. / Am Bach, da wurden sie sehr nass / und fanden das nicht schön.“ Wo wird die Form verlassen?"
+        options:
+          - text: In Vers 1 und 2, sie reimen sich nicht
+            correct: false
+            info: „Nachbarhaus“ und „hinaus“ reimen sich.
+          - text: Bei der Verszahl, das Gedicht ist schon fertig
+            correct: false
+            info: Es fehlen noch zwei Verse. Gefragt ist aber, was an den vier Versen nicht passt.
+          - text: In Vers 3 und 4, sie reimen sich nicht
+            correct: true
+            info: „nass“ und „schön“ klingen verschieden. Der Paarreim fehlt.
+        explanation: Prüfe jedes Paar für sich, so findest du die Stelle.
   - type: section
     id: schreiben
     title: Dein Parallelgedicht
@@ -130,6 +158,10 @@ blocks:
         points:
           - { text: "Mein Gedicht hat sechs Verse wie das Vorbild.", source: /schreiben/parallelgedicht/#regel }
           - { text: "Immer zwei Nachbarverse reimen sich.", source: /reimformen/reimformen/#regel }
+          - {
+              text: "Mein Gedicht geht in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben.",
+              source: /schreiben/parallelgedicht/#regel,
+            }
           - { text: "Es gibt ein sprachliches Bild.", source: /bilder/vergleich-metapher/#regel }
           - { text: "Die Überschrift passt zum Gedicht.", source: /schreiben/parallelgedicht/#regel }
         solution: |

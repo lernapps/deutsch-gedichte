@@ -14,17 +14,17 @@ blocks:
         text: Nach dieser Seite kannst du eine Strophe so bauen, dass sie eine bestimmte Reimform hat.
       - type: single-choice
         id: sb-probe
-        text: Eine Strophe hat abab. Du vertauschst Vers 2 und Vers 3. Was entsteht?
+        text: Eine Strophe hat abba. Du vertauschst Vers 3 und Vers 4. Was entsteht?
         options:
           - text: Paarreim, denn jetzt steht aabb
+            correct: false
+            info: Vers 1 und 2 bleiben a und b. Sie sind kein Paar.
+          - text: umarmender Reim, denn Vers 1 bleibt
+            correct: false
+            info: Dafür müssten Vers 1 und Vers 4 denselben Buchstaben haben.
+          - text: Kreuzreim, denn jetzt steht abab
             correct: true
-            info: Aus a b a b wird a a b b. Die Reime sind jetzt Nachbarn.
-          - text: umarmender Reim, denn jetzt steht abba
-            correct: false
-            info: Dafür müsste am Ende wieder a stehen. Schreib die Buchstaben auf und tausche sie.
-          - text: Kreuzreim, denn die Verse bleiben dieselben
-            correct: false
-            info: Die Verse bleiben, aber ihre Reihenfolge ändert die Form.
+            info: Aus a b b a wird a b a b. Die Reime wechseln sich ab.
         explanation: Die Reimform hängt an der Reihenfolge der Verse.
   - type: section
     id: regel

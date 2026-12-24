@@ -10,7 +10,7 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: Wer klopft da?
+    title: Wer seufzt da?
     blocks:
       - type: text
         text: |
@@ -18,17 +18,17 @@ blocks:
           kennst du schon: [Vergleich oder Metapher?](/bilder/vergleich-metapher/#regel)
       - type: single-choice
         id: pf-probe
-        text: „Der Wind klopft höflich ans Fenster.“ Was ist an diesem Satz besonders?
+        text: „Die alte Tür seufzt beim Öffnen.“ Was ist an diesem Satz besonders?
         options:
-          - text: Der Wind tut etwas, das nur ein Mensch tut.
+          - text: Die Tür tut etwas, das nur ein Mensch tut.
             correct: true
-            info: Höflich klopfen kann nur ein Mensch. Der Wind bekommt so eine menschliche Art.
-          - text: Der Wind wird mit einem Besucher verglichen.
+            info: Seufzen kann nur ein Mensch. Die Tür bekommt so eine menschliche Art.
+          - text: Die Tür wird mit einem Menschen verglichen.
             correct: false
             info: Im Satz steht kein „wie“ und kein „als ob“.
-          - text: Der Wind wird genau so beschrieben, wie er ist.
+          - text: Die Tür wird genau so beschrieben, wie sie ist.
             correct: false
-            info: Wind kann nicht höflich sein. Ein Bild ist es also.
+            info: Eine Tür kann nicht seufzen. Ein Bild ist es also.
         explanation: Wenn ein Ding handelt wie ein Mensch, heißt das Personifikation.
   - type: section
     id: regel
@@ -38,18 +38,18 @@ blocks:
         term: Personifikation
         explanation: Ein Ding, eine Pflanze, ein Tier oder das Wetter tut oder fühlt etwas, das nur Menschen tun.
       - type: table
-        caption: Drei Bilder vom Wind
+        caption: Drei Bilder vom Regen
         header: [Satz, Art]
         rows:
-          - [Der Wind weht wie ein Besen ums Haus., Vergleich]
-          - [Der Wind ist ein Besen., Metapher]
-          - [Der Wind klopft höflich ans Fenster., Personifikation]
+          - [Der Regen prasselt wie tausend Trommeln., Vergleich]
+          - [Der Regen ist ein grauer Vorhang., Metapher]
+          - [Der Regen wäscht geduldig die Straße., Personifikation]
       - type: note
         title: Typischer Fehler
         blocks:
           - type: text
             text: |
-              „Oma singt ein Lied“ ist keine Personifikation. Oma ist ein Mensch und darf singen. Frag: Ist das, was
+              „Opa pfeift ein Lied“ ist keine Personifikation. Opa ist ein Mensch und darf pfeifen. Frag: Ist das, was
               handelt, ein Mensch?
   - type: section
     id: beispiel
@@ -148,7 +148,17 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 1, answer: { "bilder": [{ "vers": 1, "von": 4, "bis": 6, "art": "vergleich" }] } }
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "bilder":
+                      [
+                        { "vers": 2, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 3, "von": 4, "bis": 5, "art": "vergleich" },
+                      ],
+                  },
+              }
           rejected:
             - { seed: 1, answer: { "bilder": [] } }
       - type: vue-component

@@ -2,7 +2,7 @@
 // GedichtBauplan (E16): je Vers ein Feld, daneben die Wortzahl (Elfchen) oder der Vers des Vorbilds (Parallelgedicht).
 // Keine Antwort, kein „Prüfen“, nichts wird gespeichert.
 import { computed, ref } from "vue";
-import { grob, zaehle } from "./GedichtBauplan.ts";
+import { abweichend, grob, reimprobe, zaehle } from "./GedichtBauplan.ts";
 import { meldung } from "./Reimbaukasten.ts";
 import { fuellen } from "./Zufall.ts";
 
@@ -27,6 +27,8 @@ const stehen = computed(
     verse.value.filter((v, i) => (props.modus === "elfchen" ? zaehle(v ?? "") === soll[i] : zaehle(v ?? "") > 0))
       .length,
 );
+const weg = computed(() => (props.modus === "parallel" ? abweichend(verse.value, props.vorbild ?? []) : []));
+const paar = (i: number) => (i % 2 === 0 ? reimprobe(verse.value[i - 2] ?? "", verse.value[i - 1] ?? "") : undefined);
 </script>
 
 <template>
@@ -50,9 +52,11 @@ const stehen = computed(
           </template>
           <template v-else>{{ t(`bauplan.${grob(verse[i - 1] ?? "", vorbild?.[i - 1] ?? "")}`) }}</template>
         </span>
+        <p v-if="modus === 'parallel' && paar(i)" class="stand">{{ t("bauplan.reimprobe", paar(i)) }}</p>
       </li>
     </ol>
     <p>{{ t(modus === "elfchen" ? "bauplan.standElf" : "bauplan.stand", { ist: stehen, soll: anzahl }) }}</p>
+    <p v-if="weg.length > 0">{{ t("bauplan.verlassen", { nr: weg.join(", ") }) }}</p>
     <p class="hinweis">{{ t("bauplan.hinweis") }}</p>
   </div>
 </template>

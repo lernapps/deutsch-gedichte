@@ -18,14 +18,26 @@
     "rein": "Der Rabe weiß nicht Rat",
   }
 - {
-    "id": "stadt",
-    "vers": "Der Esel läuft zur Stadt",
-    "falle": "Der Otter nimmt ein Bad",
-    "rein": "Die Schnecke ist schon matt",
+    "id": "ofen",
+    "vers": "Die Tür steht nicht mehr offen",
+    "falle": "Wir heizen unsern Ofen",
+    "rein": "Wir dürfen wieder hoffen",
   }
 - {
-    "id": "mass",
-    "vers": "Der Schneider nimmt das Maß",
-    "falle": "Das Wasser ist sehr nass",
-    "rein": "Der Hamster sitzt im Gras",
+    "id": "mitte",
+    "vers": "Der Tisch steht in der Mitte",
+    "falle": "Der Nachbar zahlt die Miete",
+    "rein": "Ich habe eine Bitte",
+  }
+- {
+    "id": "still",
+    "vers": "Im Wald ist alles still",
+    "falle": "Der Besen hat den Stiel",
+    "rein": "Ich mache, was ich will",
+  }
+- {
+    "id": "bett",
+    "vers": "Der Hund liegt in dem Bett",
+    "falle": "Die Rose blüht im Beet",
+    "rein": "Die Nachbarn sind sehr nett",
   }

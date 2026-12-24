@@ -54,6 +54,8 @@ blocks:
           - ["3", "3", wo es ist oder was es tut]
           - ["4", "4", etwas über dich]
           - ["5", "1", ein Schlusswort]
+      - type: text
+        text: Eine passende Überschrift nennt, worum es geht, oder macht neugierig, ohne alles zu verraten.
       - type: note
         title: Typischer Fehler
         blocks:
@@ -90,7 +92,7 @@ blocks:
           rejected:
             - { seed: 1, answer: 0 }
       - type: text
-        text: Ein Gedicht entsteht in vier Schritten. Ordne die Karten den Stationen zu. Der Adressat ist, wer dein Gedicht lesen soll.
+        text: Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Ordne die Karten zu.
       - type: vue-component
         id: el-fahrplan
         component: Schreibfahrplan
@@ -139,6 +141,10 @@ blocks:
           einen Vergleich, eine Metapher oder eine Personifikation.
         points:
           - { text: "Mein Elfchen hat 1, 2, 3, 4 und 1 Wort.", source: /schreiben/elfchen/#regel }
+          - {
+              text: "Jeder Vers sagt, was der Bauplan verlangt (Farbe, Ding, wo, über mich, Schlusswort).",
+              source: /schreiben/elfchen/#regel,
+            }
           - { text: "Es gibt ein sprachliches Bild.", source: /personifikation/personifikation-finden/#regel }
           - { text: "Die Überschrift passt zum Gedicht.", source: /schreiben/elfchen/#regel }
         solution: |

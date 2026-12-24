@@ -33,6 +33,7 @@ const modi: Modus[] = [
   "luecke",
   "tausch",
   "art",
+  "gemeint",
   "gemeinsam",
   "wirkung",
   "umbau",
@@ -89,4 +90,16 @@ test("Lücke: nur das richtige Angebot reimt sich rein auf den Partner", () => {
 test("Tauschen ändert das Muster wie angegeben", () => {
   expect(getauscht(["a", "b", "a", "b"], [1, 2])).toEqual(["a", "a", "b", "b"]);
   for (const seed of seeds) expect(generate(seed, props("tausch", 2)).richtig.length).toBeGreaterThan(0);
+});
+
+test("die richtige Gemeinsamkeit oder Wirkung ist nicht an der Länge erkennbar", () => {
+  for (const modus of ["gemeinsam", "wirkung"] as const) {
+    const laengste = seeds.filter((s) => {
+      const task = generate(s, props(modus, 2));
+      const lang = task.optionen.map((o) => o.length);
+      const i = task.richtig[0] ?? 0;
+      return lang.every((l, j) => j === i || l < (lang[i] ?? 0));
+    });
+    expect(laengste.length / seeds.length, modus).toBeLessThan(0.4);
+  }
 });

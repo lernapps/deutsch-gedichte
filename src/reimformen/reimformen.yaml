@@ -132,9 +132,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 1, answer: { "buchstaben": ["a", "a", "b", "b"], "form": "paar" } }
+            - { seed: 1, answer: { "buchstaben": ["a", "b", "c", "b"], "form": "keine" } }
           rejected:
-            - { seed: 1, answer: { "buchstaben": ["a", "a", "b", "b"], "form": "kreuz" } }
+            - { seed: 1, answer: { "buchstaben": ["a", "b", "c", "b"], "form": "paar" } }
       - type: text
         text: Zum Schluss setzt du nur die Buchstaben. Manche Verse klingen fast gleich, hör genau hin.
       - type: vue-component

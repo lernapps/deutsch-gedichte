@@ -22,6 +22,7 @@ export type Modus =
   | "luecke"
   | "tausch"
   | "art"
+  | "gemeint"
   | "gemeinsam"
   | "wirkung"
   | "umbau"
@@ -42,6 +43,8 @@ export interface Bild {
   wirkung: string;
   wirkungFalsch: string[];
   wieFalsch: string;
+  sache: string;
+  sacheFalsch: string[];
 }
 
 export interface Perso {
@@ -54,6 +57,7 @@ export interface Perso {
   wirkung: string;
   probe: string;
   mensch: string;
+  stufe: number;
 }
 
 export interface Elfchen {
@@ -136,12 +140,13 @@ function fastreim(props: Props, t: T, next: () => number): Task {
     ok: false,
     grund: t("fast.falsch", { a: reimwort(vers), b: reimwort(text) }),
   });
-  const fremd = rest.slice(0, 2).map((x) => einer(x.verse, next));
-  const falle = paar ? paar.falle : einer(g.fast, next);
+  const fremd = rest.slice(0, 1).map((x) => einer(x.verse, next));
+  // Zwei Verse, die nur fast klingen, und höchstens ein ganz fremder: Die Wahl braucht das genaue Hören.
+  const fast = paar ? [paar.falle, einer(g.fast, next)] : mischen(g.fast, next).slice(0, 2);
   return aus(
     t("fast.aufgabe"),
     [vers],
-    [{ text: paar ? paar.rein : b, ok: true, grund: "" }, nein(falle), ...fremd.map(nein)],
+    [{ text: paar ? paar.rein : b, ok: true, grund: "" }, ...fast.map(nein), ...fremd.map(nein)],
     next,
   );
 }
@@ -201,7 +206,14 @@ export function getauscht<X>(liste: readonly X[], [i, j]: [number, number]): X[]
 function tausch(props: Props, t: T, next: () => number): Task {
   const [von, ziel] =
     props.stufe === 1
-      ? (["kreuz", "paar"] as const)
+      ? einer(
+          [
+            ["paar", "kreuz"],
+            ["paar", "umarmend"],
+            ["umarmend", "paar"],
+          ] as const,
+          next,
+        )
       : (mischen(FORMEN, next).slice(0, 2) as unknown as readonly [Form, Form]);
   const verse = strophe(props.gruppen ?? [], von, next);
   const nach = (p: [number, number]) =>
@@ -259,14 +271,22 @@ const vierAngebote = (richtig: string, falsch: string[], grund: (x: string) => s
 
 function bildfrage(props: Props, t: T, next: () => number): Task {
   const b = einer(props.bilder ?? [], next);
-  // Die Wirkung wird immer an der Metapher gefragt: Im Vergleich steht die Eigenschaft oft schon im Satz.
-  const vergleich = next() < 0.5 && props.modus !== "wirkung";
+  // Gemeinsamkeit und Wirkung werden an der Metapher gefragt: Im Vergleich steht die Eigenschaft oft schon im Satz.
+  const vergleich = next() < 0.5 && props.modus === "umbau";
   if (props.modus === "umbau") {
     const falsch = vergleich ? [b.wie2, b.steigerung, b.neben] : [b.meta2, b.wieFalsch, b.steigerung];
     return aus(
       t(vergleich ? "umbauM.aufgabe" : "umbauV.aufgabe"),
       [punkt(vergleich ? b.vergleich : b.metapher)],
       vierAngebote(punkt(vergleich ? b.metapher : b.vergleich), falsch.map(punkt), () => t("umbau.falsch")),
+      next,
+    );
+  }
+  if (props.modus === "gemeint") {
+    return aus(
+      t("gemeint.aufgabe"),
+      [punkt(b.meta2)],
+      vierAngebote(b.sache, b.sacheFalsch, () => t("gemeint.falsch")),
       next,
     );
   }
@@ -290,7 +310,11 @@ function bildfrage(props: Props, t: T, next: () => number): Task {
 const GEFUEHLE = ["sanft", "bedrohlich", "müde", "fröhlich"];
 
 function perso(props: Props, t: T, next: () => number): Task {
-  const p = einer(props.personifikationen ?? [], next);
+  const stufe = props.modus === "persoWirkung" ? Math.min(props.stufe, 2) : 1;
+  const p = einer(
+    (props.personifikationen ?? []).filter((x) => x.stufe === stufe),
+    next,
+  );
   if (props.modus === "persoWirkung") {
     return aus(
       t("persoWirkung.aufgabe"),
@@ -344,6 +368,7 @@ export function generate(seed: number, props: Props): Task {
       return tausch(props, t, next);
     case "art":
       return art(props, t, next);
+    case "gemeint":
     case "gemeinsam":
     case "wirkung":
     case "umbau":

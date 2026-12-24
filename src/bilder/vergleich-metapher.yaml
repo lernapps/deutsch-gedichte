@@ -12,24 +12,24 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: Eine weiße Decke
+    title: Ein seltsamer Kühlschrank
     blocks:
       - type: text
         text: Nach dieser Seite erkennst du, ob ein Satz vergleicht oder ein Bild an die Stelle einer Sache setzt.
       - type: single-choice
         id: vm-probe
-        text: „Der Schnee ist eine weiße Decke.“ Was ist damit gemeint?
+        text: „Unser Treppenhaus ist ein Kühlschrank.“ Was ist damit gemeint?
         options:
-          - text: Aus dem Schnee wurde Stoff.
+          - text: Im Treppenhaus steht ein Kühlschrank.
             correct: false
-            info: Das glaubt niemand. Der Satz malt nur ein Bild.
-          - text: Der Schnee deckt alles zu, wie ein Tuch.
+            info: Der Satz sagt, was das Treppenhaus ist, nicht, was darin steht.
+          - text: Im Treppenhaus ist es sehr kalt.
             correct: true
-            info: Die Decke steht dafür, dass alles bedeckt ist. So ein Bild heißt Metapher.
-          - text: Neben dem Schnee liegt eine Decke.
+            info: Der Kühlschrank steht für die Kälte. So ein Bild heißt Metapher.
+          - text: Aus dem Treppenhaus wurde ein Gerät.
             correct: false
-            info: Es geht nur um eine Sache, den Schnee.
-        explanation: Das Bild „Decke“ steht an der Stelle von etwas, das der Schnee tut, er deckt alles zu.
+            info: Das geht nicht. Der Satz malt nur ein Bild.
+        explanation: Das Bild „Kühlschrank“ steht für etwas, das das Treppenhaus mit ihm gemeinsam hat, die Kälte.
   - type: section
     id: regel
     title: Zwei Arten von Bildern
@@ -47,8 +47,8 @@ blocks:
         caption: Dasselbe Bild, zweimal gesagt
         header: [Vergleich, Metapher]
         rows:
-          - [Die Wolke ist weich wie ein Kissen., Die Wolke ist ein Kissen am Himmel.]
-          - [Seine Hände sind kalt wie Eis., Seine Hände sind zwei Eiszapfen.]
+          - [Der Teich ist glatt wie eine Scheibe., Der Teich ist eine Fensterscheibe.]
+          - [Mein Opa ist klug wie eine Eule., Mein Opa ist eine alte Eule.]
       - type: note
         title: Kein Bild
         blocks:
@@ -63,7 +63,7 @@ blocks:
       - type: text
         text: |
           Lies „Mondnacht“ und markiere, was wie gemalt wirkt. „Sacht“ heißt leise. „Himmel“ und „Blütenschimmer“
-          reimen sich übrigens nur fast.
+          reimen sich übrigens nur fast, „spannte“ und „Lande“ auch.
       - type: vue-component
         id: vm-lesen
         component: TextReader
@@ -166,7 +166,17 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 1, answer: { "bilder": [{ "vers": 1, "von": 3, "bis": 5, "art": "vergleich" }] } }
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "bilder":
+                      [
+                        { "vers": 1, "von": 3, "bis": 5, "art": "vergleich" },
+                        { "vers": 3, "von": 3, "bis": 5, "art": "metapher" },
+                      ],
+                  },
+              }
           rejected:
             - { seed: 1, answer: { "bilder": [] } }
       - type: vue-component
@@ -186,8 +196,9 @@ blocks:
                   {
                     "bilder":
                       [
-                        { "vers": 0, "von": 4, "bis": 5, "art": "vergleich" },
-                        { "vers": 1, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 0, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 1, "von": 4, "bis": 5, "art": "vergleich" },
+                        { "vers": 2, "von": 4, "bis": 7, "art": "vergleich" },
                       ],
                   },
               }

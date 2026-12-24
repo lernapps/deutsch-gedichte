@@ -8,7 +8,7 @@
         "Mein Bruder will nicht warten",
         "Das Rennen will gleich starten",
       ],
-    "fast": ["Der Koch wäscht zwei Tomaten"],
+    "fast": ["Der Koch wäscht zwei Tomaten", "Wir müssen lange raten"],
   }
 - {
     "id": "haus",
@@ -19,7 +19,7 @@
         "Der Hund will nun hinaus",
         "Das Licht geht langsam aus",
       ],
-    "fast": ["Der Vater reibt den Bauch"],
+    "fast": ["Der Vater reibt den Bauch", "Der Hamster sitzt im Strauch"],
   }
 - {
     "id": "baum",
@@ -30,13 +30,13 @@
         "Die Wanne ist voll Schaum",
         "Das Sofa braucht viel Raum",
       ],
-    "fast": ["Die Ziege springt am Zaun"],
+    "fast": ["Die Ziege springt am Zaun", "Die Raupe kriecht durchs Laub"],
   }
 - {
     "id": "nacht",
     "verse":
       ["Der Uhu ruft bei Nacht", "Das kleine Mädchen lacht", "Die Suppe ist gemacht", "Die Uhr schlägt leise acht"],
-    "fast": ["Der Kater sitzt am Dach"],
+    "fast": ["Der Kater klettert aufs Dach", "Der Koffer hat ein Fach"],
   }
 - {
     "id": "hose",
@@ -47,7 +47,7 @@
         "Im Schrank steht eine Dose",
         "Die Schraube sitzt ganz lose",
       ],
-    "fast": ["Die Schnecke kriecht durchs Moos"],
+    "fast": ["Die Schnecke kriecht durchs Moos", "Das Kind sitzt auf dem Schoße"],
   }
 - {
     "id": "buch",
@@ -58,7 +58,7 @@
         "Die Tante kommt zu Besuch",
         "Die Hexe übt den Fluch",
       ],
-    "fast": ["Der Arzt verbindet den Bruch"],
+    "fast": ["Der Arzt verbindet den Bruch", "Der Junge isst den Kuchen"],
   }
 - {
     "id": "tisch",
@@ -69,7 +69,7 @@
         "Das Brot ist heute frisch",
         "Der Teig wird zum Gemisch",
       ],
-    "fast": ["Der Bauer fährt den Mist"],
+    "fast": ["Der Bauer fährt den Mist", "Im Koffer steckt ein Stift"],
   }
 - {
     "id": "see",
@@ -80,7 +80,7 @@
         "Im Winter fällt der Schnee",
         "Am Waldrand grast ein Reh",
       ],
-    "fast": ["Der Wanderer kennt den Weg"],
+    "fast": ["Der Wanderer kennt den Weg", "Die Männer bauen Stege"],
   }
 - {
     "id": "eis",
@@ -91,13 +91,13 @@
         "Der Ofen ist sehr heiß",
         "Die Kinder stehn im Kreis",
       ],
-    "fast": ["Mein Bruder würfelt eine Eins"],
+    "fast": ["Mein Bruder würfelt eine Eins", "Die Tante näht ein Kleid"],
   }
 - {
     "id": "schuh",
     "verse":
       ["Der Junge sucht den Schuh", "Am Zaun steht eine Kuh", "Die Tür fällt leise zu", "Die Oma will jetzt Ruh"],
-    "fast": ["Wir haben Brot genug"],
+    "fast": ["Wir haben Brot genug", "Am Bach steht eine Buche"],
   }
 - {
     "id": "ball",
@@ -108,13 +108,13 @@
         "Im Hof gibt es einen Knall",
         "Die Blätter liegen überall",
       ],
-    "fast": ["Der Schmied erhitzt den Stahl"],
+    "fast": ["Der Schmied erhitzt den Stahl", "Das Kind läuft durch das Tal"],
   }
 - {
     "id": "hund",
     "verse":
       ["Im Körbchen liegt der Hund", "Das Baby öffnet den Mund", "Der Regenschirm ist bunt", "Die Torte ist ganz rund"],
-    "fast": ["Am Himmel steht der Mond"],
+    "fast": ["Am Himmel steht der Mond", "Im Beet verfault ein Strunk"],
   }
 - {
     "id": "kanne",
@@ -125,7 +125,7 @@
         "Ein Specht klopft an die Tanne",
         "Das Auto hat eine Panne",
       ],
-    "fast": ["Der Fan schwenkt eine Fahne"],
+    "fast": ["Der Fan schwenkt eine Fahne", "Der Gärtner sät den Samen"],
   }
 - {
     "id": "stein",
@@ -136,12 +136,12 @@
         "Im Stroh wühlt ein Schwein",
         "Die Jacke ist zu klein",
       ],
-    "fast": ["Das Kind zählt schon bis neun"],
+    "fast": ["Das Kind zählt schon bis neun", "Die Frau kauft etwas Leim"],
   }
 - {
     "id": "sonne",
     "verse": ["Die Katze döst in der Sonne", "Der Spatz sitzt auf der Tonne", "Das Bad ist eine Wonne"],
-    "fast": ["Der König trägt eine Krone"],
+    "fast": ["Der König trägt eine Krone", "Der Bauer liebt den Sommer"],
   }
 - {
     "id": "roller",
@@ -152,10 +152,10 @@
         "Der Eimer wird noch voller",
         "Der Kobold kriegt den Koller",
       ],
-    "fast": ["Der Bergmann gräbt einen Stollen"],
+    "fast": ["Der Bergmann gräbt einen Stollen", "Im Schrank liegt weiche Wolle"],
   }
 - {
     "id": "turm",
     "verse": ["Im Apfel wohnt ein Wurm", "Die Fahne weht vom Turm", "Die Möwe liebt den Sturm"],
-    "fast": ["Der Mann vergisst den Schirm"],
+    "fast": ["Der Mann vergisst den Schirm", "Die Frau kauft einen Gurt"],
   }

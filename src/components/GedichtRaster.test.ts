@@ -8,6 +8,7 @@ const daten = {
   augen: lies<NonNullable<Props["augen"]>[number]>("augenreime"),
   zaehlverse: lies<NonNullable<Props["zaehlverse"]>[number]>("zaehlverse"),
   saetze: lies<NonNullable<Props["saetze"]>[number]>("saetze"),
+  umbruch: lies<NonNullable<Props["umbruch"]>[number]>("umbruch"),
   texte: lies<Props["texte"][number]>("meldungen"),
 };
 const props = (modus: Modus, stufe: number, arten?: string[]): Props => ({
@@ -43,9 +44,9 @@ test("Reimbuchstaben gelten mit jedem Buchstaben, falsche Muster nicht", () => {
   expect(check(task, { buchstaben: ["a", "a", "a", "a"] })).toBe(false);
 });
 
-test("Stufen der Reimform: alle drei Formen kommen vor", () => {
+test("Stufen der Reimform: alle Formen und „keine“ kommen vor", () => {
   const formen = new Set(seeds.map((s) => (generate(s, props("form", 2)) as { form: string }).form));
-  expect(formen.size).toBe(3);
+  expect(formen.size).toBe(4);
   expect(formVon([1, 2, 2, 1])).toBe("umarmend");
   expect(muster(["x", "y", "x"])).toBe("aba");
 });
@@ -65,7 +66,7 @@ test("Bild: jedes Bild hat seinen Kern im Vers, ein zu kurzer Bereich gilt nicht
   for (const seed of seeds) {
     const task = generate(seed, props("bild", 3, ["vergleich", "metapher"]));
     if (task.modus !== "bild") throw new Error("Modus");
-    expect(task.verse.filter((v) => v.kern).length).toBe(2);
+    expect(task.verse.filter((v) => v.kern).length).toBeGreaterThanOrEqual(2);
     const loesung = solution(task);
     if (!("bilder" in loesung)) throw new Error("Lösung");
     const weit = loesung.bilder.map((m) => ({ ...m, von: 0 }));

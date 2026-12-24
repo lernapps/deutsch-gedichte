@@ -243,9 +243,9 @@
     "id": "x31",
     "art": "keins",
     "stufe": 3,
-    "satz": "Tim ist schneller als Ben",
+    "satz": "Lea ist größer als ihr Bruder",
     "kern": "-",
-    "grund": "Das ist nur eine Steigerung. Zwei Jungen werden verglichen, kein Bild entsteht.",
+    "grund": "Das ist nur eine Steigerung. Zwei Menschen werden verglichen, kein Bild entsteht.",
   }
 - {
     "id": "x32",
@@ -315,17 +315,17 @@
     "id": "x40",
     "art": "metapher",
     "stufe": 3,
-    "satz": "Vor der Kasse wartet eine Schlange aus Menschen",
-    "kern": "eine Schlange aus Menschen",
-    "grund": "Keine echte Schlange wartet dort. Das Bild steht für die lange Reihe.",
+    "satz": "Der Himmel ist heute ein blaues Zelt",
+    "kern": "ein blaues Zelt",
+    "grund": "Der Himmel ist kein Zelt, und „wie“ fehlt.",
   }
 - {
     "id": "x41",
     "art": "personifikation",
     "stufe": 1,
-    "satz": "Die Sonne lacht vom Himmel",
-    "kern": "lacht",
-    "grund": "Lachen ist etwas, das Menschen tun.",
+    "satz": "Der Mond guckt neugierig ins Zimmer",
+    "kern": "guckt neugierig",
+    "grund": "Neugierig gucken können nur Lebewesen mit Augen, so wie Menschen.",
   }
 - {
     "id": "x42",

@@ -51,7 +51,7 @@ blocks:
               „Der Weg“ und „weg“ sehen fast gleich aus. Sprich beide: Beim Weg ist das e lang, bei weg kurz. Das ist
               kein reiner Reim.
 
-              In den Übungen bekommt jedes Versende einen Buchstaben, Verse mit Reim denselben.
+              In den Übungen bekommt jedes Versende einen Buchstaben, Verse mit Reim denselben. Der erste Klang heißt a, der nächste neue b.
   - type: section
     id: beispiel
     title: Zwei Ameisen
@@ -59,7 +59,7 @@ blocks:
       - type: text
         text: |
           Lies „Die Ameisen“ laut. Markiere, wenn du magst, die Wörter am Versende, die sich reimen. „Chaussee“ spricht
-          man „Schossee“, das ist eine Landstraße. „Ameisen“ und „reisen“ klingen am Ende gleich, ab dem ei. Altona ist ein Teil von Hamburg.
+          man „Schossee“, das ist eine Landstraße. Bei „Ameisen“ und „reisen“ schummelt Ringelnatz ein wenig: „Ameisen“ betont man vorne, auf dem A. Nur die Enden klingen gleich. Ganz rein sind „Chaussee“ und „weh“, „weise“ und „Reise“. Altona ist ein Teil von Hamburg.
       - type: vue-component
         id: re-lesen
         component: TextReader
@@ -84,7 +84,7 @@ blocks:
             info: „weise“ reimt sich auf „Reise“.
           - text: Ameisen
             correct: false
-            info: „Ameisen“ reimt sich auf „reisen“.
+            info: „Ameisen“ steht zu „reisen“.
           - text: Altona
             correct: false
             info: „Altona“ steht mitten im Vers und endet auf a.
@@ -103,7 +103,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 1, answer: 3 }
+            - { seed: 1, answer: 2 }
           rejected:
             - { seed: 1, answer: 0 }
       - type: vue-component
@@ -138,7 +138,7 @@ blocks:
             - { seed: 1, answer: 1 }
       - type: text
         text: |
-          Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet.
+          Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet. Ein Satz kann dabei über das Versende laufen.
       - type: vue-component
         id: re-teilen
         component: GedichtRaster
@@ -146,6 +146,7 @@ blocks:
           modus: teilen
           stufe: 2
           gruppen: { data: reimgruppen }
+          umbruch: { data: umbruch }
           texte: { data: meldungen }
         examples:
           accepted:
@@ -179,7 +180,6 @@ blocks:
                         0,
                         0,
                         1,
-                        0,
                         0,
                         0,
                         0,
@@ -228,7 +228,6 @@ blocks:
                         0,
                         0,
                         1,
-                        0,
                         0,
                         0,
                         0,

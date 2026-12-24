@@ -25,13 +25,13 @@
       ],
     "karten":
       [
-        { "id": "ge-k1", "text": "Ich überlege, wer mein Gedicht lesen wird.", "stationen": [1] },
-        { "id": "ge-k2", "text": "Ich entscheide, worüber mein Gedicht sein soll.", "stationen": [1, 2] },
-        { "id": "ge-k3", "text": "Ich sehe mir an, wie viele Verse das Muster hat.", "stationen": [2] },
-        { "id": "ge-k4", "text": "Ich sammle Wörter und ein Bild zu meinem Thema.", "stationen": [2] },
-        { "id": "ge-k5", "text": "Ich schreibe meine Verse in das leere Raster.", "stationen": [3] },
-        { "id": "ge-k6", "text": "Ich gebe meinem Gedicht eine Überschrift.", "stationen": [3, 4] },
-        { "id": "ge-k7", "text": "Ich zähle nach, ob die Form zum Muster passt.", "stationen": [4] },
-        { "id": "ge-k8", "text": "Ich tausche ein blasses Wort gegen ein besseres aus.", "stationen": [4] },
+        { "id": "ge-k1", "text": "Ich stelle mir vor, wer die Zeilen später liest.", "stationen": [1] },
+        { "id": "ge-k2", "text": "Ich entscheide, ob es um den Hund oder den Herbst geht.", "stationen": [1, 2] },
+        { "id": "ge-k3", "text": "Ich zähle, wie viele Zeilen das Vorbild hat.", "stationen": [2] },
+        { "id": "ge-k4", "text": "Auf einem Zettel sammle ich Einfälle.", "stationen": [2] },
+        { "id": "ge-k5", "text": "Vers für Vers setze ich meine Sätze ein.", "stationen": [3] },
+        { "id": "ge-k6", "text": "Über die Verse kommt ein Name für das Ganze.", "stationen": [3, 4] },
+        { "id": "ge-k7", "text": "Ich kontrolliere jede Zeile auf die richtige Wortzahl.", "stationen": [4] },
+        { "id": "ge-k8", "text": "Ein blasses Wort ersetze ich durch ein treffenderes.", "stationen": [4] },
       ],
   }

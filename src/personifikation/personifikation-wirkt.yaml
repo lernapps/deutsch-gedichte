@@ -16,17 +16,17 @@ blocks:
         text: Nach dieser Seite kannst du erklären, wie ein Ding durch eine Personifikation wirkt.
       - type: single-choice
         id: pw-probe
-        text: „Der Donner schimpft über dem Haus.“ Wie wirkt das Gewitter?
+        text: „Der Sturm ballt die Fäuste.“ Wie wirkt der Sturm?
         options:
           - text: müde und träge
             correct: false
-            info: Wer schimpft, ist nicht müde.
-          - text: bedrohlich, als wäre es zornig
+            info: Wer die Fäuste ballt, ist nicht müde.
+          - text: bedrohlich, als wäre er zornig
             correct: true
-            info: Wer schimpft, ist wütend. Das Gewitter wirkt, als hätte es etwas gegen uns.
+            info: Wer die Fäuste ballt, ist wütend. Der Sturm wirkt, als hätte er etwas gegen uns.
           - text: sanft und beruhigend
             correct: false
-            info: Schimpfen beruhigt niemanden.
+            info: Geballte Fäuste beruhigen niemanden.
         explanation: Frag, wie sich ein Mensch fühlt, der so etwas tut.
   - type: section
     id: regel
@@ -110,6 +110,8 @@ blocks:
             - { seed: 1, answer: 2 }
           rejected:
             - { seed: 1, answer: 0 }
+      - type: text
+        text: Jetzt entscheidet oft ein einziges Wort. Lies genau, wie etwas getan wird.
       - type: vue-component
         id: pw-wirkung-2
         component: GedichtWahl
@@ -158,7 +160,8 @@ blocks:
                     "bilder":
                       [
                         { "vers": 0, "von": 2, "bis": 2, "art": "personifikation" },
-                        { "vers": 1, "von": 3, "bis": 6, "art": "vergleich" },
+                        { "vers": 1, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 2, "von": 3, "bis": 6, "art": "vergleich" },
                       ],
                   },
               }
@@ -184,3 +187,20 @@ blocks:
           **Freundlich:** Die Sonne kitzelt mir die Nase.
 
           **Bedrohlich:** Der Sturm rüttelt wütend an unserer Tür.
+      - type: open-task
+        id: pw-deuten
+        task: |
+          In „Mondnacht“ hat „der Himmel die Erde still geküsst“. Erkläre, wie die Nacht dadurch wirkt. Sag, welches Wort
+          dir das zeigt und wie sich ein Mensch fühlt, dem das geschieht.
+        points:
+          - { text: Ich nenne das menschliche Tun., source: /personifikation/personifikation-finden/#regel }
+          - {
+              text: "Ich sage, wie die Nacht wirkt, genauer als „lebendig“.",
+              source: /personifikation/personifikation-wirkt/#regel,
+            }
+          - { text: Ich belege es mit Wörtern aus dem Gedicht., source: /personifikation/personifikation-wirkt/#regel }
+        solution: |
+          Zum Beispiel:
+
+          Der Himmel „küsst“ die Erde, und zwar „still“. Ein Kuss ist zärtlich, und wer ihn bekommt, fühlt sich geliebt
+          und ruhig. Die Nacht wirkt dadurch sanft und friedlich.

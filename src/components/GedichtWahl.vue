@@ -13,6 +13,7 @@ const props = defineProps<{
     | "luecke"
     | "tausch"
     | "art"
+    | "gemeint"
     | "gemeinsam"
     | "wirkung"
     | "umbau"
@@ -37,6 +38,8 @@ const props = defineProps<{
     wirkung: string;
     wirkungFalsch: string[];
     wieFalsch: string;
+    sache: string;
+    sacheFalsch: string[];
   }[];
   personifikationen?: {
     id: string;
@@ -48,6 +51,7 @@ const props = defineProps<{
     wirkung: string;
     probe: string;
     mensch: string;
+    stufe: number;
   }[];
   elfchen?: {
     id: string;

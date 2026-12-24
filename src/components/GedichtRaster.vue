@@ -15,6 +15,8 @@ const props = defineProps<{
   stufe: number;
   /** Reimgruppen des Reimbaukastens. */
   gruppen?: { id: string; verse: string[]; fast: string[] }[];
+  /** Strophen, deren Sätze über das Versende laufen. */
+  umbruch?: { id: string; verse: string[] }[];
   augen?: { id: string; vers: string; falle: string; rein: string }[];
   zaehlverse?: { id: string; art: string; text: string }[];
   saetze?: { id: string; art: string; stufe: number; satz: string; kern: string; grund: string }[];
@@ -28,6 +30,9 @@ const props = defineProps<{
   checked: boolean;
 }>();
 const emit = defineEmits<{ answer: [Answer | undefined] }>();
+
+// Ab Stufe 2 kann eine Strophe auch keine der drei Formen haben.
+const formen = computed(() => ["paar", "kreuz", "umarmend", ...(props.stufe >= 2 ? ["keine"] : [])]);
 
 const task = computed(() => generate(props.seed, props));
 const t = (id: string, werte: Record<string, string | number> = {}) => fuellen(meldung(props.texte, id), werte);
@@ -183,7 +188,7 @@ const paare = ["a", "b", "c", "d"];
       </ol>
       <fieldset v-if="task.modus === 'form'" class="wahl">
         <legend>{{ t("form.frage") }}</legend>
-        <label v-for="f in ['paar', 'kreuz', 'umarmend']" :key="f" class="angebot">
+        <label v-for="f in formen" :key="f" class="angebot">
           <input type="radio" :name="`form-${seed}-${stufe}`" :checked="form === f" @change="waehleForm(f)" />
           {{ t(`form.${f}`) }}
         </label>

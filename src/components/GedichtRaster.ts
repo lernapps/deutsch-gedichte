@@ -32,6 +32,7 @@ export interface Props {
   modus: Modus;
   stufe: number;
   gruppen?: Gruppe[] | undefined;
+  umbruch?: { id: string; verse: string[] }[] | undefined;
   augen?: { id: string; vers: string; falle: string; rein: string }[] | undefined;
   zaehlverse?: { id: string; art: string; text: string }[] | undefined;
   saetze?: Satz[] | undefined;
@@ -51,7 +52,7 @@ export type Task =
   | { modus: "zaehlen"; strophen: string[][] }
   | { modus: "teilen"; woerter: string[]; marken: number[] }
   | { modus: "reim"; verse: Vers[] }
-  | { modus: "form"; verse: Vers[]; form: Form }
+  | { modus: "form"; verse: Vers[]; form: Form | "keine" }
   | { modus: "bild"; verse: BildVers[]; arten: string[] };
 
 export interface Mark {
@@ -127,7 +128,12 @@ function teilen(props: Props, next: () => number): Task {
   const alle: string[] = [];
   const marken: number[] = [];
   for (let s = 0; s < zahl; s++) {
-    const verse = strophe(gruppen, einer(formen, next), next, benutzt);
+    const form = einer(formen, next);
+    // Ab Stufe 2 laufen in der zweiten Strophe die Sätze über das Versende: Satzgrenzen verraten die Verse nicht.
+    const umbruch = s === 1 && props.umbruch ? einer(props.umbruch, next) : undefined;
+    const verse = umbruch
+      ? umbruch.verse.map((text) => ({ text: text.replace(/[.,!?]/g, ""), gruppe: "" }))
+      : strophe(gruppen, form, next, benutzt);
     benutzt.push(...verse.map((v) => v.gruppe));
     verse.forEach((v, i) => {
       // Ohne Großschreibung und Satzzeichen am Versanfang verrät nur der Reim, wo ein Vers endet.
@@ -177,6 +183,15 @@ function reim(props: Props, next: () => number): Task {
 }
 
 function reimform(props: Props, next: () => number): Task {
+  // Ab Stufe 2 passt manchmal keine der drei Formen: Nur Vers 2 und 4 reimen sich.
+  if (props.stufe >= 2 && next() < 0.25) {
+    const [a, b, c] = mischen(props.gruppen ?? [], next) as [Gruppe, Gruppe, Gruppe];
+    const [a1, a2] = mischen(a.verse, next) as [string, string];
+    const verse = [einer(b.verse, next), a1, einer(c.verse, next), a2];
+    const gruppen = [b.id, a.id, c.id, a.id];
+    const texte = gesetzt(verse);
+    return { modus: "form", form: "keine", verse: texte.map((text, i) => ({ text, gruppe: gruppen[i] ?? "" })) };
+  }
   const form = einer(props.stufe === 1 ? (["paar", "kreuz"] as const) : (["paar", "kreuz", "umarmend"] as const), next);
   const verse = strophe(props.gruppen ?? [], form, next);
   const texte = gesetzt(verse.map((v) => v.text));
@@ -194,7 +209,13 @@ function bild(props: Props, next: () => number): Task {
     saetze.filter((s) => s.art === "keins" && (props.stufe === 1 ? s.stufe === 1 : s.stufe <= props.stufe)),
     next,
   );
-  const zahl = props.stufe === 1 ? 1 : 2;
+  // Die Zahl der Bilder wechselt, damit „alle gefunden“ nicht abgezählt werden kann.
+  const zahl =
+    props.stufe === 1
+      ? 1 + Math.floor(next() * 2)
+      : props.stufe === 2
+        ? 1 + Math.floor(next() * 3)
+        : 2 + Math.floor(next() * 2);
   const bilder = mitBild.slice(0, zahl);
   const verse = mischen([...bilder, ...ohne.slice(0, 4 - bilder.length)], next);
   const texte = gesetzt(verse.map((v) => v.satz));

@@ -32,13 +32,13 @@ blocks:
     title: In drei Schritten
     blocks:
       - type: example
-        title: „Der Schnee liegt wie eine Decke auf dem Feld.“
+        title: „Die Turnhalle ist laut wie ein Bahnhof.“
         blocks:
           - type: text
             text: |
-              1. **Was wird verglichen?** Der Schnee und eine Decke.
-              2. **Was haben sie gemeinsam?** Beide bedecken, was darunter liegt.
-              3. **Was wirkt dadurch stärker?** Man sieht, dass der Schnee alles zudeckt und versteckt.
+              1. **Was wird verglichen?** Die Turnhalle und ein Bahnhof.
+              2. **Was haben sie gemeinsam?** In beiden reden und rufen viele durcheinander.
+              3. **Was wirkt dadurch stärker?** Man hört richtig, wie laut es in der Halle ist.
       - type: note
         title: Typischer Fehler
         blocks:
@@ -82,11 +82,13 @@ blocks:
     id: uebung
     title: Gemeinsamkeit und Wirkung
     blocks:
+      - type: text
+        text: Erst fragst du, was gemeint ist, dann, was beide gemeinsam haben, dann, was das Bild hervorhebt.
       - type: vue-component
-        id: bw-gemeinsam
+        id: bw-gemeint
         component: GedichtWahl
         props:
-          modus: gemeinsam
+          modus: gemeint
           stufe: 1
           bilder: { data: bilder }
           texte: { data: meldungen }
@@ -96,10 +98,10 @@ blocks:
           rejected:
             - { seed: 1, answer: 0 }
       - type: vue-component
-        id: bw-wirkung
+        id: bw-gemeinsam
         component: GedichtWahl
         props:
-          modus: wirkung
+          modus: gemeinsam
           stufe: 2
           bilder: { data: bilder }
           texte: { data: meldungen }
@@ -108,14 +110,12 @@ blocks:
             - { seed: 1, answer: 0 }
           rejected:
             - { seed: 1, answer: 1 }
-      - type: text
-        text: Manchmal musst du ein Bild erst umbauen.
       - type: vue-component
-        id: bw-umbau
+        id: bw-wirkung
         component: GedichtWahl
         props:
-          modus: umbau
-          stufe: 2
+          modus: wirkung
+          stufe: 3
           bilder: { data: bilder }
           texte: { data: meldungen }
         examples:
@@ -142,7 +142,7 @@ blocks:
                   {
                     "bilder":
                       [
-                        { "vers": 1, "von": 5, "bis": 6, "art": "metapher" },
+                        { "vers": 2, "von": 5, "bis": 6, "art": "metapher" },
                         { "vers": 3, "von": 3, "bis": 5, "art": "vergleich" },
                       ],
                   },
@@ -167,3 +167,23 @@ blocks:
           **Metapher:** Meine Lampe ist eine kleine Sonne auf dem Schreibtisch.
 
           Beide leuchten warm und hell. So spürt man, wie gemütlich das Licht ist.
+      - type: open-task
+        id: bw-deuten
+        task: |
+          In „Mondnacht“ heißt es von der Seele: „Flog durch die stillen Lande, / Als flöge sie nach Haus.“ Beschreibe das
+          Bild in drei Schritten: Was wird verglichen? Was haben beide gemeinsam? Was fühlt man dadurch?
+        points:
+          - {
+              text: "Ich nenne beide Seiten: die Seele und etwas, das heimfliegt.",
+              source: /bilder/bilder-wirken/#regel,
+            }
+          - { text: "Ich sage, was sie gemeinsam haben.", source: /bilder/bilder-wirken/#regel }
+          - {
+              text: "Ich sage, was man dadurch fühlt, nicht nur, dass es schön ist.",
+              source: /bilder/bilder-wirken/#regel,
+            }
+        solution: |
+          Zum Beispiel:
+
+          Verglichen wird das Gefühl der Seele mit einem Flug nach Hause, etwa wie bei einem Vogel. Beide sind leicht
+          und wissen, wohin sie wollen. Man fühlt sich dadurch ruhig und geborgen, als käme man endlich an.

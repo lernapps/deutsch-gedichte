@@ -41,16 +41,20 @@ Reim“. Ein Vergleich im Sinn der App ist bildhaft (anderer Bereich: „wie“,
 
 - `GedichtRaster` (`modus` zaehlen | teilen | reim | form | bild, `stufe` 1–3): Gedicht als Raster; Beispiel
   `verse/verse-strophen.yaml#vs-zaehlen-2`.
-- `GedichtWahl` (`modus` fastreim | luecke | tausch | art | gemeinsam | wirkung | umbau | persoWirkung | persoBau |
+- `GedichtWahl` (`modus` fastreim | luecke | tausch | art | gemeint | gemeinsam | wirkung | umbau | persoWirkung | persoBau |
   elfchen): eine Aufgabe, mehrere Angebote; Beispiel `reimformen/strophen-bauen.yaml#sb-tausch-1`.
 - `GedichtBauplan` (`modus` elfchen | parallel): Schreibhilfe ohne Antwort, speichert nichts; braucht `nojs`.
 - `Schreibfahrplan` (K-01, kopiert; Daten `schreibformen.yaml`) und `SchreibfahrplanAnzeige`; `TextReader` und
   `MarkingExercise` (K-16).
-- Daten: `src/data/reimgruppen.yaml` (rein reimende Verse, `fast` = nur fast), `zaehlverse`, `augenreime`, `saetze`,
+- Daten: `src/data/reimgruppen.yaml` (rein reimende Verse, `fast` = nur fast), `zaehlverse`, `augenreime`, `umbruch`
+  (Sätze über das Versende, für teilen), `saetze`,
   `bilder`, `personifikationen`, `elfchen`, `schreibformen`, `meldungen` (alle Texte der Komponenten).
 - Angebote einer Aufgabe sind gleich gebaut: Die richtige Antwort darf nicht an Länge oder Satzanfang erkennbar sein.
 - Jeder Block einer Übungskomponente hat `examples`; `seed: 1` hängt an der Aufgabe Nr. 1 (bei Datenänderung neu
   bestimmen). Feste Fragen: richtige Antwort nicht an fester Stelle.
+
+- `bilder.yaml`: je Bild auch `sache` und drei `sacheFalsch` (Aufgabe „gemeint“). Nicht immer die längste richtige Antwort.
+- `personifikationen.yaml`: `stufe` 2, wenn ein Wort wie „höflich“ oder „wütend“ das Gefühl entscheidet.
 
 ## Figures
 
@@ -71,3 +75,7 @@ check`. 6. Commit.
 ## Rules learned from mistakes
 
 - Beispiele mit `seed: 1` erst nach dem Bauen bestimmen, nicht schätzen.
+- Sätze aus Erklärung, Probe und Regel kommen in keiner Übung vor.
+- Die Übung darf nicht durch Nachschlagen, Abzählen oder Satzzeichen lösbar sein: Anzahl der Bilder wechselt,
+  Sätze laufen über das Versende, Stufen haben eigene Aufgaben.
+- Was die Seite erklärt, wird auch geübt.
