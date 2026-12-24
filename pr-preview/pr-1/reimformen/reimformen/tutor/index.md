@@ -86,9 +86,9 @@ Interaktiv: Du bist wie eine Blume, So hold und schön und rein; Ich schau’ di
 
 - Aufgabe `rf-form-2` (unten)
 
-Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
+Zum Schluss setzt du nur die Buchstaben. Manche Verse klingen fast gleich, hör genau hin.
 
-- Aufgabe `rf-form-3` (unten)
+- Aufgabe `rf-buchstaben` (unten)
 
 ### Aufgabe rf-probe
 
@@ -112,7 +112,7 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - ✗ Vers 1 und Vers 2 – „Blume“ und „rein“ klingen verschieden.
   - ✓ Vers 2 und Vers 4 – „rein“ und „hinein“ klingen ab dem ei gleich.
 - Lösung: Vers 2 und Vers 4
-- Erklärung: Nur jeder zweite Vers reimt sich. So eine Strophe ist weder Paarreim noch Kreuzreim.
+- Erklärung: Nur jeder zweite Vers reimt sich. Keine der drei Formen passt ganz. Manche nennen das einen halben Kreuzreim.
 - Link: [../?via=tutor#rf-heine](../?via=tutor#rf-heine)
 
 ### Aufgabe rf-form-1
@@ -132,7 +132,7 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - Nr. 4: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Teig wird zum Gemisch, 2. Die Eule sitzt im Baum, 3. Das Brot ist heute frisch, 4. Die Wanne ist voll Schaum. → Lösung: a b a b, Kreuzreim
   - Nr. 5: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Hof gibt es einen Knall, 2. Ein Floh will gerade starten, 3. Die Blätter liegen überall, 4. Die Gurke tanzt im Garten. → Lösung: a b a b, Kreuzreim
   - Nr. 6: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Winter fällt der Schnee, 2. Der Dackel bellt im Traum, 3. Die Oma kocht den Tee, 4. Die Eule sitzt im Baum. → Lösung: a b a b, Kreuzreim
-  - Nr. 7: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Fahne weht vom Turm, 2. Im Gras schläft ein Lindwurm, 3. Das Fohlen schläft im Stall, 4. Der Elefant sucht den Ball. → Lösung: a a b b, Paarreim
+  - Nr. 7: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Fahne weht vom Turm, 2. Im Apfel wohnt ein Wurm, 3. Die Blätter liegen überall, 4. Im Hof gibt es einen Knall. → Lösung: a a b b, Paarreim
   - Nr. 8: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Pinguin schleckt ein Eis, 2. Die Schraube sitzt ganz lose, 3. Die Kinder stehn im Kreis, 4. Die Tante malt die Rose. → Lösung: a b a b, Kreuzreim
   - Nr. 9: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Winter fällt der Schnee, 2. Die Oma kocht den Tee, 3. Der Roller hat eine Panne, 4. Ein Specht klopft an die Tanne. → Lösung: a a b b, Paarreim
   - Nr. 10: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Brot ist heute frisch, 2. Der Kobold kriegt den Koller, 3. Ein Hering deckt den Tisch, 4. Das Brot wird immer toller. → Lösung: a b a b, Kreuzreim
@@ -146,18 +146,18 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - Nr. 18: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Frosch hat einen Mund, 2. Der Teig wird zum Gemisch, 3. Der Regenschirm ist bunt, 4. Das Brot ist heute frisch. → Lösung: a b a b, Kreuzreim
   - Nr. 19: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Tür fällt leise zu, 2. Im Körbchen liegt der Hund, 3. Der Bär will seine Ruh, 4. Der Frosch hat einen Mund. → Lösung: a b a b, Kreuzreim
   - Nr. 20: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Suppe ist gemacht, 2. Die Wanne ist voll Schaum, 3. Der dicke Kater lacht, 4. Die Eule sitzt im Baum. → Lösung: a b a b, Kreuzreim
-  - Nr. 21: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Apfel wohnt ein Wurm, 2. Die Fahne weht vom Turm, 3. Die Torte ist ganz rund, 4. Der Frosch hat einen Mund. → Lösung: a a b b, Paarreim
-  - Nr. 22: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Tulpe liest ein Buch, 2. Die Kröte hockt am Stein, 3. Die Hexe kennt den Spruch, 4. Die Maus ist viel zu klein. → Lösung: a b a b, Kreuzreim
+  - Nr. 21: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Apfel wohnt ein Wurm, 2. Die Möwe liebt den Sturm, 3. Die Torte ist ganz rund, 4. Der Frosch hat einen Mund. → Lösung: a a b b, Paarreim
+  - Nr. 22: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Tulpe liest ein Buch, 2. Die Kröte hockt am Stein, 3. Die Hexe übt den Fluch, 4. Die Maus ist viel zu klein. → Lösung: a b a b, Kreuzreim
   - Nr. 23: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Schwan schwimmt auf dem See, 2. Im Keller niest die Maus, 3. Im Winter fällt der Schnee, 4. Die Socke will hier raus. → Lösung: a b a b, Kreuzreim
-  - Nr. 24: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Roller hat eine Panne, 2. Die Fahne weht vom Turm, 3. Ein Specht klopft an die Tanne, 4. Im Gras schläft ein Lindwurm. → Lösung: a b a b, Kreuzreim
+  - Nr. 24: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Roller hat eine Panne, 2. Die Möwe liebt den Sturm, 3. Ein Specht klopft an die Tanne, 4. Die Fahne weht vom Turm. → Lösung: a b a b, Kreuzreim
   - Nr. 25: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Bär will seine Ruh, 2. Im Keller niest die Maus, 3. Ein Hase sucht den Schuh, 4. Der Kuchen geht bald aus. → Lösung: a b a b, Kreuzreim
   - Nr. 26: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Kuchen geht bald aus, 2. Ein Specht klopft an die Tanne, 3. Im Keller niest die Maus, 4. Der Roller hat eine Panne. → Lösung: a b a b, Kreuzreim
   - Nr. 27: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Pinguin fährt Roller, 2. Die Kinder stehn im Kreis, 3. Der Kobold kriegt den Koller, 4. Der Ofen ist sehr heiß. → Lösung: a b a b, Kreuzreim
   - Nr. 28: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Specht klopft an die Tanne, 2. Im Winter fällt der Schnee, 3. Der Tee ist in der Kanne, 4. Der Schwan schwimmt auf dem See. → Lösung: a b a b, Kreuzreim
-  - Nr. 29: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Hexe kennt den Spruch, 2. Im Stroh wühlt ein Schwein, 3. Der Käse trägt ein Tuch, 4. Die Kröte hockt am Stein. → Lösung: a b a b, Kreuzreim
-  - Nr. 30: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Apfel wohnt ein Wurm, 2. Der Pinguin schleckt ein Eis, 3. Im Gras schläft ein Lindwurm, 4. Die Kinder stehn im Kreis. → Lösung: a b a b, Kreuzreim
+  - Nr. 29: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Hexe übt den Fluch, 2. Im Stroh wühlt ein Schwein, 3. Der Käse trägt ein Tuch, 4. Die Kröte hockt am Stein. → Lösung: a b a b, Kreuzreim
+  - Nr. 30: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Möwe liebt den Sturm, 2. Die Kinder stehn im Kreis, 3. Im Apfel wohnt ein Wurm, 4. Der Hamster kocht sich Reis. → Lösung: a b a b, Kreuzreim
   - Nr. 31: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Dachs trägt eine Hose, 2. Der Frosch hat einen Mund, 3. Die Tante malt die Rose, 4. Im Körbchen liegt der Hund. → Lösung: a b a b, Kreuzreim
-  - Nr. 32: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Apfel wohnt ein Wurm, 2. Der Spatz sitzt auf der Tonne, 3. Die Möwe liebt den Sturm, 4. Die Katze döst in der Sonne. → Lösung: a b a b, Kreuzreim
+  - Nr. 32: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Möwe liebt den Sturm, 2. Die Katze döst in der Sonne, 3. Im Apfel wohnt ein Wurm, 4. Der Spatz sitzt auf der Tonne. → Lösung: a b a b, Kreuzreim
   - Nr. 33: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Hase sucht den Schuh, 2. Ein Hering deckt den Tisch, 3. Die Tür fällt leise zu, 4. Der Teig wird zum Gemisch. → Lösung: a b a b, Kreuzreim
   - Nr. 34: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Die Socke will hier raus, 3. Im Winter fällt der Schnee, 4. Der Kater schleicht ums Haus. → Lösung: a b a b, Kreuzreim
   - Nr. 35: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Bär will seine Ruh, 2. Ein Hase sucht den Schuh, 3. Der Dachs trägt eine Hose, 4. Die Tante malt die Rose. → Lösung: a a b b, Paarreim
@@ -165,12 +165,12 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - Nr. 37: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Hamster kocht sich Reis, 2. Der Ofen ist sehr heiß, 3. Das Brot wird immer toller, 4. Ein Pinguin fährt Roller. → Lösung: a a b b, Paarreim
   - Nr. 38: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Eule sitzt im Baum, 2. Das Sofa braucht viel Raum, 3. Der Regenschirm ist bunt, 4. Der Frosch hat einen Mund. → Lösung: a a b b, Paarreim
   - Nr. 39: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Körbchen liegt der Hund, 2. Der dicke Kater lacht, 3. Der Frosch hat einen Mund, 4. Der Frosch ruft in der Nacht. → Lösung: a b a b, Kreuzreim
-  - Nr. 40: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Frosch hat einen Mund, 2. Der Regenschirm ist bunt, 3. Im Apfel wohnt ein Wurm, 4. Die Möwe liebt den Sturm. → Lösung: a a b b, Paarreim
+  - Nr. 40: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Frosch hat einen Mund, 2. Der Regenschirm ist bunt, 3. Die Fahne weht vom Turm, 4. Im Apfel wohnt ein Wurm. → Lösung: a a b b, Paarreim
   - Nr. 41: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Bad ist eine Wonne, 2. Die Katze döst in der Sonne, 3. Die Wanne ist voll Schaum, 4. Die Eule sitzt im Baum. → Lösung: a a b b, Paarreim
   - Nr. 42: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Specht klopft an die Tanne, 2. Der Tee ist in der Kanne, 3. Der Frosch ruft in der Nacht, 4. Die Suppe ist gemacht. → Lösung: a a b b, Paarreim
-  - Nr. 43: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Keller niest die Maus, 2. Der Kuchen geht bald aus, 3. Im Gras schläft ein Lindwurm, 4. Die Möwe liebt den Sturm. → Lösung: a a b b, Paarreim
-  - Nr. 44: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Floh will gerade starten, 2. Die Schnecke will nicht warten, 3. Die Hexe kennt den Spruch, 4. Die Tulpe liest ein Buch. → Lösung: a a b b, Paarreim
-  - Nr. 45: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Fahne weht vom Turm, 2. Der Pinguin schleckt ein Eis, 3. Im Apfel wohnt ein Wurm, 4. Die Kinder stehn im Kreis. → Lösung: a b a b, Kreuzreim
+  - Nr. 43: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Keller niest die Maus, 2. Der Kuchen geht bald aus, 3. Die Möwe liebt den Sturm, 4. Im Apfel wohnt ein Wurm. → Lösung: a a b b, Paarreim
+  - Nr. 44: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Floh will gerade starten, 2. Die Schnecke will nicht warten, 3. Die Hexe übt den Fluch, 4. Die Tulpe liest ein Buch. → Lösung: a a b b, Paarreim
+  - Nr. 45: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Apfel wohnt ein Wurm, 2. Der Ofen ist sehr heiß, 3. Die Fahne weht vom Turm, 4. Der Hamster kocht sich Reis. → Lösung: a b a b, Kreuzreim
   - Nr. 46: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Oma kocht den Tee, 2. Die Schraube sitzt ganz lose, 3. Am Waldrand grast ein Reh, 4. Die Tante malt die Rose. → Lösung: a b a b, Kreuzreim
   - Nr. 47: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Ofen ist sehr heiß, 2. Der Hamster kocht sich Reis, 3. Die Socke will hier raus, 4. Der Kuchen geht bald aus. → Lösung: a a b b, Paarreim
   - Nr. 48: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Tür fällt leise zu, 2. Der Bär will seine Ruh, 3. Die Wanne ist voll Schaum, 4. Das Sofa braucht viel Raum. → Lösung: a a b b, Paarreim
@@ -179,14 +179,14 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - Nr. 51: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Torte ist ganz rund, 2. Das Bad ist eine Wonne, 3. Der Frosch hat einen Mund, 4. Der Spatz sitzt auf der Tonne. → Lösung: a b a b, Kreuzreim
   - Nr. 52: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Wanne ist voll Schaum, 2. Die Eule sitzt im Baum, 3. Der dicke Kater lacht, 4. Der Frosch ruft in der Nacht. → Lösung: a a b b, Paarreim
   - Nr. 53: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Oma kocht den Tee, 2. Der Kater schleicht ums Haus, 3. Im Winter fällt der Schnee, 4. Die Socke will hier raus. → Lösung: a b a b, Kreuzreim
-  - Nr. 54: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Brot ist heute frisch, 2. Die Fahne weht vom Turm, 3. Der Teig wird zum Gemisch, 4. Im Apfel wohnt ein Wurm. → Lösung: a b a b, Kreuzreim
+  - Nr. 54: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Brot ist heute frisch, 2. Im Apfel wohnt ein Wurm, 3. Der Teig wird zum Gemisch, 4. Die Fahne weht vom Turm. → Lösung: a b a b, Kreuzreim
   - Nr. 55: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Zaun steht eine Kuh, 2. Der Pinguin schleckt ein Eis, 3. Der Bär will seine Ruh, 4. Der Ofen ist sehr heiß. → Lösung: a b a b, Kreuzreim
   - Nr. 56: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Stroh wühlt ein Schwein, 2. Ein Hering deckt den Tisch, 3. Die Kröte hockt am Stein, 4. Das Brot ist heute frisch. → Lösung: a b a b, Kreuzreim
-  - Nr. 57: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Hamster kocht sich Reis, 2. Der Pinguin schleckt ein Eis, 3. Die Möwe liebt den Sturm, 4. Die Fahne weht vom Turm. → Lösung: a a b b, Paarreim
+  - Nr. 57: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Hamster kocht sich Reis, 2. Der Pinguin schleckt ein Eis, 3. Die Fahne weht vom Turm, 4. Im Apfel wohnt ein Wurm. → Lösung: a a b b, Paarreim
   - Nr. 58: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Socke will hier raus, 2. Im Schrank klappert die Dose, 3. Der Kuchen geht bald aus, 4. Die Schraube sitzt ganz lose. → Lösung: a b a b, Kreuzreim
   - Nr. 59: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Floh will gerade starten, 2. Der Frosch hat einen Mund, 3. Die Schnecke will nicht warten, 4. Der Regenschirm ist bunt. → Lösung: a b a b, Kreuzreim
   - Nr. 60: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Eimer wird noch voller, 2. Der Kobold kriegt den Koller, 3. Die Ente hockt in der Wanne, 4. Ein Specht klopft an die Tanne. → Lösung: a a b b, Paarreim
-  - Nr. 61: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Gras schläft ein Lindwurm, 2. Die Schnecke will nicht warten, 3. Im Apfel wohnt ein Wurm, 4. Drei Igel spielen Karten. → Lösung: a b a b, Kreuzreim
+  - Nr. 61: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Möwe liebt den Sturm, 2. Drei Igel spielen Karten, 3. Die Fahne weht vom Turm, 4. Die Schnecke will nicht warten. → Lösung: a b a b, Kreuzreim
   - Nr. 62: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Hof gibt es einen Knall, 2. Die Oma kocht den Tee, 3. Das Fohlen schläft im Stall, 4. Im Winter fällt der Schnee. → Lösung: a b a b, Kreuzreim
   - Nr. 63: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Frosch hat einen Mund, 2. Die Torte ist ganz rund, 3. Die Maus ist viel zu klein, 4. Die Kröte hockt am Stein. → Lösung: a a b b, Paarreim
   - Nr. 64: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Schraube sitzt ganz lose, 2. Im Winter fällt der Schnee, 3. Die Tante malt die Rose, 4. Die Oma kocht den Tee. → Lösung: a b a b, Kreuzreim
@@ -208,17 +208,17 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - Nr. 1: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Körbchen liegt der Hund, 2. Der Regenschirm ist bunt, 3. Der Dachs trägt eine Hose, 4. Im Schrank klappert die Dose. → Lösung: a a b b, Paarreim
   - Nr. 2: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Roller hat eine Panne, 2. Der Dackel bellt im Traum, 3. Die Eule sitzt im Baum, 4. Der Tee ist in der Kanne. → Lösung: a b b a, umarmender Reim
   - Nr. 3: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Hase sucht den Schuh, 2. Die Suppe ist gemacht, 3. Am Zaun steht eine Kuh, 4. Der dicke Kater lacht. → Lösung: a b a b, Kreuzreim
-  - Nr. 4: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Möwe liebt den Sturm, 2. Der Dackel bellt im Traum, 3. Die Wanne ist voll Schaum, 4. Im Gras schläft ein Lindwurm. → Lösung: a b b a, umarmender Reim
+  - Nr. 4: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Fahne weht vom Turm, 2. Der Dackel bellt im Traum, 3. Das Sofa braucht viel Raum, 4. Die Möwe liebt den Sturm. → Lösung: a b b a, umarmender Reim
   - Nr. 5: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Die Torte ist ganz rund, 3. Im Winter fällt der Schnee, 4. Im Körbchen liegt der Hund. → Lösung: a b a b, Kreuzreim
   - Nr. 6: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Stroh wühlt ein Schwein, 2. Im Winter fällt der Schnee, 3. Der Schwan schwimmt auf dem See, 4. Die Kröte hockt am Stein. → Lösung: a b b a, umarmender Reim
   - Nr. 7: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Schrank klappert die Dose, 2. Der Dackel bellt im Traum, 3. Die Tante malt die Rose, 4. Die Wanne ist voll Schaum. → Lösung: a b a b, Kreuzreim
   - Nr. 8: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Stroh wühlt ein Schwein, 2. Der Storch hebt nun ein Bein, 3. Der Frosch hat einen Mund, 4. Im Körbchen liegt der Hund. → Lösung: a a b b, Paarreim
   - Nr. 9: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Storch hebt nun ein Bein, 2. Die Kröte hockt am Stein, 3. Die Socke will hier raus, 4. Der Kuchen geht bald aus. → Lösung: a a b b, Paarreim
-  - Nr. 10: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Fahne weht vom Turm, 2. Der Hamster kocht sich Reis, 3. Im Gras schläft ein Lindwurm, 4. Die Kinder stehn im Kreis. → Lösung: a b a b, Kreuzreim
-  - Nr. 11: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Hof gibt es einen Knall, 2. Das Fohlen schläft im Stall, 3. Im Apfel wohnt ein Wurm, 4. Die Möwe liebt den Sturm. → Lösung: a a b b, Paarreim
+  - Nr. 10: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Fahne weht vom Turm, 2. Der Ofen ist sehr heiß, 3. Im Apfel wohnt ein Wurm, 4. Der Hamster kocht sich Reis. → Lösung: a b a b, Kreuzreim
+  - Nr. 11: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Hof gibt es einen Knall, 2. Das Fohlen schläft im Stall, 3. Die Fahne weht vom Turm, 4. Im Apfel wohnt ein Wurm. → Lösung: a a b b, Paarreim
   - Nr. 12: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Katze döst in der Sonne, 2. Der Bär will seine Ruh, 3. Der Spatz sitzt auf der Tonne, 4. Am Zaun steht eine Kuh. → Lösung: a b a b, Kreuzreim
   - Nr. 13: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Kobold kriegt den Koller, 2. Ein Pinguin fährt Roller, 3. Am Waldrand grast ein Reh, 4. Die Oma kocht den Tee. → Lösung: a a b b, Paarreim
-  - Nr. 14: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Blätter liegen überall, 2. Die Möwe liebt den Sturm, 3. Der Elefant sucht den Ball, 4. Im Gras schläft ein Lindwurm. → Lösung: a b a b, Kreuzreim
+  - Nr. 14: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Blätter liegen überall, 2. Die Möwe liebt den Sturm, 3. Der Elefant sucht den Ball, 4. Im Apfel wohnt ein Wurm. → Lösung: a b a b, Kreuzreim
   - Nr. 15: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Schwan schwimmt auf dem See, 2. Am Waldrand grast ein Reh, 3. Die Katze döst in der Sonne, 4. Der Spatz sitzt auf der Tonne. → Lösung: a a b b, Paarreim
   - Nr. 16: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Kinder stehn im Kreis, 2. Der Ofen ist sehr heiß, 3. Drei Igel spielen Karten, 4. Die Schnecke will nicht warten. → Lösung: a a b b, Paarreim
   - Nr. 17: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Specht klopft an die Tanne, 2. Die Ente hockt in der Wanne, 3. Das Bad ist eine Wonne, 4. Die Katze döst in der Sonne. → Lösung: a a b b, Paarreim
@@ -227,23 +227,23 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - Nr. 20: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Körbchen liegt der Hund, 2. Die Maus ist viel zu klein, 3. Der Frosch hat einen Mund, 4. Die Kröte hockt am Stein. → Lösung: a b a b, Kreuzreim
   - Nr. 21: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Frosch ruft in der Nacht, 2. Die Gurke tanzt im Garten, 3. Die Schnecke will nicht warten, 4. Der dicke Kater lacht. → Lösung: a b b a, umarmender Reim
   - Nr. 22: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Schraube sitzt ganz lose, 2. Der Schwan schwimmt auf dem See, 3. Die Oma kocht den Tee, 4. Im Schrank klappert die Dose. → Lösung: a b b a, umarmender Reim
-  - Nr. 23: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Im Winter fällt der Schnee, 3. Im Gras schläft ein Lindwurm, 4. Die Fahne weht vom Turm. → Lösung: a a b b, Paarreim
+  - Nr. 23: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Im Winter fällt der Schnee, 3. Die Möwe liebt den Sturm, 4. Im Apfel wohnt ein Wurm. → Lösung: a a b b, Paarreim
   - Nr. 24: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Maus ist viel zu klein, 2. Der Storch hebt nun ein Bein, 3. Der dicke Kater lacht, 4. Die Suppe ist gemacht. → Lösung: a a b b, Paarreim
   - Nr. 25: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Hase sucht den Schuh, 2. Der Storch hebt nun ein Bein, 3. Die Kröte hockt am Stein, 4. Die Tür fällt leise zu. → Lösung: a b b a, umarmender Reim
   - Nr. 26: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Kobold kriegt den Koller, 2. Ein Pinguin fährt Roller, 3. Der Dachs trägt eine Hose, 4. Die Tante malt die Rose. → Lösung: a a b b, Paarreim
   - Nr. 27: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Hof gibt es einen Knall, 2. Die Ente hockt in der Wanne, 3. Der Roller hat eine Panne, 4. Die Blätter liegen überall. → Lösung: a b b a, umarmender Reim
   - Nr. 28: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Brot wird immer toller, 2. Der Kater schleicht ums Haus, 3. Die Socke will hier raus, 4. Der Eimer wird noch voller. → Lösung: a b b a, umarmender Reim
-  - Nr. 29: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Gras schläft ein Lindwurm, 2. Das Pony kommt zu Besuch, 3. Die Möwe liebt den Sturm, 4. Die Tulpe liest ein Buch. → Lösung: a b a b, Kreuzreim
+  - Nr. 29: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Fahne weht vom Turm, 2. Der Käse trägt ein Tuch, 3. Die Möwe liebt den Sturm, 4. Die Tulpe liest ein Buch. → Lösung: a b a b, Kreuzreim
   - Nr. 30: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Suppe ist gemacht, 2. Die Schnecke will nicht warten, 3. Drei Igel spielen Karten, 4. Die Uhr schlägt leise acht. → Lösung: a b b a, umarmender Reim
   - Nr. 31: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Zaun steht eine Kuh, 2. Die Tür fällt leise zu, 3. Die Torte ist ganz rund, 4. Im Körbchen liegt der Hund. → Lösung: a a b b, Paarreim
   - Nr. 32: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Hamster kocht sich Reis, 2. Das Bad ist eine Wonne, 3. Der Ofen ist sehr heiß, 4. Die Katze döst in der Sonne. → Lösung: a b a b, Kreuzreim
   - Nr. 33: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Eimer schwimmt ein Fisch, 2. Ein Floh will gerade starten, 3. Die Gurke tanzt im Garten, 4. Ein Hering deckt den Tisch. → Lösung: a b b a, umarmender Reim
-  - Nr. 34: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Hexe kennt den Spruch, 2. Der Käse trägt ein Tuch, 3. Der Bär will seine Ruh, 4. Am Zaun steht eine Kuh. → Lösung: a a b b, Paarreim
-  - Nr. 35: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Fahne weht vom Turm, 2. Der Käse trägt ein Tuch, 3. Im Apfel wohnt ein Wurm, 4. Die Tulpe liest ein Buch. → Lösung: a b a b, Kreuzreim
+  - Nr. 34: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Hexe übt den Fluch, 2. Der Käse trägt ein Tuch, 3. Der Bär will seine Ruh, 4. Am Zaun steht eine Kuh. → Lösung: a a b b, Paarreim
+  - Nr. 35: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Apfel wohnt ein Wurm, 2. Die Tulpe liest ein Buch, 3. Die Möwe liebt den Sturm, 4. Das Pony kommt zu Besuch. → Lösung: a b a b, Kreuzreim
   - Nr. 36: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Dackel bellt im Traum, 2. Ein Floh will gerade starten, 3. Drei Igel spielen Karten, 4. Die Eule sitzt im Baum. → Lösung: a b b a, umarmender Reim
-  - Nr. 37: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Die Hexe kennt den Spruch, 3. Die Tulpe liest ein Buch, 4. Die Oma kocht den Tee. → Lösung: a b b a, umarmender Reim
+  - Nr. 37: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Die Hexe übt den Fluch, 3. Die Tulpe liest ein Buch, 4. Die Oma kocht den Tee. → Lösung: a b b a, umarmender Reim
   - Nr. 38: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Frosch ruft in der Nacht, 2. Die Schnecke will nicht warten, 3. Die Gurke tanzt im Garten, 4. Der dicke Kater lacht. → Lösung: a b b a, umarmender Reim
-  - Nr. 39: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Die Hexe kennt den Spruch, 3. Die Oma kocht den Tee, 4. Der Käse trägt ein Tuch. → Lösung: a b a b, Kreuzreim
+  - Nr. 39: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Die Hexe übt den Fluch, 3. Die Oma kocht den Tee, 4. Der Käse trägt ein Tuch. → Lösung: a b a b, Kreuzreim
   - Nr. 40: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Ofen ist sehr heiß, 2. Der Teig wird zum Gemisch, 3. Der Pinguin schleckt ein Eis, 4. Im Eimer schwimmt ein Fisch. → Lösung: a b a b, Kreuzreim
   - Nr. 41: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Bär will seine Ruh, 2. Das Fohlen schläft im Stall, 3. Im Hof gibt es einen Knall, 4. Ein Hase sucht den Schuh. → Lösung: a b b a, umarmender Reim
   - Nr. 42: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Oma kocht den Tee, 2. Im Winter fällt der Schnee, 3. Der Spatz sitzt auf der Tonne, 4. Die Katze döst in der Sonne. → Lösung: a a b b, Paarreim
@@ -253,7 +253,7 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - Nr. 46: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Wanne ist voll Schaum, 2. Das Brot ist heute frisch, 3. Im Eimer schwimmt ein Fisch, 4. Das Sofa braucht viel Raum. → Lösung: a b b a, umarmender Reim
   - Nr. 47: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Kinder stehn im Kreis, 2. Der Hamster kocht sich Reis, 3. Die Ente hockt in der Wanne, 4. Ein Specht klopft an die Tanne. → Lösung: a a b b, Paarreim
   - Nr. 48: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Schrank klappert die Dose, 2. Im Eimer schwimmt ein Fisch, 3. Ein Hering deckt den Tisch, 4. Die Schraube sitzt ganz lose. → Lösung: a b b a, umarmender Reim
-  - Nr. 49: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Hexe kennt den Spruch, 2. Die Gurke tanzt im Garten, 3. Das Pony kommt zu Besuch, 4. Die Schnecke will nicht warten. → Lösung: a b a b, Kreuzreim
+  - Nr. 49: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Hexe übt den Fluch, 2. Die Gurke tanzt im Garten, 3. Das Pony kommt zu Besuch, 4. Die Schnecke will nicht warten. → Lösung: a b a b, Kreuzreim
   - Nr. 50: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Eule sitzt im Baum, 2. Das Sofa braucht viel Raum, 3. Das Brot wird immer toller, 4. Ein Pinguin fährt Roller. → Lösung: a a b b, Paarreim
   - Nr. 51: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Socke will hier raus, 2. Der Kuchen geht bald aus, 3. Der Elefant sucht den Ball, 4. Im Hof gibt es einen Knall. → Lösung: a a b b, Paarreim
   - Nr. 52: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Hase sucht den Schuh, 2. Der Elefant sucht den Ball, 3. Die Blätter liegen überall, 4. Am Zaun steht eine Kuh. → Lösung: a b b a, umarmender Reim
@@ -266,14 +266,14 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - Nr. 59: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Dackel bellt im Traum, 2. Der Elefant sucht den Ball, 3. Im Hof gibt es einen Knall, 4. Das Sofa braucht viel Raum. → Lösung: a b b a, umarmender Reim
   - Nr. 60: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Kröte hockt am Stein, 2. Der dicke Kater lacht, 3. Die Maus ist viel zu klein, 4. Der Frosch ruft in der Nacht. → Lösung: a b a b, Kreuzreim
   - Nr. 61: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Storch hebt nun ein Bein, 2. Die Tante malt die Rose, 3. Die Schraube sitzt ganz lose, 4. Die Maus ist viel zu klein. → Lösung: a b b a, umarmender Reim
-  - Nr. 62: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Wanne ist voll Schaum, 2. Die Tulpe liest ein Buch, 3. Das Sofa braucht viel Raum, 4. Die Hexe kennt den Spruch. → Lösung: a b a b, Kreuzreim
+  - Nr. 62: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Wanne ist voll Schaum, 2. Die Tulpe liest ein Buch, 3. Das Sofa braucht viel Raum, 4. Die Hexe übt den Fluch. → Lösung: a b a b, Kreuzreim
   - Nr. 63: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Floh will gerade starten, 2. Die Gurke tanzt im Garten, 3. Der Kuchen geht bald aus, 4. Der Kater schleicht ums Haus. → Lösung: a a b b, Paarreim
-  - Nr. 64: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Stroh wühlt ein Schwein, 2. Die Fahne weht vom Turm, 3. Im Apfel wohnt ein Wurm, 4. Die Kröte hockt am Stein. → Lösung: a b b a, umarmender Reim
+  - Nr. 64: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Stroh wühlt ein Schwein, 2. Im Apfel wohnt ein Wurm, 3. Die Fahne weht vom Turm, 4. Die Kröte hockt am Stein. → Lösung: a b b a, umarmender Reim
   - Nr. 65: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Frosch hat einen Mund, 2. Die Kröte hockt am Stein, 3. Im Stroh wühlt ein Schwein, 4. Im Körbchen liegt der Hund. → Lösung: a b b a, umarmender Reim
   - Nr. 66: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Kröte hockt am Stein, 2. Der Storch hebt nun ein Bein, 3. Drei Igel spielen Karten, 4. Die Schnecke will nicht warten. → Lösung: a a b b, Paarreim
   - Nr. 67: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Bär will seine Ruh, 2. Die Tür fällt leise zu, 3. Der Dackel bellt im Traum, 4. Die Eule sitzt im Baum. → Lösung: a a b b, Paarreim
 
-### Aufgabe rf-form-3
+### Aufgabe rf-buchstaben
 
 - Was zu tun ist: Ein Gedicht als Raster: Verse und Strophen zählen, Fließtext in Verse teilen, Reimbuchstaben setzen, die Reimform bestimmen oder sprachliche Bilder markieren.
 - Antwortformat: Zahlen, Markierungen oder Buchstaben, dann „Prüfen“.
@@ -282,72 +282,72 @@ Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
   - F1: Sätze statt Zeilen gezählt.
   - F2: Fast gleichen Klang oder gleiche Schrift für einen Reim gehalten.
   - F3: Vergleich und Metapher verwechselt.
-- Link zu Nummer n: `../?rf-form-3=n&via=tutor#rf-form-3`
+- Link zu Nummer n: `../?rf-buchstaben=n&via=tutor#rf-buchstaben`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Maus ist viel zu klein, 2. Die Socke will hier raus, 3. Die Kröte hockt am Stein, 4. Im Keller niest die Maus. → Lösung: a b a b, Kreuzreim
-  - Nr. 2: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Tee ist in der Kanne, 2. Der Roller hat eine Panne, 3. Der Spatz sitzt auf der Tonne, 4. Das Bad ist eine Wonne. → Lösung: a a b b, Paarreim
-  - Nr. 3: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Maus ist viel zu klein, 2. Die Torte ist ganz rund, 3. Im Körbchen liegt der Hund, 4. Im Stroh wühlt ein Schwein. → Lösung: a b b a, umarmender Reim
-  - Nr. 4: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Bär will seine Ruh, 2. Am Zaun steht eine Kuh, 3. Der Kater schleicht ums Haus, 4. Im Keller niest die Maus. → Lösung: a a b b, Paarreim
-  - Nr. 5: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Kröte hockt am Stein, 2. Die Blätter liegen überall, 3. Das Fohlen schläft im Stall, 4. Die Maus ist viel zu klein. → Lösung: a b b a, umarmender Reim
-  - Nr. 6: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Bad ist eine Wonne, 2. Der dicke Kater lacht, 3. Der Spatz sitzt auf der Tonne, 4. Der Frosch ruft in der Nacht. → Lösung: a b a b, Kreuzreim
-  - Nr. 7: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Eimer wird noch voller, 2. Im Körbchen liegt der Hund, 3. Der Regenschirm ist bunt, 4. Der Kobold kriegt den Koller. → Lösung: a b b a, umarmender Reim
-  - Nr. 8: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Kuchen geht bald aus, 2. Die Gurke tanzt im Garten, 3. Die Socke will hier raus, 4. Die Schnecke will nicht warten. → Lösung: a b a b, Kreuzreim
-  - Nr. 9: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Uhr schlägt leise acht, 2. Die Eule sitzt im Baum, 3. Die Wanne ist voll Schaum, 4. Die Suppe ist gemacht. → Lösung: a b b a, umarmender Reim
-  - Nr. 10: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Käse trägt ein Tuch, 2. Die Hexe kennt den Spruch, 3. Am Waldrand grast ein Reh, 4. Der Schwan schwimmt auf dem See. → Lösung: a a b b, Paarreim
-  - Nr. 11: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Hamster kocht sich Reis, 2. Der Tee ist in der Kanne, 3. Der Pinguin schleckt ein Eis, 4. Ein Specht klopft an die Tanne. → Lösung: a b a b, Kreuzreim
-  - Nr. 12: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Eimer schwimmt ein Fisch, 2. Ein Hering deckt den Tisch, 3. Die Wanne ist voll Schaum, 4. Die Eule sitzt im Baum. → Lösung: a a b b, Paarreim
-  - Nr. 13: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Spatz sitzt auf der Tonne, 2. Die Kinder stehn im Kreis, 3. Der Pinguin schleckt ein Eis, 4. Die Katze döst in der Sonne. → Lösung: a b b a, umarmender Reim
-  - Nr. 14: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Uhr schlägt leise acht, 2. Der Kuchen geht bald aus, 3. Der Frosch ruft in der Nacht, 4. Der Kater schleicht ums Haus. → Lösung: a b a b, Kreuzreim
-  - Nr. 15: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Regenschirm ist bunt, 2. Die Hexe kennt den Spruch, 3. Im Körbchen liegt der Hund, 4. Das Pony kommt zu Besuch. → Lösung: a b a b, Kreuzreim
-  - Nr. 16: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Winter fällt der Schnee, 2. Ein Floh will gerade starten, 3. Drei Igel spielen Karten, 4. Der Schwan schwimmt auf dem See. → Lösung: a b b a, umarmender Reim
-  - Nr. 17: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Winter fällt der Schnee, 2. Der Frosch ruft in der Nacht, 3. Der Schwan schwimmt auf dem See, 4. Die Suppe ist gemacht. → Lösung: a b a b, Kreuzreim
-  - Nr. 18: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Käse trägt ein Tuch, 2. Im Eimer schwimmt ein Fisch, 3. Das Pony kommt zu Besuch, 4. Der Teig wird zum Gemisch. → Lösung: a b a b, Kreuzreim
-  - Nr. 19: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Wanne ist voll Schaum, 2. Ein Floh will gerade starten, 3. Das Sofa braucht viel Raum, 4. Drei Igel spielen Karten. → Lösung: a b a b, Kreuzreim
-  - Nr. 20: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Hamster kocht sich Reis, 2. Die Katze döst in der Sonne, 3. Der Pinguin schleckt ein Eis, 4. Der Spatz sitzt auf der Tonne. → Lösung: a b a b, Kreuzreim
-  - Nr. 21: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Stroh wühlt ein Schwein, 2. Der Käse trägt ein Tuch, 3. Die Maus ist viel zu klein, 4. Die Hexe kennt den Spruch. → Lösung: a b a b, Kreuzreim
-  - Nr. 22: Setze die Buchstaben und bestimme dann die Reimform. 1. Der dicke Kater lacht, 2. Der Frosch ruft in der Nacht, 3. Die Tante malt die Rose, 4. Die Schraube sitzt ganz lose. → Lösung: a a b b, Paarreim
-  - Nr. 23: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Apfel wohnt ein Wurm, 2. Die Wanne ist voll Schaum, 3. Die Möwe liebt den Sturm, 4. Das Sofa braucht viel Raum. → Lösung: a b a b, Kreuzreim
-  - Nr. 24: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Schnecke will nicht warten, 2. Drei Igel spielen Karten, 3. Die Hexe kennt den Spruch, 4. Die Tulpe liest ein Buch. → Lösung: a a b b, Paarreim
-  - Nr. 25: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Hexe kennt den Spruch, 2. Der Käse trägt ein Tuch, 3. Der Schwan schwimmt auf dem See, 4. Im Winter fällt der Schnee. → Lösung: a a b b, Paarreim
-  - Nr. 26: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Frosch ruft in der Nacht, 2. Ein Pinguin fährt Roller, 3. Das Brot wird immer toller, 4. Die Uhr schlägt leise acht. → Lösung: a b b a, umarmender Reim
-  - Nr. 27: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Kuchen geht bald aus, 2. Im Keller niest die Maus, 3. Das Pony kommt zu Besuch, 4. Die Tulpe liest ein Buch. → Lösung: a a b b, Paarreim
-  - Nr. 28: Setze die Buchstaben und bestimme dann die Reimform. 1. Drei Igel spielen Karten, 2. Der Spatz sitzt auf der Tonne, 3. Die Katze döst in der Sonne, 4. Die Schnecke will nicht warten. → Lösung: a b b a, umarmender Reim
-  - Nr. 29: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Torte ist ganz rund, 2. Der Eimer wird noch voller, 3. Im Körbchen liegt der Hund, 4. Das Brot wird immer toller. → Lösung: a b a b, Kreuzreim
-  - Nr. 30: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Die Oma kocht den Tee, 3. Der Tee ist in der Kanne, 4. Ein Specht klopft an die Tanne. → Lösung: a a b b, Paarreim
-  - Nr. 31: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Pinguin schleckt ein Eis, 2. Der Hamster kocht sich Reis, 3. Der Käse trägt ein Tuch, 4. Das Pony kommt zu Besuch. → Lösung: a a b b, Paarreim
-  - Nr. 32: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Schraube sitzt ganz lose, 2. Im Winter fällt der Schnee, 3. Die Tante malt die Rose, 4. Der Schwan schwimmt auf dem See. → Lösung: a b a b, Kreuzreim
-  - Nr. 33: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Käse trägt ein Tuch, 2. Im Gras schläft ein Lindwurm, 3. Die Tulpe liest ein Buch, 4. Die Fahne weht vom Turm. → Lösung: a b a b, Kreuzreim
-  - Nr. 34: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Zaun steht eine Kuh, 2. Ein Hase sucht den Schuh, 3. Im Apfel wohnt ein Wurm, 4. Die Fahne weht vom Turm. → Lösung: a a b b, Paarreim
-  - Nr. 35: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Pony kommt zu Besuch, 2. Der Kuchen geht bald aus, 3. Der Kater schleicht ums Haus, 4. Der Käse trägt ein Tuch. → Lösung: a b b a, umarmender Reim
-  - Nr. 36: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Maus ist viel zu klein, 2. Der Frosch hat einen Mund, 3. Die Torte ist ganz rund, 4. Im Stroh wühlt ein Schwein. → Lösung: a b b a, umarmender Reim
-  - Nr. 37: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Teig wird zum Gemisch, 2. Ein Hering deckt den Tisch, 3. Im Hof gibt es einen Knall, 4. Das Fohlen schläft im Stall. → Lösung: a a b b, Paarreim
-  - Nr. 38: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Hof gibt es einen Knall, 2. Im Winter fällt der Schnee, 3. Am Waldrand grast ein Reh, 4. Der Elefant sucht den Ball. → Lösung: a b b a, umarmender Reim
-  - Nr. 39: Setze die Buchstaben und bestimme dann die Reimform. 1. Der dicke Kater lacht, 2. Der Käse trägt ein Tuch, 3. Die Uhr schlägt leise acht, 4. Die Tulpe liest ein Buch. → Lösung: a b a b, Kreuzreim
-  - Nr. 40: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Kuchen geht bald aus, 2. Die Kinder stehn im Kreis, 3. Der Pinguin schleckt ein Eis, 4. Die Socke will hier raus. → Lösung: a b b a, umarmender Reim
-  - Nr. 41: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Oma kocht den Tee, 2. Im Winter fällt der Schnee, 3. Drei Igel spielen Karten, 4. Die Schnecke will nicht warten. → Lösung: a a b b, Paarreim
-  - Nr. 42: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Bad ist eine Wonne, 2. Der Spatz sitzt auf der Tonne, 3. Die Wanne ist voll Schaum, 4. Das Sofa braucht viel Raum. → Lösung: a a b b, Paarreim
-  - Nr. 43: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Oma kocht den Tee, 2. Am Waldrand grast ein Reh, 3. Das Brot wird immer toller, 4. Ein Pinguin fährt Roller. → Lösung: a a b b, Paarreim
-  - Nr. 44: Setze die Buchstaben und bestimme dann die Reimform. 1. Der dicke Kater lacht, 2. Der Eimer wird noch voller, 3. Die Uhr schlägt leise acht, 4. Ein Pinguin fährt Roller. → Lösung: a b a b, Kreuzreim
-  - Nr. 45: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Käse trägt ein Tuch, 2. Die Tulpe liest ein Buch, 3. Die Oma kocht den Tee, 4. Im Winter fällt der Schnee. → Lösung: a a b b, Paarreim
-  - Nr. 46: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Hase sucht den Schuh, 2. Die Kinder stehn im Kreis, 3. Der Pinguin schleckt ein Eis, 4. Am Zaun steht eine Kuh. → Lösung: a b b a, umarmender Reim
-  - Nr. 47: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Pinguin schleckt ein Eis, 2. Der Schwan schwimmt auf dem See, 3. Die Kinder stehn im Kreis, 4. Im Winter fällt der Schnee. → Lösung: a b a b, Kreuzreim
-  - Nr. 48: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Waldrand grast ein Reh, 2. Der Kuchen geht bald aus, 3. Der Schwan schwimmt auf dem See, 4. Der Kater schleicht ums Haus. → Lösung: a b a b, Kreuzreim
-  - Nr. 49: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Suppe ist gemacht, 2. Der Frosch ruft in der Nacht, 3. Das Brot ist heute frisch, 4. Ein Hering deckt den Tisch. → Lösung: a a b b, Paarreim
-  - Nr. 50: Setze die Buchstaben und bestimme dann die Reimform. 1. Am Zaun steht eine Kuh, 2. Der Storch hebt nun ein Bein, 3. Die Maus ist viel zu klein, 4. Ein Hase sucht den Schuh. → Lösung: a b b a, umarmender Reim
-  - Nr. 51: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Spatz sitzt auf der Tonne, 2. Das Bad ist eine Wonne, 3. Der Pinguin schleckt ein Eis, 4. Der Ofen ist sehr heiß. → Lösung: a a b b, Paarreim
-  - Nr. 52: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Schrank klappert die Dose, 2. Die Tante malt die Rose, 3. Die Kröte hockt am Stein, 4. Der Storch hebt nun ein Bein. → Lösung: a a b b, Paarreim
-  - Nr. 53: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Eimer schwimmt ein Fisch, 2. Ein Hering deckt den Tisch, 3. Der Elefant sucht den Ball, 4. Die Blätter liegen überall. → Lösung: a a b b, Paarreim
-  - Nr. 54: Setze die Buchstaben und bestimme dann die Reimform. 1. Drei Igel spielen Karten, 2. Die Gurke tanzt im Garten, 3. Der Frosch ruft in der Nacht, 4. Die Suppe ist gemacht. → Lösung: a a b b, Paarreim
-  - Nr. 55: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Ofen ist sehr heiß, 2. Der Roller hat eine Panne, 3. Die Ente hockt in der Wanne, 4. Der Pinguin schleckt ein Eis. → Lösung: a b b a, umarmender Reim
-  - Nr. 56: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Suppe ist gemacht, 2. Die Tante malt die Rose, 3. Der Dachs trägt eine Hose, 4. Der Frosch ruft in der Nacht. → Lösung: a b b a, umarmender Reim
-  - Nr. 57: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Winter fällt der Schnee, 2. Der Eimer wird noch voller, 3. Das Brot wird immer toller, 4. Die Oma kocht den Tee. → Lösung: a b b a, umarmender Reim
-  - Nr. 58: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Eule sitzt im Baum, 2. Der Dackel bellt im Traum, 3. Am Zaun steht eine Kuh, 4. Ein Hase sucht den Schuh. → Lösung: a a b b, Paarreim
-  - Nr. 59: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Sofa braucht viel Raum, 2. Der Hamster kocht sich Reis, 3. Die Wanne ist voll Schaum, 4. Der Pinguin schleckt ein Eis. → Lösung: a b a b, Kreuzreim
-  - Nr. 60: Setze die Buchstaben und bestimme dann die Reimform. 1. Im Eimer schwimmt ein Fisch, 2. Das Brot ist heute frisch, 3. Ein Floh will gerade starten, 4. Die Gurke tanzt im Garten. → Lösung: a a b b, Paarreim
-  - Nr. 61: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Eule sitzt im Baum, 2. Die Fahne weht vom Turm, 3. Die Wanne ist voll Schaum, 4. Im Gras schläft ein Lindwurm. → Lösung: a b a b, Kreuzreim
-  - Nr. 62: Setze die Buchstaben und bestimme dann die Reimform. 1. Das Bad ist eine Wonne, 2. Das Brot ist heute frisch, 3. Ein Hering deckt den Tisch, 4. Der Spatz sitzt auf der Tonne. → Lösung: a b b a, umarmender Reim
-  - Nr. 63: Setze die Buchstaben und bestimme dann die Reimform. 1. Die Kinder stehn im Kreis, 2. Die Gurke tanzt im Garten, 3. Drei Igel spielen Karten, 4. Der Pinguin schleckt ein Eis. → Lösung: a b b a, umarmender Reim
-  - Nr. 64: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Ofen ist sehr heiß, 2. Am Waldrand grast ein Reh, 3. Der Schwan schwimmt auf dem See, 4. Die Kinder stehn im Kreis. → Lösung: a b b a, umarmender Reim
-  - Nr. 65: Setze die Buchstaben und bestimme dann die Reimform. 1. Der Regenschirm ist bunt, 2. Die Tante malt die Rose, 3. Im Körbchen liegt der Hund, 4. Der Dachs trägt eine Hose. → Lösung: a b a b, Kreuzreim
-  - Nr. 66: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Floh will gerade starten, 2. Der Regenschirm ist bunt, 3. Die Torte ist ganz rund, 4. Drei Igel spielen Karten. → Lösung: a b b a, umarmender Reim
-  - Nr. 67: Setze die Buchstaben und bestimme dann die Reimform. 1. Ein Floh will gerade starten, 2. Der Hamster kocht sich Reis, 3. Der Ofen ist sehr heiß, 4. Die Gurke tanzt im Garten. → Lösung: a b b a, umarmender Reim
+  - Nr. 1: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Das Brot ist heute frisch, 2. Die Maus ist viel zu klein, 3. Im Stroh wühlt ein Schwein, 4. Der Igel kehrt den Mist. → Lösung: a b b c
+  - Nr. 2: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Schnecke ist schon matt, 2. Die Hexe übt den Fluch, 3. Der Esel läuft zur Stadt, 4. Der Otter nimmt ein Bad. → Lösung: a b a c
+  - Nr. 3: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Spatz sitzt auf der Tonne, 2. Der Teig wird zum Gemisch, 3. Der Igel kehrt den Mist, 4. Das Bad ist eine Wonne. → Lösung: a b c a
+  - Nr. 4: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Schneider nimmt das Maß, 2. Der Hamster sitzt im Gras, 3. Der Elefant sucht den Ball, 4. Das Wasser ist sehr nass. → Lösung: a a b c
+  - Nr. 5: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Storch hebt nun ein Bein, 2. Das Brot wird immer toller, 3. Ein Pinguin fährt Roller, 4. Die Eule zählt bis neun. → Lösung: a b b c
+  - Nr. 6: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Schwan schwimmt auf dem See, 2. Der Teig wird zum Gemisch, 3. Ein Hering deckt den Tisch, 4. Der Zwerg geht seinen Weg. → Lösung: a b b c
+  - Nr. 7: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Suppe ist gemacht, 2. Der Frosch ruft in der Nacht, 3. Im Apfel wohnt ein Wurm, 4. Der Uhu lüftet seinen Schirm. → Lösung: a a b c
+  - Nr. 8: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Kuchen geht bald aus, 2. Der Kater schleicht ums Haus, 3. Die Eule sitzt im Baum, 4. Die Ziege springt am Zaun. → Lösung: a a b c
+  - Nr. 9: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Kater schleicht ums Haus, 2. Im Keller niest die Maus, 3. Die Schnecke kriecht durchs Moos, 4. Der Dachs trägt eine Hose. → Lösung: a a b c
+  - Nr. 10: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Im Eimer schwimmt ein Fisch, 2. Der Schneider nimmt das Maß, 3. Das Wasser ist sehr nass, 4. Der Hamster sitzt im Gras. → Lösung: a b c b
+  - Nr. 11: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Kinder stehn im Kreis, 2. Die Katze döst in der Sonne, 3. Am Himmel leuchtet eine Krone, 4. Der Hamster kocht sich Reis. → Lösung: a b c a
+  - Nr. 12: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Eimer wird noch voller, 2. Der Otter nimmt ein Bad, 3. Die Schnecke ist schon matt, 4. Der Esel läuft zur Stadt. → Lösung: a b c c
+  - Nr. 13: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Bär will seine Ruh, 2. Die Uhr schlägt leise acht, 3. Die Suppe ist gemacht, 4. Der Esel liest genug. → Lösung: a b b c
+  - Nr. 14: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Tante malt die Rose, 2. Die Schnecke will nicht warten, 3. Die Gurke tanzt im Garten, 4. Die Schnecke kriecht durchs Moos. → Lösung: a b b c
+  - Nr. 15: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Hamster sitzt im Gras, 2. Das Wasser ist sehr nass, 3. Der Käse trägt ein Tuch, 4. Der Schneider nimmt das Maß. → Lösung: a b c a
+  - Nr. 16: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Bär will seine Ruh, 2. Der Pinguin schleckt ein Eis, 3. Der Esel liest genug, 4. Der Hamster kocht sich Reis. → Lösung: a b c b
+  - Nr. 17: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Ofen ist sehr heiß, 2. Die Kinder stehn im Kreis, 3. Das Sofa braucht viel Raum, 4. Die Ziege springt am Zaun. → Lösung: a a b c
+  - Nr. 18: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Im Winter fällt der Schnee, 2. Das Brot ist heute frisch, 3. Am Waldrand grast ein Reh, 4. Der Igel kehrt den Mist. → Lösung: a b a c
+  - Nr. 19: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Suppe ist gemacht, 2. Drei Igel spielen Karten, 3. Der Kater sitzt am Dach, 4. Ein Floh will gerade starten. → Lösung: a b c b
+  - Nr. 20: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Ein Pinguin fährt Roller, 2. Der Kobold kriegt den Koller, 3. Der Kuchen geht bald aus, 4. Der Otter putzt den Bauch. → Lösung: a a b c
+  - Nr. 21: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Socke ist schon weg, 2. Die Ente watschelt übern Steg, 3. Der Zwerg geht seinen Weg, 4. Im Apfel wohnt ein Wurm. → Lösung: a b b c
+  - Nr. 22: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Ritter baut ein Schloss, 2. Die Torte ist ganz rund, 3. Der Kürbis ist sehr groß, 4. Die Katze liegt im Schoß. → Lösung: a b c c
+  - Nr. 23: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Torte ist ganz rund, 2. Im Körbchen liegt der Hund, 3. Das Bad ist eine Wonne, 4. Am Himmel leuchtet eine Krone. → Lösung: a a b c
+  - Nr. 24: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Esel läuft zur Stadt, 2. Der Otter nimmt ein Bad, 3. Die Schnecke ist schon matt, 4. Im Eimer schwimmt ein Fisch. → Lösung: a b a c
+  - Nr. 25: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Zwerg geht seinen Weg, 2. Die Ente watschelt übern Steg, 3. Die Kinder stehn im Kreis, 4. Die Socke ist schon weg. → Lösung: a a b c
+  - Nr. 26: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Im Apfel wohnt ein Wurm, 2. Ein Hase sucht den Schuh, 3. Der Uhu lüftet seinen Schirm, 4. Am Zaun steht eine Kuh. → Lösung: a b c b
+  - Nr. 27: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Katze liegt im Schoß, 2. Der Kürbis ist sehr groß, 3. Der Ritter baut ein Schloss, 4. Der Roller hat eine Panne. → Lösung: a a b c
+  - Nr. 28: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Schnecke will nicht warten, 2. Ein Floh will gerade starten, 3. Die Fahne weht vom Turm, 4. Der Uhu lüftet seinen Schirm. → Lösung: a a b c
+  - Nr. 29: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Möwe liebt den Sturm, 2. Das Wasser ist sehr nass, 3. Der Schneider nimmt das Maß, 4. Der Hamster sitzt im Gras. → Lösung: a b c c
+  - Nr. 30: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Schneider nimmt das Maß, 2. Die Schraube sitzt ganz lose, 3. Der Hamster sitzt im Gras, 4. Das Wasser ist sehr nass. → Lösung: a b a c
+  - Nr. 31: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Rabe weiß nicht Rat, 2. Der Bauer streut die Saat, 3. Das Bad ist eine Wonne, 4. Die Raupe ist jetzt satt. → Lösung: a a b c
+  - Nr. 32: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Schneider nimmt das Maß, 2. Der Hamster sitzt im Gras, 3. Das Wasser ist sehr nass, 4. Der Teig wird zum Gemisch. → Lösung: a a b c
+  - Nr. 33: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Das Brot ist heute frisch, 2. Der Ofen ist sehr heiß, 3. Der Igel kehrt den Mist, 4. Der Pinguin schleckt ein Eis. → Lösung: a b c b
+  - Nr. 34: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Kobold kriegt den Koller, 2. Der Hamster sitzt im Gras, 3. Das Wasser ist sehr nass, 4. Der Schneider nimmt das Maß. → Lösung: a b c b
+  - Nr. 35: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Kuchen geht bald aus, 2. Ein Hering deckt den Tisch, 3. Im Keller niest die Maus, 4. Der Igel kehrt den Mist. → Lösung: a b a c
+  - Nr. 36: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Regenschirm ist bunt, 2. Der Spatz sitzt auf der Tonne, 3. Die Katze döst in der Sonne, 4. Die Tante wäscht den Mond. → Lösung: a b b c
+  - Nr. 37: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Schnecke ist schon matt, 2. Der Otter nimmt ein Bad, 3. Der Roller hat eine Panne, 4. Der Esel läuft zur Stadt. → Lösung: a b c a
+  - Nr. 38: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Kinder stehn im Kreis, 2. Der Elefant sucht den Ball, 3. Der Ritter putzt den Stahl, 4. Der Ofen ist sehr heiß. → Lösung: a b c a
+  - Nr. 39: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Dachs trägt eine Hose, 2. Der Kuchen geht bald aus, 3. Der Otter putzt den Bauch, 4. Im Schrank klappert die Dose. → Lösung: a b c a
+  - Nr. 40: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Kuchen geht bald aus, 2. Im Stroh wühlt ein Schwein, 3. Der Otter putzt den Bauch, 4. Die Kröte hockt am Stein. → Lösung: a b c b
+  - Nr. 41: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Drei Igel spielen Karten, 2. Der Schneider nimmt das Maß, 3. Das Wasser ist sehr nass, 4. Der Hamster sitzt im Gras. → Lösung: a b c b
+  - Nr. 42: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Das Wasser ist sehr nass, 2. Der Eimer wird noch voller, 3. Der Schneider nimmt das Maß, 4. Der Hamster sitzt im Gras. → Lösung: a b c c
+  - Nr. 43: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Tür fällt leise zu, 2. Der Kürbis ist sehr groß, 3. Der Ritter baut ein Schloss, 4. Die Katze liegt im Schoß. → Lösung: a b c b
+  - Nr. 44: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Fahne weht vom Turm, 2. Im Schrank klappert die Dose, 3. Die Schnecke kriecht durchs Moos, 4. Die Möwe liebt den Sturm. → Lösung: a b c a
+  - Nr. 45: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Schnecke ist schon matt, 2. Die Hexe übt den Fluch, 3. Der Otter nimmt ein Bad, 4. Der Esel läuft zur Stadt. → Lösung: a b c a
+  - Nr. 46: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Das Fohlen schläft im Stall, 2. Der Elefant sucht den Ball, 3. Die Fahne weht vom Turm, 4. Der Uhu lüftet seinen Schirm. → Lösung: a a b c
+  - Nr. 47: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Kinder stehn im Kreis, 2. Der Pinguin schleckt ein Eis, 3. Die Schnecke kriecht durchs Moos, 4. Die Schraube sitzt ganz lose. → Lösung: a a b c
+  - Nr. 48: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Katze liegt im Schoß, 2. Der Ritter baut ein Schloss, 3. Die Socke will hier raus, 4. Der Kürbis ist sehr groß. → Lösung: a b c a
+  - Nr. 49: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Otter nimmt ein Bad, 2. Die Schnecke ist schon matt, 3. Im Schrank klappert die Dose, 4. Der Esel läuft zur Stadt. → Lösung: a b c b
+  - Nr. 50: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Das Fohlen schläft im Stall, 2. Die Fahne weht vom Turm, 3. Im Hof gibt es einen Knall, 4. Der Uhu lüftet seinen Schirm. → Lösung: a b a c
+  - Nr. 51: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Zwerg geht seinen Weg, 2. Die Socke ist schon weg, 3. Der Dackel bellt im Traum, 4. Die Ente watschelt übern Steg. → Lösung: a b c a
+  - Nr. 52: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Bauer streut die Saat, 2. Der Rabe weiß nicht Rat, 3. Die Raupe ist jetzt satt, 4. Die Tulpe liest ein Buch. → Lösung: a a b c
+  - Nr. 53: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Wanne ist voll Schaum, 2. Die Socke ist schon weg, 3. Die Ente watschelt übern Steg, 4. Der Zwerg geht seinen Weg. → Lösung: a b c c
+  - Nr. 54: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Ein Floh will gerade starten, 2. Die Ente watschelt übern Steg, 3. Die Socke ist schon weg, 4. Der Zwerg geht seinen Weg. → Lösung: a b c b
+  - Nr. 55: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Im Schrank klappert die Dose, 2. Die Schraube sitzt ganz lose, 3. Das Bad ist eine Wonne, 4. Am Himmel leuchtet eine Krone. → Lösung: a a b c
+  - Nr. 56: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Im Stroh wühlt ein Schwein, 2. Die Maus ist viel zu klein, 3. Ein Wolf gräbt einen Stollen, 4. Der Eimer wird noch voller. → Lösung: a a b c
+  - Nr. 57: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Kobold kriegt den Koller, 2. Das Sofa braucht viel Raum, 3. Die Ziege springt am Zaun, 4. Das Brot wird immer toller. → Lösung: a b c a
+  - Nr. 58: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Esel läuft zur Stadt, 2. Die Suppe ist gemacht, 3. Die Schnecke ist schon matt, 4. Der Otter nimmt ein Bad. → Lösung: a b a c
+  - Nr. 59: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Oma kocht den Tee, 2. Der Hamster sitzt im Gras, 3. Das Wasser ist sehr nass, 4. Der Schneider nimmt das Maß. → Lösung: a b c b
+  - Nr. 60: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Zwerg geht seinen Weg, 2. Der Storch hebt nun ein Bein, 3. Die Socke ist schon weg, 4. Die Ente watschelt übern Steg. → Lösung: a b c a
+  - Nr. 61: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Das Wasser ist sehr nass, 2. Der Schneider nimmt das Maß, 3. Der Hamster sitzt im Gras, 4. Der Dackel bellt im Traum. → Lösung: a b b c
+  - Nr. 62: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Schwan schwimmt auf dem See, 2. Der Eimer wird noch voller, 3. Der Zwerg geht seinen Weg, 4. Der Kobold kriegt den Koller. → Lösung: a b c b
+  - Nr. 63: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Möwe liebt den Sturm, 2. Die Tulpe liest ein Buch, 3. Der Käse trägt ein Tuch, 4. Der Uhu lüftet seinen Schirm. → Lösung: a b b c
+  - Nr. 64: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Am Zaun steht eine Kuh, 2. Im Eimer schwimmt ein Fisch, 3. Der Teig wird zum Gemisch, 4. Der Esel liest genug. → Lösung: a b b c
+  - Nr. 65: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Esel läuft zur Stadt, 2. Die Ente hockt in der Wanne, 3. Der Otter nimmt ein Bad, 4. Die Schnecke ist schon matt. → Lösung: a b c a
+  - Nr. 66: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Drei Igel spielen Karten, 2. Ein Floh will gerade starten, 3. Der Clown würfelt eine Eins, 4. Der Hamster kocht sich Reis. → Lösung: a a b c
+  - Nr. 67: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Spatz sitzt auf der Tonne, 2. Die Katze döst in der Sonne, 3. Drei Igel spielen Karten, 4. Der Koch wäscht zwei Tomaten. → Lösung: a a b c

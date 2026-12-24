@@ -47,11 +47,11 @@ Epik, Lyrik, Dramatik: „Ich kann erzählende, lyrische und dramatische Texte a
 
 - **Epik** erzählt eine Geschichte, zum Beispiel ein Märchen.
 - **Dramatik** ist zum Spielen da: Figuren sprechen mit verteilten Rollen.
-- **Lyrik** sind Gedichte. Sie stehen in Versen, sind oft kurz und reimen oft.
+- **Lyrik** sind Gedichte. Sie stehen in Versen, sind oft kurz und reimen sich oft.
 
 Hier geht es um Lyrik.
 
-Kurztest: Ein kurzer Text steht in Zeilen und Blöcken, und am Zeilenende reimen sich Wörter. Wohin gehört er?
-- Zur Dramatik: Dramatik hat Rollen, die gesprochen werden.
-- Zur Lyrik ✓: Gedichte stehen in Versen und reimen oft.
-- Zur Epik: Epik erzählt meist in fortlaufenden Sätzen.
+Kurztest: Welcher Text ist ein Gedicht, obwohl er sich nicht reimt?
+- Es war einmal ein Frosch. Er lebte in einem Brunnen.: Das erzählt in fortlaufenden Sätzen. Es gehört zur Epik.
+- FROSCH: Wer ruft da? / KATZE: Ich bin es.: Hier sprechen Figuren mit verteilten Rollen. Es gehört zur Dramatik.
+- Der Frosch / sitzt still / und zählt / die Tropfen ✓: Kurze Verse ohne Reim: Auch das ist Lyrik.
