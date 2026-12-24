@@ -18,8 +18,8 @@ blocks:
           kleinen Gedicht heraus.
       - type: quote
         text: |
-          Die Ente watschelt heute  
-          ganz langsam durch das Gras.
+          Die Ente watschelt heute,  
+          weil es regnet, durch das Gras.
         origin: { author: Für diese App geschrieben }
         source: Eigener Text
         licence: CC-BY-4.0
@@ -33,9 +33,9 @@ blocks:
           - text: Zwei Verse, denn es sind zwei Zeilen.
             correct: true
             info: Ein Vers ist eine Zeile. Der Satz läuft über zwei Verse.
-          - text: Keinen Vers, denn die Zeilen reimen sich nicht.
+          - text: Drei Verse, denn nach jedem Komma beginnt ein neuer.
             correct: false
-            info: Ein Vers muss sich nicht reimen. Jede Zeile eines Gedichts ist ein Vers.
+            info: Ein Komma trennt keine Verse. Ein neuer Vers beginnt mit einer neuen Zeile.
         explanation: Ein Vers ist eine Zeile im Gedicht, auch wenn ein Satz darüber hinaus weiterläuft.
   - type: section
     id: regel
@@ -74,7 +74,7 @@ blocks:
         nojs: { file: die-drei-spatzen }
       - type: single-choice
         id: vs-spatzen
-        text: In welcher Strophe der „Drei Spatzen“ stehen zwei Sätze?
+        text: Welche der ersten vier Strophen der „Drei Spatzen“ besteht aus zwei Sätzen?
         options:
           - text: In der ersten Strophe
             correct: false
