@@ -1,0 +1,150 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Verse und Strophen
+description: Die Verse und Strophen eines Gedichts zählen, auch wenn Sätze anders verlaufen als die Zeilen.
+competencies: [vers-strophe-reim]
+scope: |
+  Ein Vers ist eine Zeile eines Gedichts. Eine Strophe ist ein Block aus Versen; Strophen sind durch eine Leerzeile
+  getrennt. Ein Vers ist kein Satz: Ein Satz kann über zwei Verse laufen, und in einem Vers können zwei Sätze stehen.
+  Die Kinder zählen Verse und Strophen in selbst gebauten Versen und lesen „Die drei Spatzen“ von Christian
+  Morgenstern (fünf Strophen mit je zwei Versen, zehn Verse).
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist eine Zeile?
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du Verse und Strophen eines Gedichts zählen. Lies zuerst dieses kleine Gedicht.
+      - type: quote
+        text: |
+          Die Ente watschelt heute  
+          ganz langsam durch das Gras.
+        origin: { author: Für diese App geschrieben }
+        source: Eigener Text
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: vs-probe
+        text: Das ist ein Satz. Wie viele Verse sind es?
+        options:
+          - text: Ein Vers, denn es ist nur ein Satz.
+            correct: false
+            info: Sätze und Verse sind zweierlei. Zähle die Zeilen.
+          - text: Zwei Verse, denn es sind zwei Zeilen.
+            correct: true
+            info: Ein Vers ist eine Zeile. Der Satz läuft über zwei Verse.
+          - text: Sechs Verse, denn jedes Wort zählt.
+            correct: false
+            info: Ein Vers ist eine ganze Zeile, kein einzelnes Wort.
+        explanation: Ein Vers ist eine Zeile im Gedicht, auch wenn ein Satz darüber hinaus weiterläuft.
+  - type: section
+    id: regel
+    title: Vers und Strophe
+    blocks:
+      - type: definition
+        term: Vers
+        explanation: Eine Zeile eines Gedichts.
+      - type: definition
+        term: Strophe
+        explanation: Ein Block aus Versen, durch eine Leerzeile vom nächsten getrennt.
+      - type: note
+        title: Zähle Zeilen, nicht Sätze
+        blocks:
+          - type: text
+            text: Ein Satz kann über zwei Verse laufen. In einem Vers können auch zwei Sätze stehen. Gezählt werden immer die Zeilen.
+  - type: section
+    id: beispiel
+    title: Ein Gedicht im Raster
+    blocks:
+      - type: text
+        text: |
+          Sieh dir das Gedicht „Die drei Spatzen“ an. Wie viele Blöcke siehst du? Die Zahlen am Rand zählen die Verse.
+      - type: vue-component
+        id: vs-lesen
+        component: TextReader
+        props:
+          id: die-drei-spatzen
+          name: Die drei Spatzen von Christian Morgenstern
+          numberEvery: 2
+          categories:
+            - { id: reimwort, name: Reimwort }
+          text: { file: die-drei-spatzen }
+          credit: { file: die-drei-spatzen, as: credit }
+        nojs: { file: die-drei-spatzen }
+      - type: true-false
+        id: vs-spatzen
+        text: "„Die drei Spatzen“ hat fünf Strophen, und jede Strophe hat zwei Verse."
+        answer: true
+        explanation: Zwischen den Zweiergruppen steht jeweils eine Leerzeile. Fünf mal zwei sind zehn Verse.
+  - type: section
+    id: uebung
+    title: Zählen
+    blocks:
+      - type: text
+        text: Zähle zuerst kurze Strophen.
+      - type: vue-component
+        id: vs-zaehlen-1
+        component: GedichtRaster
+        props:
+          modus: zaehlen
+          stufe: 1
+          gruppen: { data: reimgruppen }
+          zaehlverse: { data: zaehlverse }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { verse: 6, strophen: 2 }
+          rejected:
+            - seed: 1
+              answer: { verse: 1, strophen: 1 }
+      - type: text
+        text: Jetzt laufen Sätze über zwei Verse. Lass dich nicht von den Punkten täuschen.
+      - type: vue-component
+        id: vs-zaehlen-2
+        component: GedichtRaster
+        props:
+          modus: zaehlen
+          stufe: 2
+          gruppen: { data: reimgruppen }
+          zaehlverse: { data: zaehlverse }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { verse: 11, strophen: 4 }
+          rejected:
+            - seed: 1
+              answer: { verse: 1, strophen: 1 }
+      - type: text
+        text: Zum Schluss stehen auch zwei Sätze in einem Vers.
+      - type: vue-component
+        id: vs-zaehlen-3
+        component: GedichtRaster
+        props:
+          modus: zaehlen
+          stufe: 3
+          gruppen: { data: reimgruppen }
+          zaehlverse: { data: zaehlverse }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { verse: 9, strophen: 3 }
+          rejected:
+            - seed: 1
+              answer: { verse: 1, strophen: 1 }
+      - type: open-task
+        id: vs-eigene
+        task: Schreib zwei Strophen mit je zwei Versen. In einer Strophe soll ein Satz über beide Verse laufen.
+        points:
+          - { text: "Ich habe zwei Strophen, mit einer Leerzeile dazwischen.", source: /verse/verse-strophen/#regel }
+          - { text: Jede Strophe hat genau zwei Zeilen., source: /verse/verse-strophen/#regel }
+          - { text: Ein Satz läuft über zwei Verse., source: /verse/verse-strophen/#regel }
+        solution: |
+          Zum Beispiel:
+
+          Am Morgen kräht der Hahn so laut,
+          dass niemand weiterschläft.
+
+          Ich ziehe mir die Socken an
+          und suche meinen Schuh.

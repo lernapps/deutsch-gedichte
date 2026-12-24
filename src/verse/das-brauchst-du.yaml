@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Kurz wiederholt, woran du erkennst, dass ein Gedicht zur Lyrik gehört.
+recap: deutsch/epik-lyrik-dramatik
+scope: |
+  Wiederholung: Literatur hat drei Gattungen. Epik erzählt, Dramatik ist zum Spielen auf der Bühne mit verteilten
+  Rollen, Lyrik sind Gedichte, meist kurz, in Versen und oft mit Reim.
+blocks:
+  - type: text
+    text: |
+      Epik, Lyrik, Dramatik: „Ich kann erzählende, lyrische und dramatische Texte an ihren Merkmalen unterscheiden.“ Kurz zur Erinnerung:
+
+      - **Epik** erzählt eine Geschichte, zum Beispiel ein Märchen.
+      - **Dramatik** ist zum Spielen da: Figuren sprechen mit verteilten Rollen.
+      - **Lyrik** sind Gedichte. Sie stehen in Versen, sind oft kurz und reimen oft.
+
+      Hier geht es um Lyrik.
+  - type: self-test
+    question: Ein kurzer Text steht in Zeilen und Blöcken, und am Zeilenende reimen sich Wörter. Wohin gehört er?
+    options:
+      - { text: Zur Dramatik, correct: false, info: "Dramatik hat Rollen, die gesprochen werden." }
+      - { text: Zur Lyrik, correct: true, info: "Gedichte stehen in Versen und reimen oft." }
+      - { text: Zur Epik, correct: false, info: Epik erzählt meist in fortlaufenden Sätzen. }

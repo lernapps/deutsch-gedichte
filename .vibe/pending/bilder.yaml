@@ -1,0 +1,177 @@
+# Je Sache ein Vergleich, eine Metapher, Ablenker und die Wirkung. Selbst geschrieben.
+- {
+    "id": "mond",
+    "vergleich": "Der Mond ist rund und gelb wie ein Käse",
+    "metapher": "Der Mond ist ein Käse am Himmel",
+    "steigerung": "Der Mond ist kleiner als die Erde",
+    "neben": "Neben dem Käse liegt ein Messer",
+    "gemeinsam": "Beide sind rund und gelb.",
+    "falsch": ["Beide kann man aufs Brot legen.", "Beide sind laut und schnell.", "Beide wachsen auf Bäumen."],
+    "wirkung": "Man sieht genauer, wie rund und gelb der Mond leuchtet.",
+    "wirkungFalsch":
+      ["Man hört, wie laut der Mond ist.", "Man spürt, wie nass der Mond ist.", "Man erfährt, wie alt der Mond ist."],
+    "wie2": "Der Mond sieht aus wie ein Käse",
+    "meta2": "Am Himmel hängt ein Käse",
+  }
+- {
+    "id": "wolke",
+    "vergleich": "Die Wolke ist weich wie ein Kissen",
+    "metapher": "Die Wolke ist ein Kissen am Himmel",
+    "steigerung": "Die Wolke ist größer als das Haus",
+    "neben": "Auf dem Bett liegt ein Kissen",
+    "gemeinsam": "Beide sehen weich und bauschig aus.",
+    "falsch": ["Beide sind hart wie Stein.", "Beide liegen nachts im Bett.", "Beide sind aus Federn genäht."],
+    "wirkung": "Man sieht genauer, wie weich und bauschig die Wolke aussieht.",
+    "wirkungFalsch":
+      [
+        "Man spürt, wie heiß die Wolke ist.",
+        "Man hört, wie die Wolke raschelt.",
+        "Man erfährt, wie hoch die Wolke fliegt.",
+      ],
+    "wie2": "Die Wolke sieht aus wie ein Kissen",
+    "meta2": "Am Himmel schwebt ein Kissen",
+  }
+- {
+    "id": "schnee",
+    "vergleich": "Der Schnee liegt wie eine Decke auf dem Feld",
+    "metapher": "Der Schnee ist eine Decke auf dem Feld",
+    "steigerung": "Der Schnee ist heute tiefer als gestern",
+    "neben": "Auf dem Sofa liegt eine Decke",
+    "gemeinsam": "Beide bedecken alles, was darunter liegt.",
+    "falsch": ["Beide sind kalt und nass.", "Beide kann man waschen.", "Beide sind immer weiß."],
+    "wirkung": "Man sieht genauer, dass der Schnee alles zudeckt und versteckt.",
+    "wirkungFalsch":
+      [
+        "Man spürt, wie warm der Schnee ist.",
+        "Man sieht, wie schnell der Schnee fällt.",
+        "Man erfährt, wie viel der Schnee wiegt.",
+      ],
+    "wie2": "Der Schnee sieht aus wie eine Decke",
+    "meta2": "Auf dem Feld liegt eine weiße Decke aus Schnee",
+  }
+- {
+    "id": "haende",
+    "vergleich": "Seine Hände sind kalt wie Eis",
+    "metapher": "Seine Hände sind zwei Eiszapfen",
+    "steigerung": "Seine Hände sind größer als meine",
+    "neben": "Im Glas schwimmt ein Stück Eis",
+    "gemeinsam": "Beide sind sehr kalt.",
+    "falsch": ["Beide sind durchsichtig.", "Beide schmecken süß.", "Beide sind aus Wasser."],
+    "wirkung": "Man spürt genauer, wie sehr die Hände frieren.",
+    "wirkungFalsch":
+      [
+        "Man sieht, wie sauber die Hände sind.",
+        "Man erfährt, wie stark die Hände sind.",
+        "Man hört, wie die Hände klatschen.",
+      ],
+    "wie2": "Seine Hände fühlen sich an wie Eis",
+    "meta2": "Er hat zwei Eiszapfen an den Armen",
+  }
+- {
+    "id": "bruder",
+    "vergleich": "Mein Bruder liest so viel wie ein Bücherwurm",
+    "metapher": "Mein Bruder ist ein Bücherwurm",
+    "steigerung": "Mein Bruder ist älter als ich",
+    "neben": "Im Garten kriecht ein Wurm",
+    "gemeinsam": "Beide stecken immer tief in Büchern.",
+    "falsch": ["Beide sind lang und dünn.", "Beide leben in der Erde.", "Beide haben keine Beine."],
+    "wirkung": "Man sieht genauer, dass der Bruder kaum aus seinen Büchern auftaucht.",
+    "wirkungFalsch":
+      [
+        "Man sieht, dass der Bruder sehr klein ist.",
+        "Man spürt, dass der Bruder kalte Haut hat.",
+        "Man erfährt, dass der Bruder gern gräbt.",
+      ],
+    "wie2": "Mein Bruder frisst Bücher wie ein Wurm",
+    "meta2": "Bei uns wohnt ein Bücherwurm",
+  }
+- {
+    "id": "autos",
+    "vergleich": "Die Autos schieben sich wie eine Lawine voran",
+    "metapher": "Die Autos sind eine Blechlawine",
+    "steigerung": "Das neue Auto ist teurer als das alte",
+    "neben": "Im Winter rollt eine Lawine ins Tal",
+    "gemeinsam": "Beide sind eine große Masse, die kaum aufzuhalten ist.",
+    "falsch": ["Beide sind aus Schnee.", "Beide sind ganz leise.", "Beide fahren auf vier Rädern."],
+    "wirkung": "Man sieht genauer, wie viele Autos dicht an dicht kommen.",
+    "wirkungFalsch":
+      [
+        "Man sieht, wie bunt die Autos sind.",
+        "Man spürt, wie kalt die Autos sind.",
+        "Man erfährt, wie teuer die Autos waren.",
+      ],
+    "wie2": "Der Stau sieht aus wie eine Lawine",
+    "meta2": "Durch die Stadt rollt eine Blechlawine",
+  }
+- {
+    "id": "blumen",
+    "vergleich": "Die Wiese blüht wie ein buntes Meer",
+    "metapher": "Die Wiese ist ein Meer aus Blumen",
+    "steigerung": "Die Wiese ist breiter als der Weg",
+    "neben": "Im Sommer fahren wir ans Meer",
+    "gemeinsam": "Beide sind so weit, dass man kein Ende sieht.",
+    "falsch": ["Beide sind salzig.", "Beide sind tief und dunkel.", "Beide sind voller Fische."],
+    "wirkung": "Man sieht genauer, wie unzählig viele Blumen dort blühen.",
+    "wirkungFalsch":
+      [
+        "Man spürt, wie nass die Blumen sind.",
+        "Man hört, wie die Blumen rauschen.",
+        "Man erfährt, wie die Blumen riechen.",
+      ],
+    "wie2": "Die Wiese sieht aus wie ein Meer",
+    "meta2": "Vor uns wogt ein Meer aus Blumen",
+  }
+- {
+    "id": "strasse",
+    "vergleich": "Die nasse Straße glänzt wie ein Spiegel",
+    "metapher": "Die nasse Straße ist ein Spiegel",
+    "steigerung": "Die Straße ist länger als der Schulweg",
+    "neben": "Im Flur hängt ein Spiegel",
+    "gemeinsam": "Beide glänzen und werfen ein Bild zurück.",
+    "falsch": ["Beide hängen an der Wand.", "Beide sind aus Teer.", "Beide kann man befahren."],
+    "wirkung": "Man sieht genauer, wie stark die Straße glänzt.",
+    "wirkungFalsch":
+      [
+        "Man spürt, wie holprig die Straße ist.",
+        "Man erfährt, wohin die Straße führt.",
+        "Man hört, wie laut die Straße ist.",
+      ],
+    "wie2": "Die Straße sieht aus wie ein Spiegel",
+    "meta2": "Vor dem Haus liegt ein Spiegel aus Regen",
+  }
+- {
+    "id": "lampe",
+    "vergleich": "Die Laterne steht da wie ein Wächter",
+    "metapher": "Die Laterne ist ein Wächter an der Ecke",
+    "steigerung": "Die Laterne ist höher als der Zaun",
+    "neben": "Vor dem Tor steht ein Wächter",
+    "gemeinsam": "Beide stehen still und passen die ganze Nacht auf.",
+    "falsch": ["Beide tragen eine Uniform.", "Beide sind aus Glas.", "Beide schlafen am Abend."],
+    "wirkung": "Man sieht genauer, dass die Laterne ruhig und aufrecht Wache hält.",
+    "wirkungFalsch":
+      [
+        "Man sieht, dass die Laterne rennt.",
+        "Man spürt, dass die Laterne weich ist.",
+        "Man erfährt, dass die Laterne neu ist.",
+      ],
+    "wie2": "Die Laterne wacht wie ein Polizist",
+    "meta2": "An der Ecke hält ein Wächter sein Licht hoch",
+  }
+- {
+    "id": "haar",
+    "vergleich": "Ihr Haar glänzt wie Gold",
+    "metapher": "Ihr Haar ist pures Gold",
+    "steigerung": "Ihr Haar ist länger als meins",
+    "neben": "Im Safe liegt Gold",
+    "gemeinsam": "Beide glänzen hell und gelb.",
+    "falsch": ["Beide sind hart und schwer.", "Beide kosten viel Geld.", "Beide kommen aus dem Berg."],
+    "wirkung": "Man sieht genauer, wie hell und schön das Haar glänzt.",
+    "wirkungFalsch":
+      [
+        "Man spürt, wie schwer das Haar ist.",
+        "Man erfährt, wie teuer der Friseur war.",
+        "Man hört, wie das Haar klimpert.",
+      ],
+    "wie2": "Ihr Haar leuchtet wie die Sonne",
+    "meta2": "Auf ihrem Kopf liegt pures Gold",
+  }

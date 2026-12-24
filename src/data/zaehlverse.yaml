@@ -1,0 +1,13 @@
+# Für die Zählaufgaben: sprung = ein Satz läuft über zwei Verse (getrennt durch /), doppel = zwei Sätze in einem Vers.
+- { "id": "s1", "art": "sprung", "text": "Die Ente watschelt heute/ganz langsam durch das Gras" }
+- { "id": "s2", "art": "sprung", "text": "Der Kater will am Abend/noch einmal aus dem Haus" }
+- { "id": "s3", "art": "sprung", "text": "Wir sehen, wie der Regen/auf unsre Dächer fällt" }
+- { "id": "s4", "art": "sprung", "text": "Die Lampe in der Küche/brennt still die halbe Nacht" }
+- { "id": "s5", "art": "sprung", "text": "Mein Drachen fliegt so weit,/dass ich ihn kaum noch seh" }
+- { "id": "s6", "art": "sprung", "text": "Der Igel rollt sich leise/im dicken Laub zusammen" }
+- { "id": "d1", "art": "doppel", "text": "Es regnet. Niemand geht" }
+- { "id": "d2", "art": "doppel", "text": "Der Hahn kräht. Alles schläft" }
+- { "id": "d3", "art": "doppel", "text": "Komm her! Die Suppe dampft" }
+- { "id": "d4", "art": "doppel", "text": "Wo bist du? Ruf doch mal" }
+- { "id": "d5", "art": "doppel", "text": "Die Uhr tickt. Sonst ist Ruh" }
+- { "id": "d6", "art": "doppel", "text": "Halt an! Da sitzt ein Frosch" }

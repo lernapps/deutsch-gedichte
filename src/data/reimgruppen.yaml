@@ -1,0 +1,161 @@
+# Reimgruppen des Reimbaukastens: verse reimen untereinander rein (ab dem letzten betonten Vokal gleich), fast klingt nur fast gleich. Selbst geschrieben.
+- {
+    "id": "garten",
+    "verse":
+      [
+        "Die Gurke tanzt im Garten",
+        "Drei Igel spielen Karten",
+        "Die Schnecke will nicht warten",
+        "Ein Floh will gerade starten",
+      ],
+    "fast": ["Der Koch wäscht zwei Tomaten"],
+  }
+- {
+    "id": "haus",
+    "verse":
+      [
+        "Der Kater schleicht ums Haus",
+        "Im Keller niest die Maus",
+        "Die Socke will hier raus",
+        "Der Kuchen geht bald aus",
+      ],
+    "fast": ["Der Otter putzt den Bauch"],
+  }
+- {
+    "id": "baum",
+    "verse":
+      ["Die Eule sitzt im Baum", "Der Dackel hat im Traum", "Die Wanne ist voll Schaum", "Das Sofa braucht viel Raum"],
+    "fast": ["Die Ziege springt am Zaun"],
+  }
+- {
+    "id": "nacht",
+    "verse":
+      ["Der Frosch ruft in der Nacht", "Der dicke Kater lacht", "Die Suppe ist gemacht", "Die Uhr schlägt leise acht"],
+    "fast": ["Der Kater sitzt am Dach"],
+  }
+- {
+    "id": "hose",
+    "verse":
+      [
+        "Der Dachs trägt eine Hose",
+        "Die Tante malt die Rose",
+        "Im Schrank klappert die Dose",
+        "Die Schraube sitzt ganz lose",
+      ],
+    "fast": ["Die Schnecke kriecht im Moose"],
+  }
+- {
+    "id": "buch",
+    "verse":
+      ["Die Tulpe liest ein Buch", "Der Käse trägt ein Tuch", "Das Pony kommt zu Besuch", "Die Hexe kennt den Spruch"],
+    "fast": ["Der Dackel meldet einen Bruch"],
+  }
+- {
+    "id": "tisch",
+    "verse":
+      [
+        "Ein Hering deckt den Tisch",
+        "Im Eimer schwimmt ein Fisch",
+        "Das Brot ist heute frisch",
+        "Der Teig wird zum Gemisch",
+      ],
+    "fast": ["Der Igel kehrt den Mist"],
+  }
+- {
+    "id": "see",
+    "verse":
+      [
+        "Der Schwan schwimmt auf dem See",
+        "Die Oma kocht den Tee",
+        "Im Winter fällt der Schnee",
+        "Am Waldrand grast ein Reh",
+      ],
+    "fast": ["Der Zwerg geht seinen Weg"],
+  }
+- {
+    "id": "eis",
+    "verse":
+      [
+        "Der Pinguin schleckt ein Eis",
+        "Der Hamster kocht sich Reis",
+        "Der Ofen ist sehr heiß",
+        "Die Kinder stehn im Kreis",
+      ],
+    "fast": ["Der Clown würfelt eine Eins"],
+  }
+- {
+    "id": "schuh",
+    "verse": ["Ein Hase sucht den Schuh", "Am Zaun steht eine Kuh", "Die Tür fällt leise zu", "Der Bär will seine Ruh"],
+    "fast": ["Der Esel liest genug"],
+  }
+- {
+    "id": "ball",
+    "verse":
+      [
+        "Der Elefant sucht den Ball",
+        "Das Fohlen schläft im Stall",
+        "Im Hof gibt es einen Knall",
+        "Die Blätter liegen überall",
+      ],
+    "fast": ["Der Ritter putzt den Stahl"],
+  }
+- {
+    "id": "hund",
+    "verse":
+      [
+        "Im Körbchen liegt der Hund",
+        "Der Frosch hat einen Mund",
+        "Der Regenschirm ist bunt",
+        "Die Torte ist ganz rund",
+      ],
+    "fast": ["Die Tante wäscht den Mond"],
+  }
+- {
+    "id": "kanne",
+    "verse":
+      [
+        "Der Tee ist in der Kanne",
+        "Die Ente hockt in der Wanne",
+        "Ein Specht klopft an die Tanne",
+        "Der Roller hat eine Panne",
+      ],
+    "fast": ["Der Dachs schwenkt eine Fahne"],
+  }
+- {
+    "id": "stein",
+    "verse":
+      [
+        "Die Kröte hockt am Stein",
+        "Der Storch hebt nun ein Bein",
+        "Im Stroh wühlt ein Schwein",
+        "Die Maus ist viel zu klein",
+      ],
+    "fast": ["Die Eule zählt bis neun"],
+  }
+- {
+    "id": "sonne",
+    "verse": ["Die Katze döst in der Sonne", "Der Spatz sitzt auf der Tonne", "Das Bad ist eine Wonne"],
+    "fast": ["Am Himmel leuchtet eine Krone"],
+  }
+- {
+    "id": "roller",
+    "verse":
+      [
+        "Ein Pinguin fährt Roller",
+        "Das Brot wird immer toller",
+        "Der Eimer wird noch voller",
+        "Der Kobold kriegt den Koller",
+      ],
+    "fast": ["Ein Wolf gräbt einen Stollen"],
+  }
+- {
+    "id": "turm",
+    "verse":
+      [
+        "Im Apfel wohnt ein Wurm",
+        "Die Fahne weht vom Turm",
+        "Die Möwe liebt den Sturm",
+        "Im Gras schläft ein Lindwurm",
+      ],
+    "fast": ["Der Uhu lüftet seinen Schirm"],
+  }

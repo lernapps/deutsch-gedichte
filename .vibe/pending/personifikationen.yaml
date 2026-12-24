@@ -1,0 +1,81 @@
+# Nüchterner Satz, Personifikation, Ablenker und wie das Ding dadurch wirkt. Selbst geschrieben.
+- {
+    "id": "maschine",
+    "nuechtern": "Die Waschmaschine brummt",
+    "person": "Die Waschmaschine singt ein Schlaflied",
+    "vergleich": "Die Waschmaschine brummt wie ein Bär",
+    "metapher": "Die Waschmaschine ist ein Bär",
+    "sachlich": "Die Waschmaschine brummt sehr laut",
+    "wirkung": "sanft",
+    "probe": "singen",
+  }
+- {
+    "id": "wind",
+    "nuechtern": "Der Wind weht am Fenster",
+    "person": "Der Wind klopft höflich ans Fenster",
+    "vergleich": "Der Wind weht wie ein Besen ums Haus",
+    "metapher": "Der Wind ist ein Besen",
+    "sachlich": "Der Wind weht heute stark",
+    "wirkung": "sanft",
+    "probe": "höflich klopfen",
+  }
+- {
+    "id": "gewitter",
+    "nuechtern": "Es donnert über dem Haus",
+    "person": "Der Donner schimpft über dem Haus",
+    "vergleich": "Der Donner kracht wie eine Trommel",
+    "metapher": "Der Donner ist eine Trommel",
+    "sachlich": "Der Donner ist heute laut",
+    "wirkung": "bedrohlich",
+    "probe": "schimpfen",
+  }
+- {
+    "id": "meer",
+    "nuechtern": "Die Wellen schlagen ans Boot",
+    "person": "Die Wellen greifen gierig nach dem Boot",
+    "vergleich": "Die Wellen sind so hoch wie Häuser",
+    "metapher": "Die Wellen sind Berge aus Wasser",
+    "sachlich": "Die Wellen sind heute hoch",
+    "wirkung": "bedrohlich",
+    "probe": "gierig greifen",
+  }
+- {
+    "id": "baum",
+    "nuechtern": "Der Baum hat hängende Zweige",
+    "person": "Der Baum lässt müde die Arme hängen",
+    "vergleich": "Die Zweige hängen wie Seile herab",
+    "metapher": "Die Zweige sind grüne Seile",
+    "sachlich": "Die Zweige sind sehr lang",
+    "wirkung": "müde",
+    "probe": "müde die Arme hängen lassen",
+  }
+- {
+    "id": "kerze",
+    "nuechtern": "Die Kerze brennt schwach",
+    "person": "Die Kerze gähnt und nickt ein",
+    "vergleich": "Die Kerze flackert wie ein Glühwurm",
+    "metapher": "Die Kerze ist ein Glühwurm",
+    "sachlich": "Die Kerze ist fast abgebrannt",
+    "wirkung": "müde",
+    "probe": "gähnen und einnicken",
+  }
+- {
+    "id": "blume",
+    "nuechtern": "Die Blumen bewegen sich im Wind",
+    "person": "Die Blumen tanzen und kichern",
+    "vergleich": "Die Blumen leuchten wie bunte Lampen",
+    "metapher": "Die Blumen sind bunte Lampen",
+    "sachlich": "Die Blumen blühen rot und gelb",
+    "wirkung": "fröhlich",
+    "probe": "tanzen und kichern",
+  }
+- {
+    "id": "bach",
+    "nuechtern": "Der Bach fließt über Steine",
+    "person": "Der Bach hüpft lachend über die Steine",
+    "vergleich": "Der Bach glitzert wie ein Band",
+    "metapher": "Der Bach ist ein silbernes Band",
+    "sachlich": "Der Bach fließt sehr schnell",
+    "wirkung": "fröhlich",
+    "probe": "lachend hüpfen",
+  }

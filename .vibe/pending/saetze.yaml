@@ -1,0 +1,273 @@
+# Sätze mit und ohne sprachliches Bild. kern = die Wörter, die das Bild tragen (beim Markieren müssen sie ganz markiert sein). Selbst geschrieben.
+- {
+    "id": "x1",
+    "art": "vergleich",
+    "stufe": 1,
+    "satz": "Der Mond ist rund wie ein Käse",
+    "kern": "rund wie ein Käse",
+    "grund": "„wie“ verbindet den Mond mit einem Käse.",
+  }
+- {
+    "id": "x2",
+    "art": "vergleich",
+    "stufe": 1,
+    "satz": "Die Wolke ist weich wie ein Kissen",
+    "kern": "weich wie ein Kissen",
+    "grund": "„wie“ verbindet die Wolke mit einem Kissen.",
+  }
+- {
+    "id": "x3",
+    "art": "vergleich",
+    "stufe": 1,
+    "satz": "Der Schnee liegt wie eine Decke da",
+    "kern": "wie eine Decke",
+    "grund": "„wie“ verbindet den Schnee mit einer Decke.",
+  }
+- {
+    "id": "x4",
+    "art": "vergleich",
+    "stufe": 1,
+    "satz": "Seine Hände sind kalt wie Eis",
+    "kern": "kalt wie Eis",
+    "grund": "„wie“ verbindet die Hände mit Eis.",
+  }
+- {
+    "id": "x5",
+    "art": "vergleich",
+    "stufe": 2,
+    "satz": "Sie rennt, als hätte sie Flügel",
+    "kern": "als hätte sie Flügel",
+    "grund": "„als hätte“ vergleicht das Rennen mit dem Fliegen.",
+  }
+- {
+    "id": "x6",
+    "art": "vergleich",
+    "stufe": 2,
+    "satz": "Der See liegt still, als ob er schliefe",
+    "kern": "als ob er schliefe",
+    "grund": "„als ob“ vergleicht den stillen See mit jemandem, der schläft.",
+  }
+- {
+    "id": "x7",
+    "art": "vergleich",
+    "stufe": 3,
+    "satz": "Mein Fahrrad ist schneller als der Wind",
+    "kern": "schneller als der Wind",
+    "grund": "Hier wird das Rad mit etwas aus einem anderen Bereich verglichen, dem Wind. Das ist ein bildhafter Vergleich.",
+  }
+- {
+    "id": "x8",
+    "art": "vergleich",
+    "stufe": 3,
+    "satz": "Der Roboter spricht wie ein Mensch",
+    "kern": "wie ein Mensch",
+    "grund": "„wie“ verbindet den Roboter mit einem Menschen. Mit einem Vergleichswort ist es ein Vergleich, keine Personifikation.",
+  }
+- {
+    "id": "x9",
+    "art": "vergleich",
+    "stufe": 3,
+    "satz": "Die Waschmaschine brummt wie ein Bär",
+    "kern": "wie ein Bär",
+    "grund": "„wie“ zeigt den Vergleich. Die Waschmaschine tut nichts, was nur Menschen tun.",
+  }
+- {
+    "id": "x10",
+    "art": "metapher",
+    "stufe": 1,
+    "satz": "Der Mond ist ein Käse am Himmel",
+    "kern": "ein Käse am Himmel",
+    "grund": "Der Mond ist in Wirklichkeit kein Käse, und kein Vergleichswort steht da.",
+  }
+- {
+    "id": "x11",
+    "art": "metapher",
+    "stufe": 1,
+    "satz": "Die Wolken sind Kissen aus Watte",
+    "kern": "Kissen aus Watte",
+    "grund": "Wolken sind keine Kissen, und kein Vergleichswort steht da.",
+  }
+- {
+    "id": "x12",
+    "art": "metapher",
+    "stufe": 1,
+    "satz": "Der Schnee ist eine weiße Decke",
+    "kern": "eine weiße Decke",
+    "grund": "Der Schnee ist keine Decke aus Stoff. Das Bild steht an der Stelle der Sache, ohne „wie“.",
+  }
+- {
+    "id": "x13",
+    "art": "metapher",
+    "stufe": 2,
+    "satz": "Auf der Autobahn steht eine Blechlawine",
+    "kern": "eine Blechlawine",
+    "grund": "Eine Lawine ist aus Schnee. Hier steht das Bild für die vielen Autos, ohne „wie“.",
+  }
+- {
+    "id": "x14",
+    "art": "metapher",
+    "stufe": 2,
+    "satz": "Vor uns liegt ein Meer aus Blumen",
+    "kern": "ein Meer aus Blumen",
+    "grund": "Es ist kein Meer da. „Meer“ steht für sehr viele Blumen.",
+  }
+- {
+    "id": "x15",
+    "art": "metapher",
+    "stufe": 2,
+    "satz": "Mein Bruder ist ein Bücherwurm",
+    "kern": "ein Bücherwurm",
+    "grund": "Der Bruder ist kein Wurm. Das Bild sagt: Er liest sehr viel.",
+  }
+- {
+    "id": "x16",
+    "art": "metapher",
+    "stufe": 3,
+    "satz": "Die Straße ist am Morgen ein Spiegel",
+    "kern": "ein Spiegel",
+    "grund": "Die Straße ist kein Spiegel. Sie glänzt so, und „wie“ fehlt.",
+  }
+- {
+    "id": "x17",
+    "art": "metapher",
+    "stufe": 3,
+    "satz": "Im Zimmer brennt ein Feuerwerk der Farben",
+    "kern": "ein Feuerwerk der Farben",
+    "grund": "Kein Feuerwerk ist im Zimmer. Das Bild steht für die vielen Farben.",
+  }
+- {
+    "id": "x18",
+    "art": "personifikation",
+    "stufe": 1,
+    "satz": "Die Sonne lacht über den Dächern",
+    "kern": "lacht über den Dächern",
+    "grund": "Die Sonne tut etwas, das nur Menschen tun: lachen.",
+  }
+- {
+    "id": "x19",
+    "art": "personifikation",
+    "stufe": 1,
+    "satz": "Der Wind flüstert ein Geheimnis",
+    "kern": "flüstert ein Geheimnis",
+    "grund": "Flüstern können nur Menschen, nicht der Wind.",
+  }
+- {
+    "id": "x20",
+    "art": "personifikation",
+    "stufe": 1,
+    "satz": "Die Waschmaschine singt ein Schlaflied",
+    "kern": "singt ein Schlaflied",
+    "grund": "Eine Maschine kann nicht singen, nur ein Mensch.",
+  }
+- {
+    "id": "x21",
+    "art": "personifikation",
+    "stufe": 2,
+    "satz": "Der alte Baum streckt müde seine Arme aus",
+    "kern": "streckt müde seine Arme aus",
+    "grund": "Ein Baum hat keine Arme und ist nicht müde.",
+  }
+- {
+    "id": "x22",
+    "art": "personifikation",
+    "stufe": 2,
+    "satz": "Die Ampel wartet geduldig",
+    "kern": "wartet geduldig",
+    "grund": "Geduld haben nur Menschen.",
+  }
+- {
+    "id": "x23",
+    "art": "personifikation",
+    "stufe": 2,
+    "satz": "Der Nebel schleicht durch die Gassen",
+    "kern": "schleicht durch die Gassen",
+    "grund": "Schleichen ist hier ein Tun wie bei einem Menschen.",
+  }
+- {
+    "id": "x24",
+    "art": "personifikation",
+    "stufe": 3,
+    "satz": "Mein Wecker schimpft schon früh am Morgen",
+    "kern": "schimpft schon früh am Morgen",
+    "grund": "Schimpfen können nur Menschen.",
+  }
+- {
+    "id": "x25",
+    "art": "personifikation",
+    "stufe": 3,
+    "satz": "Der Kühlschrank träumt vom Sommer",
+    "kern": "träumt vom Sommer",
+    "grund": "Träumen kann ein Kühlschrank nicht.",
+  }
+- {
+    "id": "x26",
+    "art": "keins",
+    "stufe": 1,
+    "satz": "Der Hund bellt laut im Hof",
+    "kern": "-",
+    "grund": "Ein Hund bellt wirklich. Nichts wird ersetzt oder verglichen.",
+  }
+- {
+    "id": "x27",
+    "art": "keins",
+    "stufe": 1,
+    "satz": "Oma singt leise ein Schlaflied",
+    "kern": "-",
+    "grund": "Oma ist ein Mensch. Menschen dürfen singen, das ist keine Personifikation.",
+  }
+- {
+    "id": "x28",
+    "art": "keins",
+    "stufe": 1,
+    "satz": "Wie spät ist es schon",
+    "kern": "-",
+    "grund": "Dieses „wie“ fragt nur. Es vergleicht nichts.",
+  }
+- {
+    "id": "x29",
+    "art": "keins",
+    "stufe": 2,
+    "satz": "Wie heißt dein neuer Hund",
+    "kern": "-",
+    "grund": "Dieses „wie“ fragt nur. Es vergleicht nichts.",
+  }
+- {
+    "id": "x30",
+    "art": "keins",
+    "stufe": 2,
+    "satz": "Der Zug fährt um acht Uhr ab",
+    "kern": "-",
+    "grund": "Der Satz sagt nur, was passiert.",
+  }
+- {
+    "id": "x31",
+    "art": "keins",
+    "stufe": 3,
+    "satz": "Tim ist schneller als Ben",
+    "kern": "-",
+    "grund": "Das ist nur eine Steigerung. Zwei Jungen werden verglichen, kein Bild entsteht.",
+  }
+- {
+    "id": "x32",
+    "art": "keins",
+    "stufe": 3,
+    "satz": "Mein Turm ist höher als deiner",
+    "kern": "-",
+    "grund": "Das ist nur eine Steigerung. Turm wird mit Turm verglichen.",
+  }
+- {
+    "id": "x33",
+    "art": "keins",
+    "stufe": 3,
+    "satz": "Die Katze schläft auf dem Sofa",
+    "kern": "-",
+    "grund": "Katzen schlafen wirklich. Nichts wird ersetzt oder verglichen.",
+  }
+- {
+    "id": "x34",
+    "art": "keins",
+    "stufe": 3,
+    "satz": "Wie man Waffeln backt, weiß ich",
+    "kern": "-",
+    "grund": "Dieses „wie“ heißt „auf welche Weise“. Es vergleicht nichts.",
+  }

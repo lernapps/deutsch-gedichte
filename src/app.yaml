@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: deutsch
+title: Gedichte
+intro: |
+  Wie ist ein Gedicht gebaut? Hier liegt es als Raster vor dir, wie ein Röntgenbild: Jeder Vers ist eine Zeile, jede
+  Strophe ein Block. Du zählst sie, setzt Buchstaben an die Reime und findest sprachliche Bilder. Am Ende wird das
+  leere Raster zum Bauplan, und du schreibst selbst ein Gedicht.
+languages: [de]
+chapters: [verse]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+  - title: Christian Morgenstern, „Die drei Spatzen“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Die_drei_Spatzen
+scope:
+  text: |
+    Die App erklärt den Bau von Gedichten: Vers und Strophe, reiner Reim, Paarreim, Kreuzreim und umarmender Reim,
+    Vergleich, Metapher, Personifikation sowie das Schreiben eines Elfchens und eines Parallelgedichts. Die
+    Übungsverse sind für die App geschrieben, die Lesegedichte sind gemeinfrei.
+  out:
+    - Metrum, Versmaß und Betonung
+    - Symbol und weitere rhetorische Figuren
+    - Ballade und lyrisches Ich
+    - das Vortragen von Gedichten
+    - das Deuten und Interpretieren eines ganzen Gedichts

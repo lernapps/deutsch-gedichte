@@ -2,9 +2,9 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: deutsch-gedichte, first version
@@ -102,20 +102,21 @@ Kinder bestimmen Verse, Strophen, Reime und sprachliche Bilder an Gedichten und 
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja zum Plan E16, auch zur Abweichung beim Parallelgedicht.
 
 ### Content method
 
@@ -123,6 +124,8 @@ Kinder bestimmen Verse, Strophen, Reime und sprachliche Bilder an Gedichten und 
 - Muster je Seite: feste Frage zur Probe (Pflicht), 2–3 Komponentenblöcke mit steigender `stufe` 1–3, K-16 zum Lesen/Markieren, am Kapitelende offene Aufgabe mit Checkliste und Musterlösung.
 - Komponenten (kein Block kann ein Gedicht als Raster zeigen oder Stellen im Vers prüfen): `GedichtRaster` (zaehlen, teilen, reim, form, bild), `VersWahl` (fehlender Vers, fast ein Reim, Vertauschen), `BildProbe` (Art, Gemeinsamkeit, Umbau, Wirkung), `ElfchenPruefen`, `GedichtBauplan` (nur Schreibhilfe, keine Antwort, zählt Wörter; speichert nichts).
 - Modul `Reimbaukasten.ts`; Daten `src/data/reimgruppen.yaml`, `bilder.yaml`, `elfchen.yaml`, `meldungen.yaml`.
+- `Gedichtluecken` (E09, ac77e2a) nicht kopiert: Es fragt den Wortlaut eines festen Gedichts ab (Auswendiglernen, handgepflegte Ablenker). `VersWahl` sucht den Vers, der die Reimform vollendet, aus generierten Strophen.
+- Parallelgedicht: je Vers nur leer, Versanzahl, grobe Wortzahl gegen das Vorbild, ohne Note (Orchestrator: ja). `GedichtBauplan` speichert nichts, auch nicht im Browser.
 - Kopien: Schreibfahrplan(+Anzeige), TextReader, MarkingExercise aus deutsch-maerchen-fabeln-sagen.
 - Grenzen: Die App beurteilt kein eigenes Gedicht; Reim und Bild im eigenen Text prüft das Kind mit der Checkliste.
 - Optionsstellen: Komponenten mischen per Seed, feste Fragen wechseln die Stelle; Tests prüfen die Verteilung.
@@ -140,7 +143,7 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
@@ -149,12 +152,17 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Reimbaukasten.ts, GedichtRaster (zaehlen), Seite verse-strophen mit Lesegedicht und offener Probe: das Muster
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seiten das-brauchst-du und reime mit GedichtRaster (reim, teilen) und VersWahl (fast ein Reim)
+- [ ] Seiten reimformen und strophen-bauen (GedichtRaster form, VersWahl luecke und tausch)
+- [ ] Seiten vergleich-metapher, bilder-wirken, personifikation-finden, personifikation-wirkt (BildProbe, GedichtRaster bild, MarkingExercise)
+- [ ] Seiten elfchen und parallelgedicht (ElfchenPruefen, GedichtBauplan, Schreibfahrplan)
+<!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
