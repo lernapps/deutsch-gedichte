@@ -41,11 +41,14 @@ Reim“. Ein Vergleich im Sinn der App ist bildhaft (anderer Bereich: „wie“,
 
 - `GedichtRaster` (`modus` zaehlen | teilen | reim | form | bild, `stufe` 1–3): Gedicht als Raster; Beispiel
   `verse/verse-strophen.yaml#vs-zaehlen-2`.
-- `VersWahl`: fast ein Reim, fehlender Vers, Verse tauschen. `BildProbe`: Art, Gemeinsamkeit, Umbau, Wirkung.
-  `ElfchenPruefen`. `GedichtBauplan` (keine Antwort, speichert nichts).
+- `GedichtWahl` (`modus` fastreim | luecke | tausch | art | gemeinsam | wirkung | umbau | persoWirkung | persoBau |
+  elfchen): eine Aufgabe, mehrere Angebote; Beispiel `reimformen/strophen-bauen.yaml#sb-tausch-1`.
+- `GedichtBauplan` (`modus` elfchen | parallel): Schreibhilfe ohne Antwort, speichert nichts; braucht `nojs`.
+- `Schreibfahrplan` (K-01, kopiert; Daten `schreibformen.yaml`) und `SchreibfahrplanAnzeige`; `TextReader` und
+  `MarkingExercise` (K-16).
 - Daten: `src/data/reimgruppen.yaml` (rein reimende Verse, `fast` = nur fast), `zaehlverse`, `augenreime`, `saetze`,
-  `bilder`, `personifikationen`, `elfchen`, `meldungen` (alle Texte der Komponenten). Daten noch nicht gebauter Seiten
-  liegen unter `.vibe/pending/`.
+  `bilder`, `personifikationen`, `elfchen`, `schreibformen`, `meldungen` (alle Texte der Komponenten).
+- Angebote einer Aufgabe sind gleich gebaut: Die richtige Antwort darf nicht an Länge oder Satzanfang erkennbar sein.
 - Jeder Block einer Übungskomponente hat `examples`; `seed: 1` hängt an der Aufgabe Nr. 1 (bei Datenänderung neu
   bestimmen). Feste Fragen: richtige Antwort nicht an fester Stelle.
 

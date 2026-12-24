@@ -123,9 +123,9 @@ Kinder bestimmen Verse, Strophen, Reime und sprachliche Bilder an Gedichten und 
 
 - Kapitel/Seiten: K1 `das-brauchst-du` (recap epik-lyrik-dramatik), `verse-strophen`, `reime`; K2 `reimformen`, `strophen-bauen`; K3 `vergleich-metapher`, `bilder-wirken`; K4 `personifikation-finden`, `personifikation-wirkt`; K5 `elfchen`, `parallelgedicht`.
 - Muster je Seite: feste Frage zur Probe (Pflicht), 2–3 Komponentenblöcke mit steigender `stufe` 1–3, K-16 zum Lesen/Markieren, am Kapitelende offene Aufgabe mit Checkliste und Musterlösung.
-- Komponenten (kein Block kann ein Gedicht als Raster zeigen oder Stellen im Vers prüfen): `GedichtRaster` (zaehlen, teilen, reim, form, bild), `VersWahl` (fehlender Vers, fast ein Reim, Vertauschen), `BildProbe` (Art, Gemeinsamkeit, Umbau, Wirkung), `ElfchenPruefen`, `GedichtBauplan` (nur Schreibhilfe, keine Antwort, zählt Wörter; speichert nichts).
+- Komponenten (kein Block kann ein Gedicht als Raster zeigen oder Stellen im Vers prüfen): `GedichtRaster` (zaehlen, teilen, reim, form, bild), `GedichtWahl` (fehlender Vers, fast ein Reim, Vertauschen, Bildart, Gemeinsamkeit, Umbau, Wirkung, Elfchen-Prüfung), `GedichtBauplan` (nur Schreibhilfe, keine Antwort, zählt Wörter; speichert nichts).
 - Modul `Reimbaukasten.ts`; Daten `src/data/reimgruppen.yaml`, `bilder.yaml`, `elfchen.yaml`, `meldungen.yaml`.
-- `Gedichtluecken` (E09, ac77e2a) nicht kopiert: Es fragt den Wortlaut eines festen Gedichts ab (Auswendiglernen, handgepflegte Ablenker). `VersWahl` sucht den Vers, der die Reimform vollendet, aus generierten Strophen.
+- `Gedichtluecken` (E09, ac77e2a) nicht kopiert: Es fragt den Wortlaut eines festen Gedichts ab (Auswendiglernen, handgepflegte Ablenker). `GedichtWahl` sucht den Vers, der die Reimform vollendet, aus generierten Strophen.
 - Parallelgedicht: je Vers nur leer, Versanzahl, grobe Wortzahl gegen das Vorbild, ohne Note (Orchestrator: ja). `GedichtBauplan` speichert nichts, auch nicht im Browser.
 - Kopien: Schreibfahrplan(+Anzeige), TextReader, MarkingExercise aus deutsch-maerchen-fabeln-sagen.
 - Grenzen: Die App beurteilt kein eigenes Gedicht; Reim und Bild im eigenen Text prüft das Kind mit der Checkliste.
@@ -160,12 +160,12 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja zum Muster E16, mit drei Korrekturen. Danach weiter mit den übrigen Seiten.
-- [ ] Seiten das-brauchst-du und reime mit GedichtRaster (reim, teilen) und VersWahl (fast ein Reim)
-- [ ] Seiten reimformen und strophen-bauen (GedichtRaster form, VersWahl luecke und tausch)
-- [ ] Seiten vergleich-metapher, bilder-wirken, personifikation-finden, personifikation-wirkt (BildProbe, GedichtRaster bild, MarkingExercise)
-- [ ] Seiten elfchen und parallelgedicht (ElfchenPruefen, GedichtBauplan, Schreibfahrplan)
+- [x] Seiten das-brauchst-du und reime mit GedichtRaster (reim, teilen) und VersWahl (fast ein Reim)
+- [x] Seiten reimformen und strophen-bauen (GedichtRaster form, VersWahl luecke und tausch)
+- [x] Seiten vergleich-metapher, bilder-wirken, personifikation-finden, personifikation-wirkt (BildProbe, GedichtRaster bild, MarkingExercise)
+- [x] Seiten elfchen und parallelgedicht (ElfchenPruefen, GedichtBauplan, Schreibfahrplan)
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
