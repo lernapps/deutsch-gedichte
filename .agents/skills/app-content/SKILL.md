@@ -5,59 +5,66 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Lernlandkarte Deutsch von lernapps.net (`subject: deutsch`, Einheiten-App über zwei Stränge), Bauauftrag
+lernapps/apps#1491. Kein eigener Lehrplan: Die Karte gibt Bausteine und Reihenfolge. Titel und Texte nennen keine
+Klassenstufe.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+- Kapitel `verse` (Vers, Strophe, Reim): „Ich kann in einem Gedicht Verse, Strophen und Reime bestimmen.“
+  Seiten `das-brauchst-du` (recap epik-lyrik-dramatik), `verse-strophen`, `reime`.
+- Kapitel `reimformen`: „Ich kann Paarreim, Kreuzreim und umarmenden Reim unterscheiden.“ Seiten `reimformen`,
+  `strophen-bauen`.
+- Kapitel `bilder` (vergleich-und-metapher): „Ich kann Vergleich und Metapher in einem Text erkennen und ihre Wirkung
+  beschreiben.“ Seiten `vergleich-metapher`, `bilder-wirken`.
+- Kapitel `personifikation`: „Ich kann Personifikationen erkennen und erklären, was sie bewirken.“ Seiten
+  `personifikation-finden`, `personifikation-wirkt`.
+- Kapitel `schreiben` (gedicht-schreiben): „Ich kann nach einem Muster ein eigenes Gedicht schreiben.“ Seiten
+  `elfchen`, `parallelgedicht`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Je Seite: Ziel in Kinderworten und eine feste Frage zur Probe (`einstieg`), die Regel mit Beispiel und typischem Fehler
+(`regel`), ein Lesegedicht (`beispiel`, K-16), generierte Übungen in drei Stufen (`uebung`). Am Ende jedes Kapitels eine
+offene Aufgabe mit Checkliste und Musterlösung. `scope` auf jeder Seite.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Vers, Strophe, Reim, Reimwort, Paarreim, Kreuzreim, umarmender Reim, Vergleich, Metapher, Personifikation (sprachliches
+Bild), Elfchen, Parallelgedicht. Anrede „du“. Ein Reim ist **rein**: ab dem betonten Vokal gleich; sonst „fast ein
+Reim“. Ein Vergleich im Sinn der App ist bildhaft (anderer Bereich: „wie“, „als ob“, „als“ mit Konjunktiv,
+„schneller als der Wind“); „schneller als Tom“ ist nur eine Steigerung. Nicht verwenden: Metrum, Symbol, lyrisches Ich.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- `GedichtRaster` (`modus` zaehlen | teilen | reim | form | bild, `stufe` 1–3): Gedicht als Raster; Beispiel
+  `verse/verse-strophen.yaml#vs-zaehlen-2`.
+- `VersWahl`: fast ein Reim, fehlender Vers, Verse tauschen. `BildProbe`: Art, Gemeinsamkeit, Umbau, Wirkung.
+  `ElfchenPruefen`. `GedichtBauplan` (keine Antwort, speichert nichts).
+- Daten: `src/data/reimgruppen.yaml` (rein reimende Verse, `fast` = nur fast), `zaehlverse`, `augenreime`, `saetze`,
+  `bilder`, `personifikationen`, `elfchen`, `meldungen` (alle Texte der Komponenten). Daten noch nicht gebauter Seiten
+  liegen unter `.vibe/pending/`.
+- Jeder Block einer Übungskomponente hat `examples`; `seed: 1` hängt an der Aufgabe Nr. 1 (bei Datenänderung neu
+  bestimmen). Feste Fragen: richtige Antwort nicht an fester Stelle.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Keine Bilder. Das Gedicht-Raster ist die Darstellung. Nie nur Farbe: Rahmen, Unterstreichung, „/“ und „//“.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lesegedichte gemeinfrei, Wortlaut nach de.wikisource.org geprüft, Quelle in `src/texts/<name>.md`, Rechtschreibung
+behutsam angepasst: Morgenstern „Die drei Spatzen“, Ringelnatz „Die Ameisen“, Heine „Du bist wie eine Blume“,
+Eichendorff „Mondnacht“, Claudius „Abendlied“ (erste Strophe). Übungsverse selbst geschrieben. Kein Ton.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Baustein auf der Karte prüfen. 2. Seite nach „Content structure“ in `src/<kapitel>/`, in `chapter.yaml` und
+`app.yaml` eintragen. 3. Wörter nur in `src/data/`. 4. Tests der Komponente über viele Seeds, `npx --no -- lernapps
+check`. 5. Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Beispiele mit `seed: 1` erst nach dem Bauen bestimmen, nicht schätzen.
