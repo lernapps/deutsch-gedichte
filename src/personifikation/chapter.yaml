@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Personifikation
+summary: In Gedichten schweigt der Wald und lacht die Sonne. Du findest solche Bilder und erklärst, wie sie wirken.
+pages: [personifikation-finden, personifikation-wirkt]

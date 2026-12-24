@@ -6,7 +6,7 @@ intro: |
   Wie ist ein Gedicht gebaut? Hier liegt es als Raster vor dir, wie ein Röntgenbild: Jeder Vers ist eine Zeile, jede
   Strophe ein Block. Du zählst sie, findest die Reime und die Bilder aus Wörtern. Am Ende schreibst du selbst ein Gedicht.
 languages: [de]
-chapters: [verse, reimformen, bilder]
+chapters: [verse, reimformen, bilder, personifikation]
 sources:
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/
@@ -18,6 +18,8 @@ sources:
     url: https://de.wikisource.org/wiki/Du_bist_wie_eine_Blume
   - title: Joseph von Eichendorff, „Mondnacht“ (Wikisource)
     url: https://de.wikisource.org/wiki/Mondnacht_(Eichendorff)
+  - title: Matthias Claudius, „Abendlied“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Abendlied_(Claudius)
 scope:
   text: |
     Die App erklärt den Bau von Gedichten: Vers und Strophe, reiner Reim, Paarreim, Kreuzreim und umarmender Reim,
