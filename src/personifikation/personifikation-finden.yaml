@@ -1,0 +1,187 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Personifikation finden
+description: Personifikationen erkennen und von Vergleich und Metapher unterscheiden.
+competencies: [personifikation]
+scope: |
+  Bei einer Personifikation tut oder fühlt ein Ding, eine Pflanze, ein Tier oder eine Naturerscheinung etwas, das nur
+  Menschen tun (Der Wind klopft höflich ans Fenster). Ein Vergleich hat ein Vergleichswort, eine Metapher setzt ein
+  Bild an die Stelle der Sache. Kein sprachliches Bild: Menschen, die menschlich handeln (Oma singt). Lesegedicht ist
+  der Anfang des „Abendlieds“ von Matthias Claudius (der Wald „schweiget“).
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer seufzt da?
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite erkennst du, wann ein Ding in einem Gedicht wie ein Mensch handelt. Vergleich und Metapher
+          kennst du schon: [Vergleich oder Metapher?](/bilder/vergleich-metapher/#regel)
+      - type: single-choice
+        id: pf-probe
+        text: „Die alte Tür seufzt beim Öffnen.“ Was ist an diesem Satz besonders?
+        options:
+          - text: Die Tür tut etwas, das nur ein Mensch tut.
+            correct: true
+            info: Seufzen kann nur ein Mensch. Die Tür bekommt so eine menschliche Art.
+          - text: Die Tür wird mit einem Menschen verglichen.
+            correct: false
+            info: Im Satz steht kein „wie“ und kein „als ob“.
+          - text: Die Tür wird genau so beschrieben, wie sie ist.
+            correct: false
+            info: Eine Tür kann nicht seufzen. Ein Bild ist es also.
+        explanation: Wenn ein Ding handelt wie ein Mensch, heißt das Personifikation.
+  - type: section
+    id: regel
+    title: Dinge wie Menschen
+    blocks:
+      - type: definition
+        term: Personifikation
+        explanation: Ein Ding, eine Pflanze, ein Tier oder das Wetter tut oder fühlt etwas, das nur Menschen tun.
+      - type: table
+        caption: Drei Bilder vom Regen
+        header: [Satz, Art]
+        rows:
+          - [Der Regen prasselt wie tausend Trommeln., Vergleich]
+          - [Der Regen ist ein grauer Vorhang., Metapher]
+          - [Der Regen wäscht geduldig die Straße., Personifikation]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Opa pfeift ein Lied“ ist keine Personifikation. Opa ist ein Mensch und darf pfeifen. Frag: Ist das, was
+              handelt, ein Mensch?
+  - type: section
+    id: beispiel
+    title: Ein stiller Wald
+    blocks:
+      - type: text
+        text: |
+          Lies den Anfang von „Abendlied“. „Prangen“ heißt prächtig leuchten. Markiere, was wie ein Mensch handelt.
+      - type: vue-component
+        id: pf-lesen
+        component: TextReader
+        props:
+          id: abendlied
+          name: Abendlied von Matthias Claudius
+          numberEvery: 1
+          categories:
+            - { id: perso, name: Wie ein Mensch }
+          text: { file: abendlied }
+          credit: { file: abendlied, as: credit }
+        nojs: { file: abendlied }
+      - type: single-choice
+        id: pf-wald
+        text: Welcher Vers enthält eine Personifikation?
+        options:
+          - text: „Der Mond ist aufgegangen“
+            correct: false
+            info: Aufgehen ist bei Mond und Sonne das normale Wort.
+          - text: „Am Himmel hell und klar“
+            correct: false
+            info: Hier wird nur beschrieben, wie der Himmel aussieht.
+          - text: „Der Wald steht schwarz und schweiget“
+            correct: true
+            info: Schweigen heißt, nichts sagen, obwohl man reden könnte. Das können nur Menschen.
+          - text: „Die goldnen Sternlein prangen“
+            correct: false
+            info: Prangen heißt leuchten. Das tun Sterne wirklich.
+        explanation: Der Wald „schweigt“ wie ein Mensch, der still sein will.
+  - type: section
+    id: uebung
+    title: Drei Arten auseinanderhalten
+    blocks:
+      - type: vue-component
+        id: pf-art-1
+        component: GedichtWahl
+        props:
+          modus: art
+          stufe: 1
+          saetze: { data: saetze }
+          arten: [vergleich, metapher, personifikation]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: vue-component
+        id: pf-art-2
+        component: GedichtWahl
+        props:
+          modus: art
+          stufe: 2
+          saetze: { data: saetze }
+          arten: [vergleich, metapher, personifikation]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: text
+        text: Jetzt wird es kniffliger.
+      - type: vue-component
+        id: pf-art-3
+        component: GedichtWahl
+        props:
+          modus: art
+          stufe: 3
+          saetze: { data: saetze }
+          arten: [vergleich, metapher, personifikation]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 2 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: text
+        text: Suche die Bilder in vier Versen. Es können alle drei Arten vorkommen.
+      - type: vue-component
+        id: pf-finden-1
+        component: GedichtRaster
+        props:
+          modus: bild
+          stufe: 1
+          saetze: { data: saetze }
+          arten: [vergleich, metapher, personifikation]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "bilder":
+                      [
+                        { "vers": 2, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 3, "von": 4, "bis": 5, "art": "vergleich" },
+                      ],
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: { "bilder": [] } }
+      - type: vue-component
+        id: pf-finden-2
+        component: GedichtRaster
+        props:
+          modus: bild
+          stufe: 2
+          saetze: { data: saetze }
+          arten: [vergleich, metapher, personifikation]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "bilder":
+                      [
+                        { "vers": 2, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 3, "von": 4, "bis": 6, "art": "vergleich" },
+                      ],
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: { "bilder": [] } }

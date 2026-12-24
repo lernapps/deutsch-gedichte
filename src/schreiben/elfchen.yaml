@@ -1,0 +1,161 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Elfchen
+description: Prüfen, ob ein Text ein Elfchen ist, und selbst eines schreiben.
+competencies: [gedicht-schreiben]
+scope: |
+  Ein Elfchen hat fünf Verse mit 1, 2, 3, 4 und 1 Wort, zusammen elf Wörter. Vers 1 nennt eine Farbe oder Eigenschaft,
+  Vers 2 ein Ding, Vers 3 wo es ist oder was es tut, Vers 4 etwas über die schreibende Person, Vers 5 ein Schlusswort.
+  Ein zusammengesetztes Wort zählt als ein Wort. Die App zählt nur Wörter; ob das Gedicht gelungen ist, prüft das Kind
+  mit der Checkliste (Form, Bild, Überschrift).
+blocks:
+  - type: section
+    id: einstieg
+    title: Elf Wörter
+    blocks:
+      - type: text
+        text: Nach dieser Seite kannst du ein Elfchen prüfen und selbst eines schreiben. Lies dieses hier.
+      - type: quote
+        text: |
+          Gelb  
+          die Sonne  
+          wärmt den Garten  
+          ich sitze im Gras  
+          Sommertag
+        origin: { author: Für diese App geschrieben }
+        source: Eigener Text
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: el-probe
+        text: Zähle die Wörter Vers für Vers. Welche Folge findest du?
+        options:
+          - text: 2, 2, 3, 3, 1
+            correct: false
+            info: Im ersten Vers steht nur ein Wort.
+          - text: 1, 2, 3, 4, 1
+            correct: true
+            info: Zusammen sind es elf Wörter. Daher der Name Elfchen.
+          - text: 1, 2, 4, 3, 1
+            correct: false
+            info: „wärmt den Garten“ sind drei Wörter, „ich sitze im Gras“ sind vier.
+        explanation: Ein Elfchen hat fünf Verse mit 1, 2, 3, 4 und 1 Wort.
+  - type: section
+    id: regel
+    title: Der Bauplan
+    blocks:
+      - type: definition
+        term: Elfchen
+        explanation: Ein Gedicht aus elf Wörtern in fünf Versen, mit 1, 2, 3, 4 und 1 Wort.
+      - type: table
+        caption: So baust du ein Elfchen
+        header: [Vers, Wörter, Inhalt]
+        rows:
+          - ["1", "1", eine Farbe oder Eigenschaft]
+          - ["2", "2", ein Ding]
+          - ["3", "3", wo es ist oder was es tut]
+          - ["4", "4", etwas über dich]
+          - ["5", "1", ein Schlusswort]
+      - type: text
+        text: Eine passende Überschrift nennt, worum es geht, oder macht neugierig, ohne alles zu verraten.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: „Sommertag“ ist ein Wort, auch wenn zwei darin stecken. „Ein Tag“ sind zwei Wörter.
+  - type: section
+    id: uebung
+    title: Elfchen prüfen
+    blocks:
+      - type: vue-component
+        id: el-pruefen-1
+        component: GedichtWahl
+        props:
+          modus: elfchen
+          stufe: 1
+          elfchen: { data: elfchen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: vue-component
+        id: el-pruefen-2
+        component: GedichtWahl
+        props:
+          modus: elfchen
+          stufe: 2
+          elfchen: { data: elfchen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 4 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: text
+        text: Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Ordne die Karten zu.
+      - type: vue-component
+        id: el-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen }
+          anzahl: 5
+          texte:
+            aufgabe: Du schreibst ein Gedicht. An welche Station des Schreibfahrplans gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Art
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Wörter und Bilder brauche ich?" }
+              - { nr: 3, name: Schreiben, frage: "Wie fülle ich das Raster?" }
+              - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
+            vorrat: Karten
+            station: "Station {nr}, {name}, {n} Karten"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt jetzt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten"
+            falsch: "„{karte}“ passt nicht zu Station {gewaehltNr}, {gewaehltName}. Frag dich, wann du das tust: vor dem Planen, beim Planen, beim Aufschreiben oder danach beim Prüfen?"
+            unbeantwortet: Leg jede Karte an eine Station. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: { "ge-k8": 4, "ge-k4": 2, "ge-k3": 2, "ge-k1": 1, "ge-k5": 3 } }
+          rejected:
+            - { seed: 1, answer: { "ge-k8": 1, "ge-k4": 2, "ge-k3": 2, "ge-k1": 1, "ge-k5": 3 } }
+  - type: section
+    id: schreiben
+    title: Dein Elfchen
+    blocks:
+      - type: text
+        text: Fülle jetzt das Raster. Die App zählt mit. Schreib dein Elfchen danach ab, sie speichert nichts.
+      - type: vue-component
+        id: el-bauplan
+        component: GedichtBauplan
+        props:
+          modus: elfchen
+          texte: { data: meldungen }
+        nojs: "Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei Wörter (ein Ding), Vers 3 drei Wörter (wo oder was es tut), Vers 4 vier Wörter (etwas über dich), Vers 5 ein Schlusswort."
+      - type: open-task
+        id: el-eigenes
+        task: |
+          Schreib dein Elfchen noch einmal mit Überschrift auf, und überarbeite es mit der Liste. Baue ein Bild ein:
+          einen Vergleich, eine Metapher oder eine Personifikation.
+        points:
+          - { text: "Mein Elfchen hat 1, 2, 3, 4 und 1 Wort.", source: /schreiben/elfchen/#regel }
+          - {
+              text: "Jeder Vers sagt, was der Bauplan verlangt (Farbe, Ding, wo, über mich, Schlusswort).",
+              source: /schreiben/elfchen/#regel,
+            }
+          - { text: "Es gibt ein sprachliches Bild.", source: /personifikation/personifikation-finden/#regel }
+          - { text: "Die Überschrift passt zum Gedicht.", source: /schreiben/elfchen/#regel }
+        solution: |
+          Zum Beispiel:
+
+          **Die Lampe**
+
+          Gelb\
+          die Lampe\
+          wacht am Bett\
+          sie hält mich warm\
+          Nachtfreundin
+
+          Die Lampe „wacht“ wie ein Mensch: eine Personifikation.

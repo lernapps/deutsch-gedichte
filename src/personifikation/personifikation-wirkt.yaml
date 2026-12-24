@@ -1,0 +1,227 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie Personifikationen wirken
+description: Erklären, wie ein Ding durch eine Personifikation wirkt, und selbst eine Personifikation bauen.
+competencies: [personifikation]
+scope: |
+  Eine Personifikation macht ein Ding lebendig. Wie es wirkt, hängt vom Tun ab: Wer singt, wirkt sanft oder fröhlich,
+  wer schimpft, bedrohlich, wer gähnt, müde. Zum Erklären fragt man: Wie fühlt sich ein Mensch, der das tut? Aus einem
+  nüchternen Satz wird eine Personifikation, wenn das Ding etwas Menschliches tut. Lesegedicht ist „Mondnacht“ von
+  Joseph von Eichendorff (der Himmel küsst die Erde still).
+blocks:
+  - type: section
+    id: einstieg
+    title: Freundlich oder böse?
+    blocks:
+      - type: text
+        text: Nach dieser Seite kannst du erklären, wie ein Ding durch eine Personifikation wirkt.
+      - type: single-choice
+        id: pw-probe
+        text: „Der Sturm ballt die Fäuste.“ Wie wirkt der Sturm?
+        options:
+          - text: müde und träge
+            correct: false
+            info: Wer die Fäuste ballt, ist nicht müde.
+          - text: bedrohlich, als wäre er zornig
+            correct: true
+            info: Wer die Fäuste ballt, ist wütend. Der Sturm wirkt, als hätte er etwas gegen uns.
+          - text: sanft und beruhigend
+            correct: false
+            info: Geballte Fäuste beruhigen niemanden.
+        explanation: Frag, wie sich ein Mensch fühlt, der so etwas tut.
+  - type: section
+    id: regel
+    title: Vom Tun zum Gefühl
+    blocks:
+      - type: table
+        caption: Was das Tun sagt
+        header: [Das Ding, Es wirkt]
+        rows:
+          - [singt ein Schlaflied, sanft]
+          - [brüllt oder schimpft, bedrohlich]
+          - [gähnt, müde]
+          - [tanzt oder lacht, fröhlich]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Es wirkt lebendig“ sagt zu wenig. Lebendig wirkt jede Personifikation. Sag, **wie**: sanft, bedrohlich,
+              müde oder fröhlich.
+  - type: section
+    id: beispiel
+    title: Ein Kuss in der Nacht
+    blocks:
+      - type: text
+        text: Markiere in der ersten Strophe von „Mondnacht“, was Himmel und Erde tun, als wären sie Menschen. Der Satz mit „als hätt’“ ist ein Vergleich, und darin steckt eine Personifikation.
+      - type: vue-component
+        id: pw-markieren
+        component: MarkingExercise
+        props:
+          text: { file: mondnacht }
+          credit: { file: mondnacht, as: credit }
+          tasks:
+            - task: Markiere in der ersten Strophe das Wort, mit dem der Himmel wie ein Mensch handelt.
+              category: Wie ein Mensch
+              share: 0.5
+              passages:
+                - geküsst
+            - task: Markiere in der ersten Strophe das Wort, mit dem die Erde etwas tut wie ein Mensch.
+              category: Wie ein Mensch
+              share: 0.5
+              passages:
+                - träumen
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - { quote: geküsst }
+          rejected:
+            - seed: 1
+              answer:
+                - { quote: Erde }
+      - type: single-choice
+        id: pw-kuss
+        text: In „Mondnacht“ tut der Himmel etwas „still“. Wie wirkt die Nacht dadurch?
+        options:
+          - text: wild und laut
+            correct: false
+            info: „still“ sagt das Gegenteil.
+          - text: kalt und feindlich
+            correct: false
+            info: Ein Kuss ist zärtlich, nicht feindlich.
+          - text: zärtlich und friedlich
+            correct: true
+            info: Ein stiller Kuss ist zärtlich. So wirkt die Nacht ruhig und nah.
+        explanation: Das Tun und das Wort „still“ zeigen zusammen die Wirkung.
+  - type: section
+    id: uebung
+    title: Wirkung und Umbau
+    blocks:
+      - type: vue-component
+        id: pw-wirkung-1
+        component: GedichtWahl
+        props:
+          modus: persoWirkung
+          stufe: 1
+          personifikationen: { data: personifikationen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 2 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: text
+        text: Jetzt entscheidet oft ein einziges Wort. Lies genau, wie etwas getan wird.
+      - type: vue-component
+        id: pw-wirkung-2
+        component: GedichtWahl
+        props:
+          modus: persoWirkung
+          stufe: 2
+          personifikationen: { data: personifikationen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: text
+        text: Mach aus einem nüchternen Satz eine Personifikation.
+      - type: vue-component
+        id: pw-bau
+        component: GedichtWahl
+        props:
+          modus: persoBau
+          stufe: 2
+          personifikationen: { data: personifikationen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: text
+        text: Zum Schluss findest du Bilder aller drei Arten in einem Gedicht.
+      - type: vue-component
+        id: pw-finden
+        component: GedichtRaster
+        props:
+          modus: bild
+          stufe: 3
+          saetze: { data: saetze }
+          arten: [vergleich, metapher, personifikation]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "bilder":
+                      [
+                        { "vers": 0, "von": 2, "bis": 2, "art": "personifikation" },
+                        { "vers": 1, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 2, "von": 4, "bis": 6, "art": "vergleich" },
+                      ],
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: { "bilder": [] } }
+      - type: multiple-choice
+        id: pw-begruenden
+        text: "„Die alte Weide lässt den Kopf hängen und seufzt.“ Ein Kind sagt: „Die Weide wirkt traurig und müde.“ Kreuze alle Begründungen an, die passen."
+        options:
+          - text: Wer den Kopf hängen lässt, hat keine Kraft oder keinen Mut.
+            correct: true
+            info: So fühlt sich ein Mensch, der das tut.
+          - text: Eine Weide ist ein großer Baum mit langen Zweigen.
+            correct: false
+            info: Das stimmt, sagt aber nichts darüber, wie sie wirkt.
+          - text: Wer seufzt, dem ist etwas schwer.
+            correct: true
+            info: Das Seufzen zeigt, dass etwas bedrückt.
+          - text: Der Satz klingt schön und lebendig.
+            correct: false
+            info: Das ist kein Grund für „traurig“ und „müde“.
+          - text: Die Weide ist wirklich krank und braucht Wasser.
+            correct: false
+            info: Der Satz ist ein Bild. Er sagt nichts über eine Krankheit.
+        explanation: Eine Begründung nennt das menschliche Tun und wie sich jemand dabei fühlt.
+      - type: open-task
+        id: pw-eigene
+        task: |
+          Schreib zwei Personifikationen über das Wetter: eine, die freundlich wirkt, und eine, die bedrohlich wirkt.
+        points:
+          - {
+              text: "In beiden Sätzen tut das Wetter etwas, das nur Menschen tun.",
+              source: /personifikation/personifikation-finden/#regel,
+            }
+          - { text: "Ich habe nicht „wie“ verwendet.", source: /personifikation/personifikation-finden/#regel }
+          - {
+              text: "Der eine Satz wirkt freundlich, der andere bedrohlich.",
+              source: /personifikation/personifikation-wirkt/#regel,
+            }
+        solution: |
+          Zum Beispiel:
+
+          **Freundlich:** Die Sonne kitzelt mir die Nase.
+
+          **Bedrohlich:** Der Sturm rüttelt wütend an unserer Tür.
+      - type: open-task
+        id: pw-deuten
+        task: |
+          In „Mondnacht“ heißt es: „Es war, als hätt’ der Himmel / Die Erde still geküsst.“
+          Erkläre, wie die Nacht dadurch wirkt. Sag, welches Wort
+          dir das zeigt und wie sich ein Mensch fühlt, dem das geschieht.
+        points:
+          - { text: Ich nenne das menschliche Tun., source: /personifikation/personifikation-finden/#regel }
+          - {
+              text: "Ich sage, wie die Nacht wirkt, genauer als „lebendig“.",
+              source: /personifikation/personifikation-wirkt/#regel,
+            }
+          - { text: Ich belege es mit Wörtern aus dem Gedicht., source: /personifikation/personifikation-wirkt/#regel }
+        solution: |
+          Zum Beispiel:
+
+          Der Himmel „küsst“ die Erde, und zwar „still“. Ein Kuss ist zärtlich, und wer ihn bekommt, fühlt sich geliebt
+          und ruhig. Die Nacht wirkt dadurch sanft und friedlich.

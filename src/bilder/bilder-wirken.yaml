@@ -1,0 +1,201 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was ein Bild zeigt
+description: Die Gemeinsamkeit in einem sprachlichen Bild finden und seine Wirkung beschreiben.
+competencies: [vergleich-und-metapher]
+scope: |
+  Ein sprachliches Bild verbindet zwei Dinge, die etwas gemeinsam haben (Form, Farbe, Klang, Gefühl). Diese
+  Gemeinsamkeit hebt das Bild hervor: So wirkt es. Zum Beschreiben: Was wird verglichen? Was haben beide gemeinsam?
+  Was sieht, hört oder fühlt man dadurch genauer? Lesegedicht ist die dritte Strophe von „Mondnacht“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Warum gerade dieses Bild?
+    blocks:
+      - type: text
+        text: Nach dieser Seite kannst du sagen, was ein sprachliches Bild dich sehen oder fühlen lässt.
+      - type: single-choice
+        id: bw-probe
+        text: „Die Katze ist leise wie eine Feder.“ Was haben Katze und Feder hier gemeinsam?
+        options:
+          - text: Beide machen kaum ein Geräusch.
+            correct: true
+            info: Die Feder fällt lautlos, die Katze schleicht lautlos.
+          - text: Beide haben ein weiches Fell.
+            correct: false
+            info: Eine Feder hat kein Fell. Außerdem geht es um „leise“.
+          - text: Beide können hoch fliegen.
+            correct: false
+            info: Katzen fliegen nicht. Lies, was der Satz über die Katze sagt.
+        explanation: Die Gemeinsamkeit ist das, was der Satz hervorhebt.
+  - type: section
+    id: regel
+    title: In drei Schritten
+    blocks:
+      - type: example
+        title: „Die Turnhalle ist laut wie ein Bahnhof.“
+        blocks:
+          - type: text
+            text: |
+              1. **Was wird verglichen?** Die Turnhalle und ein Bahnhof.
+              2. **Was haben sie gemeinsam?** In beiden reden und rufen viele durcheinander.
+              3. **Was wirkt dadurch stärker?** Man hört richtig, wie laut es in der Halle ist.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Das Bild macht den Text schöner“ sagt noch nichts. Nenne, was man durch das Bild genauer sieht, hört oder
+              fühlt.
+  - type: section
+    id: beispiel
+    title: Die Bilder markieren
+    blocks:
+      - type: text
+        text: Markiere in der letzten Strophe von „Mondnacht“ die Bilder. Mit „Neue Aufgabe“ kommst du zur zweiten Suche.
+      - type: vue-component
+        id: bw-markieren
+        component: MarkingExercise
+        props:
+          text: { file: mondnacht }
+          credit: { file: mondnacht, as: credit }
+          tasks:
+            - task: Markiere in der letzten Strophe den Vergleich.
+              category: Vergleich
+              share: 0.8
+              passages:
+                - Als flöge sie nach Haus
+            - task: Markiere in der letzten Strophe das Nomen für etwas, das sonst ein Vogel hat und hier die Seele.
+              category: Metapher
+              share: 0.5
+              passages:
+                - Flügel
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - { quote: Als flöge sie nach Haus }
+          rejected:
+            - seed: 1
+              answer:
+                - { quote: Flog durch die stillen Lande }
+  - type: section
+    id: uebung
+    title: Gemeinsamkeit und Wirkung
+    blocks:
+      - type: text
+        text: Erst fragst du, was gemeint ist, dann, was beide gemeinsam haben, dann, was das Bild hervorhebt.
+      - type: vue-component
+        id: bw-gemeint
+        component: GedichtWahl
+        props:
+          modus: gemeint
+          stufe: 1
+          bilder: { data: bilder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 3 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: vue-component
+        id: bw-gemeinsam
+        component: GedichtWahl
+        props:
+          modus: gemeinsam
+          stufe: 2
+          bilder: { data: bilder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: vue-component
+        id: bw-wirkung
+        component: GedichtWahl
+        props:
+          modus: wirkung
+          stufe: 3
+          bilder: { data: bilder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: text
+        text: Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen.
+      - type: matching
+        id: bw-zuordnen
+        text: Was sagt die Metapher über die Sache? Ordne zu.
+        pairs:
+          - { left: Der Sturm ist ein wilder Stier., right: Er tobt und wirft alles um. }
+          - { left: Mein Bett ist ein Nest., right: "Dort ist es warm, und man fühlt sich sicher." }
+          - { left: Der Bahnhof ist ein Ameisenhaufen., right: Viele laufen kreuz und quer. }
+          - { left: Opas Gedächtnis ist ein Sieb., right: "Vieles rutscht durch und ist weg." }
+        distractors:
+          - Er ist leer, und niemand ist zu hören.
+          - Es ist kalt und glatt.
+        explanation: Zu jeder Metapher gehört das, was Bild und Sache gemeinsam haben.
+      - type: vue-component
+        id: bw-finden
+        component: GedichtRaster
+        props:
+          modus: bild
+          stufe: 3
+          saetze: { data: saetze }
+          arten: [vergleich, metapher]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "bilder":
+                      [
+                        { "vers": 2, "von": 6, "bis": 6, "art": "metapher" },
+                        { "vers": 3, "von": 3, "bis": 5, "art": "vergleich" },
+                      ],
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: { "bilder": [] } }
+      - type: open-task
+        id: bw-eigene
+        task: |
+          Schreib zu etwas in deinem Zimmer einen Vergleich und eine Metapher. Schreib dazu in einem Satz, was man
+          dadurch genauer sieht oder fühlt.
+        points:
+          - { text: "Mein Vergleich hat „wie“, „als ob“ oder „als“.", source: /bilder/vergleich-metapher/#regel }
+          - { text: "Meine Metapher hat kein Vergleichswort.", source: /bilder/vergleich-metapher/#regel }
+          - { text: "Ich nenne, was die beiden gemeinsam haben.", source: /bilder/bilder-wirken/#regel }
+          - { text: "Ich sage, was man dadurch genauer sieht oder fühlt.", source: /bilder/bilder-wirken/#regel }
+        solution: |
+          Zum Beispiel:
+
+          **Vergleich:** Meine Lampe leuchtet wie eine kleine Sonne.
+
+          **Metapher:** Meine Lampe ist eine kleine Sonne auf dem Schreibtisch.
+
+          Beide leuchten warm und hell. So spürt man, wie gemütlich das Licht ist.
+      - type: open-task
+        id: bw-deuten
+        task: |
+          In „Mondnacht“ heißt es von der Seele: „Flog durch die stillen Lande, / Als flöge sie nach Haus.“ Beschreibe das
+          Bild in drei Schritten: Was wird verglichen? Was haben beide gemeinsam? Was fühlt man dadurch?
+        points:
+          - {
+              text: "Ich nenne beide Seiten: die Seele und etwas, das heimfliegt.",
+              source: /bilder/bilder-wirken/#regel,
+            }
+          - { text: "Ich sage, was sie gemeinsam haben.", source: /bilder/bilder-wirken/#regel }
+          - {
+              text: "Ich sage, was man dadurch fühlt, nicht nur, dass es schön ist.",
+              source: /bilder/bilder-wirken/#regel,
+            }
+        solution: |
+          Zum Beispiel:
+
+          Verglichen wird das Gefühl der Seele mit einem Flug nach Hause, etwa wie bei einem Vogel. Beide sind leicht
+          und wissen, wohin sie wollen. Man fühlt sich dadurch ruhig und geborgen, als käme man endlich an.

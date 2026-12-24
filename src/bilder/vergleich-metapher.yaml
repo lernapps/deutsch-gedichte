@@ -1,0 +1,206 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vergleich oder Metapher?
+description: Sprachliche Bilder erkennen und Vergleich und Metapher unterscheiden.
+competencies: [vergleich-und-metapher]
+scope: |
+  Ein Vergleich stellt zwei Dinge mit „wie“, „als ob“ oder „als“ nebeneinander (Der Mond ist gelb wie ein Käse). Eine
+  Metapher setzt das Bild ohne Vergleichswort an die Stelle der Sache (Der Mond ist ein Käse am Himmel). Kein
+  sprachliches Bild sind Fragen mit „wie“ (Wie spät ist es?) und bloße Steigerungen (Tim ist schneller als Ben).
+  „Schneller als der Wind“ ist ein bildhafter Vergleich. Lesegedicht ist „Mondnacht“ von Joseph von Eichendorff:
+  Vergleiche „als hätt’ der Himmel die Erde still geküsst“ und „als flöge sie nach Haus“, Metapher „ihre Flügel“ der
+  Seele. „Himmel“ und „Blütenschimmer“ reimen sich nur fast.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein seltsamer Kühlschrank
+    blocks:
+      - type: text
+        text: Nach dieser Seite erkennst du, ob ein Satz vergleicht oder ein Bild an die Stelle einer Sache setzt.
+      - type: single-choice
+        id: vm-probe
+        text: „Unser Treppenhaus ist ein Kühlschrank.“ Was ist damit gemeint?
+        options:
+          - text: Im Treppenhaus steht ein Kühlschrank.
+            correct: false
+            info: Der Satz sagt, was das Treppenhaus ist, nicht, was darin steht.
+          - text: Im Treppenhaus ist es sehr kalt.
+            correct: true
+            info: Der Kühlschrank steht für die Kälte. So ein Bild heißt Metapher.
+          - text: Aus dem Treppenhaus wurde ein Gerät.
+            correct: false
+            info: Das geht nicht. Der Satz malt nur ein Bild.
+        explanation: Das Bild „Kühlschrank“ steht für etwas, das das Treppenhaus mit ihm gemeinsam hat, die Kälte.
+  - type: section
+    id: regel
+    title: Zwei Arten von Bildern
+    blocks:
+      - type: definition
+        term: Sprachliches Bild
+        explanation: Wörter, die etwas wie gemalt zeigen. Vergleich und Metapher sind zwei Arten davon.
+      - type: definition
+        term: Vergleich
+        explanation: Zwei Dinge stehen nebeneinander, verbunden mit „wie“, „als ob“ oder „als“.
+      - type: definition
+        term: Metapher
+        explanation: Das Bild steht ohne Vergleichswort an der Stelle der Sache.
+      - type: table
+        caption: Dasselbe Bild, zweimal gesagt
+        header: [Vergleich, Metapher]
+        rows:
+          - [Der Teich ist glatt wie eine Scheibe., Der Teich ist eine Fensterscheibe.]
+          - [Mein Opa ist klug wie eine Eule., Mein Opa ist eine alte Eule.]
+      - type: note
+        title: Kein Bild
+        blocks:
+          - type: text
+            text: |
+              „Wie spät ist es?“ fragt nur. „Tim ist schneller als Ben“ steigert nur. Aber „schneller als der Wind“
+              holt ein Bild aus einem anderen Bereich: Das ist ein Vergleich.
+  - type: section
+    id: beispiel
+    title: Bilder in einer Mondnacht
+    blocks:
+      - type: text
+        text: |
+          Lies „Mondnacht“ und markiere, was wie gemalt wirkt. „Sacht“ heißt leise. „Himmel“ und „Blütenschimmer“
+          reimen sich übrigens nur fast, „spannte“ und „Lande“ auch.
+      - type: vue-component
+        id: vm-lesen
+        component: TextReader
+        props:
+          id: mondnacht
+          name: Mondnacht von Joseph von Eichendorff
+          numberEvery: 1
+          categories:
+            - { id: bild, name: Sprachbild }
+          text: { file: mondnacht }
+          credit: { file: mondnacht, as: credit }
+        nojs: { file: mondnacht }
+      - type: single-choice
+        id: vm-mond
+        text: „Und meine Seele spannte weit ihre Flügel aus.“ Welches Bild steckt darin?
+        options:
+          - text: Ein Vergleich, denn die Seele ist in diesem Vers wie ein kleiner Vogel.
+            correct: false
+            info: Im Satz steht kein „wie“. Der Vogel wird nicht einmal genannt.
+          - text: Kein Bild, denn auch eine Seele hat Flügel, die sie ausbreiten kann.
+            correct: false
+            info: Eine Seele hat keine Federn. Die Flügel sind ein Bild.
+          - text: Eine Metapher, denn die Flügel stehen für das Gefühl, leicht zu sein.
+            correct: true
+            info: Die Seele wird ohne „wie“ zu etwas, das fliegen kann.
+        explanation: Kein Vergleichswort, aber ein Bild an der Stelle der Sache. Das ist eine Metapher.
+  - type: section
+    id: uebung
+    title: Bilder erkennen und umbauen
+    blocks:
+      - type: vue-component
+        id: vm-art-1
+        component: GedichtWahl
+        props:
+          modus: art
+          stufe: 1
+          saetze: { data: saetze }
+          arten: [vergleich, metapher]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: vue-component
+        id: vm-art-2
+        component: GedichtWahl
+        props:
+          modus: art
+          stufe: 2
+          saetze: { data: saetze }
+          arten: [vergleich, metapher]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: text
+        text: Jetzt kommen Sätze, bei denen man leicht hereinfällt.
+      - type: vue-component
+        id: vm-art-3
+        component: GedichtWahl
+        props:
+          modus: art
+          stufe: 3
+          saetze: { data: saetze }
+          arten: [vergleich, metapher]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 1 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: text
+        text: Baue ein Bild um. Aus dem Vergleich wird eine Metapher oder umgekehrt.
+      - type: vue-component
+        id: vm-umbau
+        component: GedichtWahl
+        props:
+          modus: umbau
+          stufe: 1
+          bilder: { data: bilder }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 3 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: text
+        text: Suche die Bilder jetzt in vier Versen.
+      - type: vue-component
+        id: vm-finden-1
+        component: GedichtRaster
+        props:
+          modus: bild
+          stufe: 1
+          saetze: { data: saetze }
+          arten: [vergleich, metapher]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "bilder":
+                      [
+                        { "vers": 1, "von": 3, "bis": 5, "art": "vergleich" },
+                        { "vers": 3, "von": 3, "bis": 5, "art": "metapher" },
+                      ],
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: { "bilder": [] } }
+      - type: vue-component
+        id: vm-finden-2
+        component: GedichtRaster
+        props:
+          modus: bild
+          stufe: 2
+          saetze: { data: saetze }
+          arten: [vergleich, metapher]
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "bilder":
+                      [
+                        { "vers": 0, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 1, "von": 4, "bis": 5, "art": "vergleich" },
+                        { "vers": 2, "von": 4, "bis": 7, "art": "vergleich" },
+                      ],
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: { "bilder": [] } }

@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Strophen bauen
+description: Fehlende Verse ergänzen, Verse tauschen und selbst eine Strophe im umarmenden Reim schreiben.
+competencies: [reimformen]
+scope: |
+  Zu einer gewünschten Reimform den passenden Vers finden (er reimt rein auf seinen Partnervers) und durch Tauschen
+  zweier Verse eine Reimform in eine andere verwandeln. Paarreim aabb, Kreuzreim abab, umarmender Reim abba.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Plätze wechseln
+    blocks:
+      - type: text
+        text: Nach dieser Seite kannst du eine Strophe so bauen, dass sie eine bestimmte Reimform hat.
+      - type: single-choice
+        id: sb-probe
+        text: Eine Strophe hat abba. Du vertauschst Vers 3 und Vers 4. Was entsteht?
+        options:
+          - text: Paarreim, denn jetzt steht aabb
+            correct: false
+            info: Vers 1 und 2 bleiben a und b. Sie sind kein Paar.
+          - text: umarmender Reim, denn Vers 1 bleibt
+            correct: false
+            info: Dafür müssten Vers 1 und Vers 4 denselben Buchstaben haben.
+          - text: Kreuzreim, denn jetzt steht abab
+            correct: true
+            info: Aus a b b a wird a b a b. Die Reime wechseln sich ab.
+        explanation: Die Reimform hängt an der Reihenfolge der Verse.
+  - type: section
+    id: regel
+    title: So baust du
+    blocks:
+      - type: example
+        title: Schritt für Schritt
+        blocks:
+          - type: text
+            text: |
+              1. Schreib das Zielmuster auf, zum Beispiel a b b a.
+              2. Schau, welcher Vers den Partner braucht: Gleicher Buchstabe, gleicher Klang.
+              3. Prüfe laut: Klingt das Versende ab dem betonten Vokal wie beim Partner?
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein Vers, der nur fast klingt, sieht verlockend aus. „Haus“ und „Bauch“ sind kein Reim.
+  - type: section
+    id: uebung
+    title: Bauen und tauschen
+    blocks:
+      - type: vue-component
+        id: sb-luecke-1
+        component: GedichtWahl
+        props:
+          modus: luecke
+          stufe: 1
+          gruppen: { data: reimgruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 1 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: vue-component
+        id: sb-tausch-1
+        component: GedichtWahl
+        props:
+          modus: tausch
+          stufe: 1
+          gruppen: { data: reimgruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 1 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: text
+        text: Jetzt mit Kreuzreim und umarmendem Reim.
+      - type: vue-component
+        id: sb-luecke-2
+        component: GedichtWahl
+        props:
+          modus: luecke
+          stufe: 2
+          gruppen: { data: reimgruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 2 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: vue-component
+        id: sb-luecke-3
+        component: GedichtWahl
+        props:
+          modus: luecke
+          stufe: 3
+          gruppen: { data: reimgruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 3 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: vue-component
+        id: sb-tausch-2
+        component: GedichtWahl
+        props:
+          modus: tausch
+          stufe: 2
+          gruppen: { data: reimgruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: ordering
+        id: sb-ordnen
+        text: Baue eine Strophe im umarmenden Reim, in der die Sätze eine Geschichte ergeben.
+        items:
+          - Die Katze schleicht ins dunkle Haus
+          - sie klettert leise auf den Tisch
+          - und holt sich dort den frischen Fisch
+          - dann springt sie satt zum Fenster raus
+        explanation: Beim umarmenden Reim schließen „Haus“ und „raus“ das Paar „Tisch“ und „Fisch“ ein. „Dort“ meint den Tisch.
+      - type: open-task
+        id: sb-eigene
+        task: |
+          Schreib eine Strophe mit vier Versen im umarmenden Reim. Schreib hinter jeden Vers seinen Reimbuchstaben.
+        points:
+          - { text: Meine Strophe hat vier Verse., source: /verse/verse-strophen/#regel }
+          - {
+              text: "Vers 1 und Vers 4 reimen sich rein, Vers 2 und Vers 3 auch.",
+              source: /reimformen/reimformen/#regel,
+            }
+          - { text: Die Buchstaben heißen a b b a., source: /reimformen/reimformen/#regel }
+        solution: |
+          Zum Beispiel:
+
+          Die Sonne scheint so warm, (a)\
+          wir laufen in den Wald, (b)\
+          dort ist es schön und kalt, (b)\
+          ein Korb hängt mir am Arm. (a)

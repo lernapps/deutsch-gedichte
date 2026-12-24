@@ -1,0 +1,37 @@
+# Schreibform „Gedicht nach Muster“ für den Schreibfahrplan (K-01). Für diese App geschrieben.
+- {
+    "id": "gedicht",
+    "name": "Gedicht nach Muster",
+    "checkliste":
+      [
+        "Stimmt die Form des Musters (Versanzahl, Wortzahl oder Reimform)?",
+        "Gibt es ein Bild?",
+        "Passt die Überschrift?",
+      ],
+    "auftraege":
+      [
+        {
+          "id": "ge-klasse",
+          "anlass": "Für die Gedichtwand im Klassenzimmer schreibst du ein Gedicht.",
+          "adressat": "deine Klasse",
+          "schreibform": "Gedicht nach Muster",
+        },
+        {
+          "id": "ge-karte",
+          "anlass": "Zum Geburtstag verschenkst du ein selbst geschriebenes Gedicht.",
+          "adressat": "ein Mensch aus deiner Familie",
+          "schreibform": "Gedicht nach Muster",
+        },
+      ],
+    "karten":
+      [
+        { "id": "ge-k1", "text": "Ich stelle mir vor, wer die Zeilen später liest.", "stationen": [1] },
+        { "id": "ge-k2", "text": "Ich entscheide, ob es um den Hund oder den Herbst geht.", "stationen": [1, 2] },
+        { "id": "ge-k3", "text": "Ich schaue nach, wie viele Zeilen mein Gedicht haben soll.", "stationen": [2] },
+        { "id": "ge-k4", "text": "Auf einem Zettel sammle ich Einfälle.", "stationen": [2] },
+        { "id": "ge-k5", "text": "Vers für Vers setze ich meine Sätze ein.", "stationen": [3] },
+        { "id": "ge-k6", "text": "Über die Verse kommt ein Name für das Ganze.", "stationen": [3, 4] },
+        { "id": "ge-k7", "text": "Ich kontrolliere jede Zeile auf die richtige Wortzahl.", "stationen": [4] },
+        { "id": "ge-k8", "text": "Ein blasses Wort ersetze ich durch ein treffenderes.", "stationen": [4] },
+      ],
+  }

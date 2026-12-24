@@ -1,0 +1,53 @@
+# Bausteine für die Elfchen-Prüfung: z1 bis z5 mit 1, 2, 3, 4, 1 Wörtern; f1 bis f5 mit falscher Wortzahl an derselben Stelle. Selbst geschrieben.
+- {
+    "id": "gurke",
+    "z1": ["Grün", "Krumm"],
+    "z2": ["die Gurke", "eine Gurke"],
+    "z3": ["tanzt im Regen", "liegt im Beet", "rollt vom Tisch"],
+    "z4": ["ich lache mit ihr", "ich winke ihr zu", "sie ist mein Freund"],
+    "z5": ["Gurkenwalzer", "Salat", "Sommer"],
+    "f1": ["Ganz grün", "Sehr krumm"],
+    "f2": ["Gurke", "die kleine Gurke"],
+    "f3": ["tanzt sehr gern Walzer", "im Beet", "rollt langsam vom Tisch"],
+    "f4": ["ich lache", "ich tanze gern mit ihr", "sie winkt"],
+    "f5": ["Ein Gurkenwalzer", "Viel Salat"],
+  }
+- {
+    "id": "meer",
+    "z1": ["Blau", "Weit"],
+    "z2": ["das Meer", "die Welle"],
+    "z3": ["rauscht am Strand", "kommt und geht", "glitzert im Licht"],
+    "z4": ["ich laufe barfuß hinein", "mir wird ganz leicht", "ich höre ihm zu"],
+    "z5": ["Ferien", "Muschelzeit", "Fernweh"],
+    "f1": ["Tief blau", "Ganz weit"],
+    "f2": ["Meer", "das große Meer"],
+    "f3": ["rauscht", "rauscht laut am Strand", "im Licht"],
+    "f4": ["ich laufe hinein", "ich will noch lange bleiben", "ich höre"],
+    "f5": ["Schöne Ferien", "Am Strand"],
+  }
+- {
+    "id": "kater",
+    "z1": ["Weich", "Grau"],
+    "z2": ["der Kater", "mein Kater"],
+    "z3": ["schläft im Korb", "leckt die Pfote", "sitzt am Fenster"],
+    "z4": ["er schnurrt für mich", "ich kraule sein Fell", "bei ihm ist Ruhe"],
+    "z5": ["Schnurrmotor", "Mittagsschlaf", "Glück"],
+    "f1": ["Sehr weich", "Ziemlich grau"],
+    "f2": ["Kater", "mein dicker Kater"],
+    "f3": ["schläft", "schläft tief im Korb", "am Fenster"],
+    "f4": ["er schnurrt", "ich kraule ihm das Fell", "bei ihm ist es still"],
+    "f5": ["Mein Glück", "Der Schnurrmotor"],
+  }
+- {
+    "id": "herbst",
+    "z1": ["Gelb", "Bunt"],
+    "z2": ["das Blatt", "ein Blatt"],
+    "z3": ["segelt zum Boden", "dreht sich leise", "liegt am Weg"],
+    "z4": ["ich hebe es auf", "ich mag den Herbst", "ich nehme es mit"],
+    "z5": ["Herbstpost", "Abschied", "Oktober"],
+    "f1": ["Ganz gelb", "Sehr bunt"],
+    "f2": ["Blatt", "ein kleines Blatt"],
+    "f3": ["segelt", "dreht sich ganz leise", "am Weg"],
+    "f4": ["ich sammle Blätter", "ich nehme es gern mit", "bald Winter"],
+    "f5": ["Die Herbstpost", "Im Oktober"],
+  }

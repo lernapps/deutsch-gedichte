@@ -1,0 +1,36 @@
+# Strophen, in denen Sätze über das Versende laufen (Kreuzreim). Selbst geschrieben.
+- {
+    "id": "u1",
+    "verse":
+      ["Mein Vater geht am Morgen", "mit unserm Hund hinaus", "und kauft, um vorzusorgen,", "ein Brot im Bäckerhaus"],
+  }
+- {
+    "id": "u2",
+    "verse":
+      [
+        "Die Kinder aus der Klasse",
+        "sind heute früh im Wald",
+        "und trinken aus der Tasse",
+        "den Tee, denn es ist kalt",
+      ],
+  }
+- {
+    "id": "u3",
+    "verse":
+      ["Am Abend will die Tante", "noch einmal in die Stadt,", "weil eine gute Bekannte", "für sie heut Zeit noch hat"],
+  }
+- {
+    "id": "u4",
+    "verse":
+      [
+        "Der Nachbar hat im Garten",
+        "ein Beet für uns gemacht,",
+        "wir müssen nicht lang warten,",
+        "schon blüht es voller Pracht",
+      ],
+  }
+- {
+    "id": "u5",
+    "verse":
+      ["Ich hole aus dem Keller", "für meine Mutter Saft", "und trage auch die Teller", "zum Tisch mit aller Kraft"],
+  }

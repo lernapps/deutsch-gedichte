@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Kurz wiederholt, woran du erkennst, dass ein Gedicht zur Lyrik gehört.
+recap: deutsch/epik-lyrik-dramatik
+scope: |
+  Wiederholung: Literatur hat drei Gattungen. Epik erzählt, Dramatik ist zum Spielen auf der Bühne mit verteilten
+  Rollen, Lyrik sind Gedichte, meist kurz, in Versen und oft mit Reim.
+blocks:
+  - type: text
+    text: |
+      Epik, Lyrik, Dramatik: „Ich kann erzählende, lyrische und dramatische Texte an ihren Merkmalen unterscheiden.“ Kurz zur Erinnerung:
+
+      - **Epik** erzählt eine Geschichte, zum Beispiel ein Märchen.
+      - **Dramatik** ist zum Spielen da: Figuren sprechen mit verteilten Rollen.
+      - **Lyrik** sind Gedichte. Sie stehen in Versen, sind oft kurz und reimen sich oft.
+
+      Hier geht es um Lyrik.
+  - type: self-test
+    question: Welcher Text ist ein Gedicht, obwohl er sich nicht reimt?
+    options:
+      - {
+          text: "Es war einmal ein Frosch. Er lebte in einem Brunnen.",
+          correct: false,
+          info: "Das erzählt in fortlaufenden Sätzen. Es gehört zur Epik.",
+        }
+      - {
+          text: "FROSCH: Wer ruft da? / KATZE: Ich bin es.",
+          correct: false,
+          info: "Hier sprechen Figuren mit verteilten Rollen. Es gehört zur Dramatik.",
+        }
+      - {
+          text: "Der Frosch / sitzt still / und zählt / die Tropfen",
+          correct: true,
+          info: "Kurze Verse ohne Reim: Auch das ist Lyrik.",
+        }

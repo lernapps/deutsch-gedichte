@@ -1,0 +1,50 @@
+# Wörter, die gleich oder fast gleich aussehen, aber nicht reimen (Vokal kurz oder lang).
+- {
+    "id": "weg",
+    "vers": "Der Zwerg geht seinen Weg",
+    "falle": "Die Socke ist schon weg",
+    "rein": "Die Ente watschelt übern Steg",
+    "falle2": "Im Keller liegt viel Dreck",
+  }
+- {
+    "id": "schoss",
+    "vers": "Die Katze liegt im Schoß",
+    "falle": "Der Ritter baut ein Schloss",
+    "rein": "Der Kürbis ist sehr groß",
+    "falle2": "Der Affe sitzt auf dem Ross",
+  }
+- {
+    "id": "satt",
+    "vers": "Der Bauer streut die Saat",
+    "falle": "Die Raupe ist jetzt satt",
+    "rein": "Der Rabe weiß nicht Rat",
+    "falle2": "Wir fahren in die Stadt",
+  }
+- {
+    "id": "ofen",
+    "vers": "Die Tür steht nicht mehr offen",
+    "falle": "Wir heizen unsern Ofen",
+    "rein": "Wir dürfen wieder hoffen",
+    "falle2": "Die Kühe stehen in den Höfen",
+  }
+- {
+    "id": "mitte",
+    "vers": "Der Tisch steht in der Mitte",
+    "falle": "Der Nachbar zahlt die Miete",
+    "rein": "Ich habe eine Bitte",
+    "falle2": "Wir fahren mit dem Schlitten",
+  }
+- {
+    "id": "still",
+    "vers": "Im Wald ist alles still",
+    "falle": "Der Besen hat den Stiel",
+    "rein": "Ich mache, was ich will",
+    "falle2": "Das Pferd frisst gern und viel",
+  }
+- {
+    "id": "bett",
+    "vers": "Der Hund liegt in dem Bett",
+    "falle": "Die Rose blüht im Beet",
+    "rein": "Die Nachbarn sind sehr nett",
+    "falle2": "Das Schiff liegt an den Ketten",
+  }
