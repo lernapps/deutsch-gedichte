@@ -49,6 +49,20 @@
       "competencies": [
         "vergleich-und-metapher"
       ]
+    },
+    {
+      "path": "personifikation/personifikation-finden/",
+      "title": "Personifikation finden",
+      "competencies": [
+        "personifikation"
+      ]
+    },
+    {
+      "path": "personifikation/personifikation-wirkt/",
+      "title": "Wie Personifikationen wirken",
+      "competencies": [
+        "personifikation"
+      ]
     }
   ]
 }
