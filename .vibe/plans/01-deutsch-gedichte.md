@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: deutsch-gedichte, first version
@@ -26,6 +26,7 @@ Kinder bestimmen Verse, Strophen, Reime und sprachliche Bilder an Gedichten und 
 
 - Archetyp Explainer, Format 2, `subject: deutsch`: Auftrag des Orchestrators und Issue lernapps/apps#1491; Erklärseiten mit Übungen.
 - Antworten im Interview: aus dem Issue und den gemeinsamen Regeln des Epics; fachlich und didaktisch antwortet der Orchestrator.
+- `scope` ja: Die Kapitel enden mit offenen Aufgaben, der Tutor braucht den Rahmen.
 
 ## Notes
 
@@ -148,16 +149,17 @@ page, which a link. -->
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Reimbaukasten.ts, GedichtRaster (zaehlen), Seite verse-strophen mit Lesegedicht und offener Probe: das Muster
+- [x] Reimbaukasten.ts, GedichtRaster (zaehlen), Seite verse-strophen mit Lesegedicht und offener Probe: das Muster
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja zum Muster E16, mit drei Korrekturen. Danach weiter mit den übrigen Seiten.
 - [ ] Seiten das-brauchst-du und reime mit GedichtRaster (reim, teilen) und VersWahl (fast ein Reim)
 - [ ] Seiten reimformen und strophen-bauen (GedichtRaster form, VersWahl luecke und tausch)
 - [ ] Seiten vergleich-metapher, bilder-wirken, personifikation-finden, personifikation-wirkt (BildProbe, GedichtRaster bild, MarkingExercise)

@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Vers, Strophe, Reim
 summary: Du liest das Raster eines Gedichts. Eine Zeile ist ein Vers, ein Block ist eine Strophe, und am Versende steht der Reim.
-pages: [das-brauchst-du, verse-strophen]
+pages: [das-brauchst-du, verse-strophen, reime]

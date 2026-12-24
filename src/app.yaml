@@ -12,6 +12,8 @@ sources:
     url: https://lernapps.net/apps/map/deutsch/
   - title: Christian Morgenstern, „Die drei Spatzen“ (Wikisource)
     url: https://de.wikisource.org/wiki/Die_drei_Spatzen
+  - title: Joachim Ringelnatz, „Die Ameisen“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Die_Ameisen
 scope:
   text: |
     Die App erklärt den Bau von Gedichten: Vers und Strophe, reiner Reim, Paarreim, Kreuzreim und umarmender Reim,

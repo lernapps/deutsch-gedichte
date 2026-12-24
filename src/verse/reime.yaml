@@ -1,0 +1,263 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Reime finden
+description: Reine Reime hören, sie von fast gleichen Klängen unterscheiden und Verse an den Reimen wiederfinden.
+competencies: [vers-strophe-reim]
+scope: |
+  Zwei Wörter reimen sich rein, wenn sie ab dem betonten Vokal gleich klingen (Haus, Maus; singen, klingen). Klingen
+  sie nur ähnlich (Haus, Bauch) oder sehen sie nur ähnlich aus (Weg, weg), ist es kein reiner Reim, in der App heißt
+  das „fast ein Reim“. Reimbuchstaben: Verse mit gleichem Reim bekommen denselben Buchstaben. Lesegedicht ist
+  „Die Ameisen“ von Joachim Ringelnatz (sechs Verse, Reimpaare zwei Ameisen/reisen, Chaussee/weh, weise/Reise).
+blocks:
+  - type: section
+    id: einstieg
+    title: Was reimt sich?
+    blocks:
+      - type: text
+        text: Nach dieser Seite hörst du, ob sich zwei Verse wirklich reimen.
+      - type: single-choice
+        id: re-probe
+        text: Welches Wort reimt sich auf „Nacht“?
+        options:
+          - text: Nase
+            correct: false
+            info: „Nase“ fängt wie „Nacht“ an. Beim Reim zählt aber das Ende.
+          - text: Dach
+            correct: false
+            info: „Dach“ klingt nur fast so. Am Ende fehlt das t.
+          - text: lacht
+            correct: true
+            info: Ab dem betonten Vokal klingt beides gleich, nämlich „acht“.
+        explanation: Sprich die Wörter laut. Beim reinen Reim ist ab dem betonten Vokal alles gleich.
+  - type: section
+    id: regel
+    title: Der reine Reim
+    blocks:
+      - type: definition
+        term: reiner Reim
+        explanation: Zwei Wörter klingen ab dem betonten Vokal gleich, zum Beispiel „H-aus“ und „M-aus“.
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              **Reim:** s-ingen und kl-ingen.
+
+              **Fast ein Reim:** H-aus und B-auch. Der Vokal stimmt, der Rest nicht.
+      - type: note
+        title: Höre, schau nicht nur
+        blocks:
+          - type: text
+            text: |
+              „Der Weg“ und „weg“ sehen fast gleich aus. Sprich beide: Beim Weg ist das e lang, bei weg kurz. Das ist
+              kein reiner Reim.
+  - type: section
+    id: beispiel
+    title: Zwei Ameisen
+    blocks:
+      - type: text
+        text: |
+          Lies „Die Ameisen“ laut. Markiere, wenn du magst, die Wörter am Versende, die sich reimen. „Chaussee“ spricht
+          man „Schossee“, das ist eine Landstraße. Altona ist ein Teil von Hamburg.
+      - type: vue-component
+        id: re-lesen
+        component: TextReader
+        props:
+          id: die-ameisen
+          name: Die Ameisen von Joachim Ringelnatz
+          numberEvery: 1
+          categories:
+            - { id: reim, name: Reimwort }
+          text: { file: die-ameisen }
+          credit: { file: die-ameisen, as: credit }
+        nojs: { file: die-ameisen }
+      - type: single-choice
+        id: re-ameisen
+        text: Welches Wort reimt sich in diesem Gedicht auf „weh“?
+        options:
+          - text: Chaussee
+            correct: true
+            info: „Schossee“ und „weh“ klingen am Ende beide wie „eh“.
+          - text: weise
+            correct: false
+            info: „weise“ reimt sich auf „Reise“.
+          - text: Ameisen
+            correct: false
+            info: „Ameisen“ reimt sich auf „reisen“.
+          - text: Altona
+            correct: false
+            info: „Altona“ steht mitten im Vers und endet auf a.
+        explanation: Der Reim sitzt am Versende. „Chaussee“ sieht anders aus als „weh“, klingt am Ende aber gleich.
+  - type: section
+    id: uebung
+    title: Reime hören
+    blocks:
+      - type: vue-component
+        id: re-fast-1
+        component: GedichtWahl
+        props:
+          modus: fastreim
+          stufe: 1
+          gruppen: { data: reimgruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 3 }
+          rejected:
+            - { seed: 1, answer: 0 }
+      - type: vue-component
+        id: re-buchstaben
+        component: GedichtRaster
+        props:
+          modus: reim
+          stufe: 2
+          gruppen: { data: reimgruppen }
+          augen: { data: augenreime }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: { "buchstaben": ["a", "b", "a", "b"] } }
+          rejected:
+            - { seed: 1, answer: { "buchstaben": ["a", "a", "a", "a"] } }
+      - type: text
+        text: Jetzt wird es kniffliger. Manche Wörter sehen wie ein Reim aus und klingen doch verschieden.
+      - type: vue-component
+        id: re-fast-2
+        component: GedichtWahl
+        props:
+          modus: fastreim
+          stufe: 2
+          gruppen: { data: reimgruppen }
+          augen: { data: augenreime }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: 0 }
+          rejected:
+            - { seed: 1, answer: 1 }
+      - type: text
+        text: |
+          Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet.
+      - type: vue-component
+        id: re-teilen
+        component: GedichtRaster
+        props:
+          modus: teilen
+          stufe: 2
+          gruppen: { data: reimgruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "marken":
+                      [
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        2,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        2,
+                      ],
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "marken":
+                      [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        2,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        2,
+                      ],
+                  },
+              }
+      - type: open-task
+        id: re-eigene
+        task: |
+          Schreib vier Verse. Je zwei sollen sich rein reimen. Lies sie am Ende laut.
+        points:
+          - { text: Ich habe vier Zeilen., source: /verse/verse-strophen/#regel }
+          - { text: "Zweimal klingen zwei Versenden ab dem betonten Vokal gleich.", source: /verse/reime/#regel }
+          - { text: "Ich habe die Reime laut gesprochen, nicht nur angeschaut.", source: /verse/reime/#regel }
+        solution: |
+          Zum Beispiel:
+
+          Ein Frosch sitzt auf dem Dach,\
+          er ist seit gestern wach.\
+          Er zählt die Sterne leis\
+          und kühlt den Fuß mit Eis.
