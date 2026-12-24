@@ -194,14 +194,6 @@ function reimform(props: Props, next: () => number): Task {
   }
   const form = einer(props.stufe === 1 ? (["paar", "kreuz"] as const) : (["paar", "kreuz", "umarmend"] as const), next);
   const verse = strophe(props.gruppen ?? [], form, next);
-  // Auf Stufe 3 klingt manchmal ein Reimwort nur fast: Dann passt keine der drei Formen.
-  if (props.stufe === 3 && next() < 0.25) {
-    const k = 2 + Math.floor(next() * 2);
-    const g = (props.gruppen ?? []).find((x) => x.id === verse[k]?.gruppe);
-    verse[k] = { text: einer(g?.fast ?? [], next), gruppe: `${g?.id}-fast` };
-    const fast = gesetzt(verse.map((v) => v.text));
-    return { modus: "form", form: "keine", verse: verse.map((v, i) => ({ ...v, text: fast[i] ?? "" })) };
-  }
   const texte = gesetzt(verse.map((v) => v.text));
   return { modus: "form", form, verse: verse.map((v, i) => ({ ...v, text: texte[i] ?? "" })) };
 }
