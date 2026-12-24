@@ -63,6 +63,20 @@
       "competencies": [
         "personifikation"
       ]
+    },
+    {
+      "path": "schreiben/elfchen/",
+      "title": "Ein Elfchen",
+      "competencies": [
+        "gedicht-schreiben"
+      ]
+    },
+    {
+      "path": "schreiben/parallelgedicht/",
+      "title": "Ein Parallelgedicht",
+      "competencies": [
+        "gedicht-schreiben"
+      ]
     }
   ]
 }
