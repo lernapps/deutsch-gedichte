@@ -48,8 +48,8 @@ Die Verse und Strophen eines Gedichts zählen, auch wenn Sätze anders verlaufen
 Nach dieser Seite kannst du die Verse und Strophen eines Gedichts zählen. Was ein Vers ist, findest du an diesem
 kleinen Gedicht heraus.
 
-> Die Ente watschelt heute  
-> ganz langsam durch das Gras.
+> Die Ente watschelt heute,  
+> weil es regnet, durch das Gras.
 >
 > – Für diese App geschrieben
 
@@ -97,14 +97,14 @@ Zum Schluss stehen auch zwei Sätze in einem Vers.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Vers, denn es ist nur ein Satz. – Sätze und Verse sind zweierlei. Zähle die Zeilen.
   - ✓ Zwei Verse, denn es sind zwei Zeilen. – Ein Vers ist eine Zeile. Der Satz läuft über zwei Verse.
-  - ✗ Keinen Vers, denn die Zeilen reimen sich nicht. – Ein Vers muss sich nicht reimen. Jede Zeile eines Gedichts ist ein Vers.
+  - ✗ Drei Verse, denn nach jedem Komma beginnt ein neuer. – Ein Komma trennt keine Verse. Ein neuer Vers beginnt mit einer neuen Zeile.
 - Lösung: Zwei Verse, denn es sind zwei Zeilen.
 - Erklärung: Ein Vers ist eine Zeile im Gedicht, auch wenn ein Satz darüber hinaus weiterläuft.
 - Link: [../?via=tutor#vs-probe](../?via=tutor#vs-probe)
 
 ### Aufgabe vs-spatzen
 
-- Aufgabe: In welcher Strophe der „Drei Spatzen“ stehen zwei Sätze?
+- Aufgabe: Welche der ersten vier Strophen der „Drei Spatzen“ besteht aus zwei Sätzen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ In der ersten Strophe – Die erste Strophe ist ein einziger Satz über zwei Verse.
