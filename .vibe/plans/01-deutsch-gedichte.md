@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -33,6 +33,10 @@ Kinder bestimmen Verse, Strophen, Reime und sprachliche Bilder an Gedichten und 
 - Konzepte: K-01 Schreibfahrplan (Kopie aus deutsch-maerchen-fabeln-sagen, Zusatzzeile aus deutsch-vortragen-und-szenen-spielen), K-16 aus der Plattform. Eigen: `GedichtRaster`, `Reimbaukasten.ts`.
 - Didaktik: Gedicht als Raster; Reimbuchstaben; Etiketten für Bilder; leeres Raster als Bauplan.
 - Geprüft an de.wikisource (Rohtext): Eichendorff „Mondnacht“ (Werke 1864), Ringelnatz „Die Ameisen“ (103 Gedichte, 1933), Heine „Du bist wie eine Blume“ (1827), Morgenstern „Die drei Spatzen“ (Klein Irmchen, 1921), Claudius „Abendlied“ (1782). Noch ungeprüft: Mörike „Er ist's“ (Abruf gedrosselt).
+- Antwort Orchestrator (Recherche, 2026-12-24): „als“ zählt nur bei bildhaftem Vergleich („schneller als der Wind“ ja, „schneller als Tom“ nein, Steigerung) → Grenzfall mit Erklärung. Generator nur mit reinen Reimen; unreine heißen „fast ein Reim“, Himmel/Blütenschimmer wird so genannt.
+- Seiten: K1 das-brauchst-du (recap epik-lyrik-dramatik), verse-strophen, reime (vers-strophe-reim); K2 reimformen, strophen-bauen (reimformen); K3 vergleich-metapher, bilder-wirken (vergleich-und-metapher); K4 personifikation-finden, personifikation-wirkt (personifikation); K5 elfchen, parallelgedicht (gedicht-schreiben). Fiktion und Wirklichkeit / Epik, Lyrik, Dramatik werden nicht geübt (recap).
+- Wege: K1 zählen am Raster, Klangprobe ab dem betonten Vokal (Fehler: gleiche Schrift = Reim); K2 Buchstaben setzen, Muster ablesen (Fehler: nur Nachbarverse prüfen); K3 Vergleichswort suchen, Gemeinsamkeit nennen (Fehler: jedes „wie“, bloße Steigerung); K4 Wer tut was, kann das nur ein Mensch? (Fehler: Vergleich mit Menschen ≠ Personifikation); K5 Bauplan, Wörter zählen, Checkliste.
+- Scope: drin Vers, Strophe, Reim, Paar-/Kreuz-/umarmender Reim, Vergleich, Metapher, Personifikation, Elfchen, Parallelgedicht; draußen Metrum, Symbol, rhetorische Figuren (E31), lyrisches Ich, Ballade (E22), Vortragen (E09). Sprache: Deutsch.
 - Offen: Unreine Reime (Mondnacht: Himmel/Blütenschimmer) nie als Lösung „reiner Reim“ werten.
 
 ## Explore
@@ -53,41 +57,41 @@ Kinder bestimmen Verse, Strophen, Reime und sprachliche Bilder an Gedichten und 
       assignment. A subject without a map: skip this task and say so.
 - [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Die Textauswahl ist gut. Weiter mit dem Plan.
 
 ### Answers
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: what learners do in the app, what they learn. → Issue #1491, Leitidee.
+- Learners: subject, school year, prior knowledge. → Issue #1491: Deutsch, Richtstufe 5-6, baut auf E14.
+- Model and focus: → Orchestrator-Auftrag: Explainer der Welle 1 als Vorbild; Schwerpunkt Übungen.
+- Hurdles: → Issue #1491 (Falsche Antwort je Kapitel), Nachtrag 5.
+- Content: → Issue: gemeinfreie oder eigene Gedichte, Aufgaben generiert.
+- Amount: → alle 5 Kapitel des Issues.
+- Languages: → nur Deutsch (Regeln §2).
+- Terms: → Fachausdrücke der KMK-Bildungsstandards, „du“.
+- Finding the app: (guess) „Gedichte Reimformen Vergleich Metapher Personifikation Elfchen üben“.
+- Look and feel: fixed by the archetype.
 
 ## Plan
 
@@ -115,8 +119,14 @@ Kinder bestimmen Verse, Strophen, Reime und sprachliche Bilder an Gedichten und 
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+- Kapitel/Seiten: K1 `das-brauchst-du` (recap epik-lyrik-dramatik), `verse-strophen`, `reime`; K2 `reimformen`, `strophen-bauen`; K3 `vergleich-metapher`, `bilder-wirken`; K4 `personifikation-finden`, `personifikation-wirkt`; K5 `elfchen`, `parallelgedicht`.
+- Muster je Seite: feste Frage zur Probe (Pflicht), 2–3 Komponentenblöcke mit steigender `stufe` 1–3, K-16 zum Lesen/Markieren, am Kapitelende offene Aufgabe mit Checkliste und Musterlösung.
+- Komponenten (kein Block kann ein Gedicht als Raster zeigen oder Stellen im Vers prüfen): `GedichtRaster` (zaehlen, teilen, reim, form, bild), `VersWahl` (fehlender Vers, fast ein Reim, Vertauschen), `BildProbe` (Art, Gemeinsamkeit, Umbau, Wirkung), `ElfchenPruefen`, `GedichtBauplan` (nur Schreibhilfe, keine Antwort, zählt Wörter; speichert nichts).
+- Modul `Reimbaukasten.ts`; Daten `src/data/reimgruppen.yaml`, `bilder.yaml`, `elfchen.yaml`, `meldungen.yaml`.
+- Kopien: Schreibfahrplan(+Anzeige), TextReader, MarkingExercise aus deutsch-maerchen-fabeln-sagen.
+- Grenzen: Die App beurteilt kein eigenes Gedicht; Reim und Bild im eigenen Text prüft das Kind mit der Checkliste.
+- Optionsstellen: Komponenten mischen per Seed, feste Fragen wechseln die Stelle; Tests prüfen die Verteilung.
+- Neue Seite/Kapitel: YAML-Seite nach Muster, Wörter in `src/data/`.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
