@@ -62,12 +62,12 @@ blocks:
           tasks:
             - task: Markiere in der ersten Strophe das Wort, mit dem der Himmel wie ein Mensch handelt.
               category: Wie ein Mensch
-              share: 0.2
+              share: 0.5
               passages:
                 - geküsst
             - task: Markiere in der ersten Strophe das Wort, mit dem die Erde etwas tut wie ein Mensch.
               category: Wie ein Mensch
-              share: 0.2
+              share: 0.5
               passages:
                 - träumen
         examples:
@@ -167,6 +167,26 @@ blocks:
               }
           rejected:
             - { seed: 1, answer: { "bilder": [] } }
+      - type: multiple-choice
+        id: pw-begruenden
+        text: "„Die alte Weide lässt den Kopf hängen und seufzt.“ Ein Kind sagt: „Die Weide wirkt traurig und müde.“ Welche Begründungen passen?"
+        options:
+          - text: Wer den Kopf hängen lässt, hat keine Kraft oder keinen Mut.
+            correct: true
+            info: So fühlt sich ein Mensch, der das tut.
+          - text: Eine Weide ist ein großer Baum mit langen Zweigen.
+            correct: false
+            info: Das stimmt, sagt aber nichts darüber, wie sie wirkt.
+          - text: Wer seufzt, dem ist etwas schwer.
+            correct: true
+            info: Das Seufzen zeigt, dass etwas bedrückt.
+          - text: Der Satz klingt schön und lebendig.
+            correct: false
+            info: Das ist kein Grund für „traurig“ und „müde“.
+          - text: Die Weide ist wirklich krank und braucht Wasser.
+            correct: false
+            info: Der Satz ist ein Bild. Er sagt nichts über eine Krankheit.
+        explanation: Eine Begründung nennt das menschliche Tun und wie sich jemand dabei fühlt.
       - type: open-task
         id: pw-eigene
         task: |

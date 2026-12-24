@@ -56,6 +56,11 @@ Reim“. Ein Vergleich im Sinn der App ist bildhaft (anderer Bereich: „wie“,
 - `bilder.yaml`: je Bild auch `sache` und drei `sacheFalsch` (Aufgabe „gemeint“). Nicht immer die längste richtige Antwort.
 - `personifikationen.yaml`: `stufe` 2, wenn ein Wort wie „höflich“ oder „wütend“ das Gefühl entscheidet.
 
+- Feste Fragen wechseln die Art: `ordering` (Verse ordnen: `reime`, `strophen-bauen`), `matching` (Metapher und
+  Bedeutung: `bilder-wirken`), `multiple-choice` (Deutung mit Begründung: `personifikation-wirkt`).
+- Markieren hat Grenzen: `GedichtRaster` bild höchstens zwei Wörter mehr als das Bild; K-16 `share` 0.5 bei einem
+  Wort, 0.6 bei einer Wortgruppe.
+
 ## Figures
 
 Keine Bilder. Das Gedicht-Raster ist die Darstellung. Nie nur Farbe: Rahmen, Unterstreichung, „/“ und „//“.

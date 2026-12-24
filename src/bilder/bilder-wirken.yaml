@@ -61,12 +61,12 @@ blocks:
           tasks:
             - task: Markiere in der letzten Strophe den Vergleich.
               category: Vergleich
-              share: 0.2
+              share: 0.6
               passages:
                 - Als flöge sie nach Haus
             - task: Markiere in der letzten Strophe das Wort, mit dem die Seele wie ein Vogel wird.
               category: Metapher
-              share: 0.2
+              share: 0.5
               passages:
                 - Flügel
         examples:
@@ -125,6 +125,18 @@ blocks:
             - { seed: 1, answer: 1 }
       - type: text
         text: Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen.
+      - type: matching
+        id: bw-zuordnen
+        text: Was sagt die Metapher über die Sache? Ordne zu.
+        pairs:
+          - { left: Der Sturm ist ein wilder Stier., right: Er tobt und wirft alles um. }
+          - { left: Mein Bett ist ein Nest., right: "Dort ist es warm, und man fühlt sich sicher." }
+          - { left: Der Bahnhof ist ein Ameisenhaufen., right: Viele laufen kreuz und quer. }
+          - { left: Opas Gedächtnis ist ein Sieb., right: "Vieles rutscht durch und ist weg." }
+        distractors:
+          - Er ist leer, und niemand ist zu hören.
+          - Es ist kalt und glatt.
+        explanation: Zu jeder Metapher gehört das, was Bild und Sache gemeinsam haben.
       - type: vue-component
         id: bw-finden
         component: GedichtRaster

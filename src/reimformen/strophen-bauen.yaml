@@ -115,6 +115,15 @@ blocks:
             - { seed: 1, answer: 0 }
           rejected:
             - { seed: 1, answer: 1 }
+      - type: ordering
+        id: sb-ordnen
+        text: Baue aus den vier Versen eine Strophe im umarmenden Reim.
+        items:
+          - Die Katze schleicht sich durch das Haus,
+          - sie will zum Fisch auf unserm Tisch,
+          - doch keiner liegt dort kalt und frisch,
+          - da geht sie wieder still hinaus.
+        explanation: Beim umarmenden Reim schließen „Haus“ und „hinaus“ das Paar „Tisch“ und „frisch“ ein.
       - type: open-task
         id: sb-eigene
         task: |

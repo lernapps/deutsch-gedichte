@@ -160,3 +160,4 @@
     "text": "Das ist ein Vergleich, aber mit einem anderen Bild. Behalte das Bild der Metapher.",
   }
 - { "id": "teilen.strophe", "text": "Hier endet auch die Strophe. Tippe nach „{wort}“ noch einmal." }
+- { "id": "bild.zuWeit", "text": "In Vers {nr} hast du zu viel markiert. Nimm nur die Wörter, die zum Bild gehören." }

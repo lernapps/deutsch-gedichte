@@ -254,8 +254,17 @@ const gleichesMuster = (verse: Vers[], buchstaben: string[] | undefined): boolea
 const markenStimmen = (soll: number[], ist: number[] | undefined): boolean =>
   ist !== undefined && soll.slice(0, -1).every((m, i) => (ist[i] ?? 0) === m);
 
+/** Höchstens zwei Wörter mehr als das Bild, und nicht der ganze Vers, wenn er zwei Wörter länger ist. */
+const zuWeit = (m: Mark, v: BildVers): boolean => {
+  if (v.kern === undefined) return false;
+  const bild = v.kern[1] - v.kern[0] + 1;
+  const mehr = m.bis - m.von + 1 - bild;
+  const ganz = m.bis - m.von + 1 === woerter(v.text).length;
+  return mehr > 2 || (ganz && mehr > 1);
+};
+
 const deckt = (m: Mark, v: BildVers): boolean =>
-  v.kern !== undefined && m.art === v.art && m.von <= v.kern[0] && m.bis >= v.kern[1];
+  v.kern !== undefined && m.art === v.art && m.von <= v.kern[0] && m.bis >= v.kern[1] && !zuWeit(m, v);
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined) return false;
@@ -358,6 +367,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
       const werte = { wort, nr: m.vers + 1, grund: v.grund };
       if (v.kern === undefined) return t("bild.zuViel", werte);
       if (m.art !== v.art) return t("bild.art", werte);
+      if (zuWeit(m, v)) return t("bild.zuWeit", werte);
       if (!deckt(m, v)) return t("bild.ganz", werte);
     }
     const i = task.verse.findIndex((v, j) => v.kern !== undefined && !answer.bilder.some((m) => m.vers === j));
