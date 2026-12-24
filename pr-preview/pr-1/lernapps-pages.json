@@ -35,6 +35,20 @@
       "competencies": [
         "reimformen"
       ]
+    },
+    {
+      "path": "bilder/vergleich-metapher/",
+      "title": "Vergleich oder Metapher?",
+      "competencies": [
+        "vergleich-und-metapher"
+      ]
+    },
+    {
+      "path": "bilder/bilder-wirken/",
+      "title": "Was ein Bild zeigt",
+      "competencies": [
+        "vergleich-und-metapher"
+      ]
     }
   ]
 }
