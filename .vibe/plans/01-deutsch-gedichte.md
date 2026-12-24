@@ -30,6 +30,7 @@ Kinder bestimmen Verse, Strophen, Reime und sprachliche Bilder an Gedichten und 
 
 ## Notes
 
+- Prüfung in Commit: Fable über die fertige App, danach Kind und Fach über die geänderten Seiten; Funde und offene Punkte mit Grund stehen im Vorschau-PR #1.
 - Gesamtprüfung in Code (Kind Klasse 5-6, Fach Deutsch): behoben u. a. zwei unreine Reime, zu enge Markierstellen, falsche Rückmeldung bei Lückenversen, erratbare Ablenker, Zählanzeige im Elfchen-Raster, fehlende Worterklärungen. Offen: Plattform-Texte (Z. statt Vers, Wiederholungs-Link, wiederholte Einleitung).
 - Bausteine: K1 `vers-strophe-reim`, K2 `reimformen`, K3 `vergleich-und-metapher`, K4 `personifikation` (Strang `texte-medien`), K5 `gedicht-schreiben` (Strang `schreiben`).
 - Konzepte: K-01 Schreibfahrplan (Kopie aus deutsch-maerchen-fabeln-sagen, Zusatzzeile aus deutsch-vortragen-und-szenen-spielen), K-16 aus der Plattform. Eigen: `GedichtRaster`, `Reimbaukasten.ts`.
@@ -185,8 +186,8 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
