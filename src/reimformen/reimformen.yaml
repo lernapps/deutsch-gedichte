@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Paarreim, Kreuzreim, umarmender Reim
+description: Die Reimform einer Strophe mit Reimbuchstaben bestimmen.
+competencies: [reimformen]
+scope: |
+  Reimbuchstaben: Der erste Reimklang bekommt a, der nächste neue b. Paarreim aabb, Kreuzreim abab, umarmender Reim
+  abba. Typischer Fehler: Nur die ersten zwei Verse ansehen oder nach dem Aussehen der Wörter gehen. Im Lesegedicht
+  „Du bist wie eine Blume“ von Heinrich Heine reimen sich in jeder Strophe nur Vers 2 und 4 (abcb): Nicht jede
+  Strophe hat eine der drei Formen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Welche Verse gehören zusammen?
+    blocks:
+      - type: text
+        text: Nach dieser Seite erkennst du, nach welchem Muster sich die Verse einer Strophe reimen.
+      - type: quote
+        text: |
+          Ein Fisch trägt einen Hut,  
+          er sitzt auf einem Stein.  
+          Der Hut, der steht ihm gut,  
+          nur ist er viel zu klein.
+        origin: { author: Für diese App geschrieben }
+        source: Eigener Text
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: rf-probe
+        text: Welche Verse reimen sich in dieser Strophe?
+        options:
+          - text: Vers 1 mit 2 und Vers 3 mit 4
+            correct: false
+            info: „Hut“ und „Stein“ klingen verschieden.
+          - text: Vers 1 mit 3 und Vers 2 mit 4
+            correct: true
+            info: Hut und gut, Stein und klein. Die Reime wechseln sich ab.
+          - text: Vers 1 mit 4 und Vers 2 mit 3
+            correct: false
+            info: „Hut“ und „klein“ klingen verschieden.
+        explanation: Die Reime wechseln sich ab. Das nennt man Kreuzreim.
+  - type: section
+    id: regel
+    title: Reimbuchstaben
+    blocks:
+      - type: text
+        text: |
+          Gib jedem Versende einen Buchstaben. Gleicher Klang bekommt denselben Buchstaben. Der erste Klang heißt a,
+          der nächste neue b.
+      - type: table
+        caption: Die drei Reimformen
+        header: [Reimform, Buchstaben, Merke]
+        rows:
+          - [Paarreim, a a b b, Zwei Nachbarn reimen sich]
+          - [Kreuzreim, a b a b, Die Reime wechseln sich ab]
+          - [umarmender Reim, a b b a, Ein Paar steckt in der Mitte]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: Schau nicht nur auf Vers 1 und 2. Erst alle vier Buchstaben zeigen die Form.
+  - type: section
+    id: beispiel
+    title: Nicht jede Strophe passt
+    blocks:
+      - type: text
+        text: |
+          Lies das Gedicht von Heinrich Heine laut und achte auf die Versenden. „Hold“ heißt lieblich, „Wehmut“ ist
+          eine leise Traurigkeit.
+      - type: vue-component
+        id: rf-lesen
+        component: TextReader
+        props:
+          id: du-bist-wie-eine-blume
+          name: Du bist wie eine Blume von Heinrich Heine
+          numberEvery: 1
+          categories:
+            - { id: reim, name: Reimwort }
+          text: { file: du-bist-wie-eine-blume }
+          credit: { file: du-bist-wie-eine-blume, as: credit }
+        nojs: { file: du-bist-wie-eine-blume }
+      - type: single-choice
+        id: rf-heine
+        text: Welche Verse der ersten Strophe reimen sich?
+        options:
+          - text: Vers 1 und Vers 3
+            correct: false
+            info: „Blume“ und „Wehmut“ klingen verschieden.
+          - text: Vers 3 und Vers 4
+            correct: false
+            info: „Wehmut“ und „hinein“ klingen verschieden.
+          - text: Vers 1 und Vers 2
+            correct: false
+            info: „Blume“ und „rein“ klingen verschieden.
+          - text: Vers 2 und Vers 4
+            correct: true
+            info: „rein“ und „hinein“ klingen ab dem ei gleich.
+        explanation: Nur jeder zweite Vers reimt sich. So eine Strophe ist weder Paarreim noch Kreuzreim.
+  - type: section
+    id: uebung
+    title: Form bestimmen
+    blocks:
+      - type: vue-component
+        id: rf-form-1
+        component: GedichtRaster
+        props:
+          modus: form
+          stufe: 1
+          gruppen: { data: reimgruppen }
+          augen: { data: augenreime }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: { "buchstaben": ["a", "a", "b", "b"], "form": "paar" } }
+          rejected:
+            - { seed: 1, answer: { "buchstaben": ["a", "a", "b", "b"], "form": "kreuz" } }
+      - type: vue-component
+        id: rf-form-2
+        component: GedichtRaster
+        props:
+          modus: form
+          stufe: 2
+          gruppen: { data: reimgruppen }
+          augen: { data: augenreime }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: { "buchstaben": ["a", "a", "b", "b"], "form": "paar" } }
+          rejected:
+            - { seed: 1, answer: { "buchstaben": ["a", "a", "b", "b"], "form": "kreuz" } }
+      - type: text
+        text: Zum Schluss klingen manche Verse nur fast gleich. Hör genau hin.
+      - type: vue-component
+        id: rf-form-3
+        component: GedichtRaster
+        props:
+          modus: form
+          stufe: 3
+          gruppen: { data: reimgruppen }
+          augen: { data: augenreime }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: { "buchstaben": ["a", "b", "a", "b"], "form": "kreuz" } }
+          rejected:
+            - { seed: 1, answer: { "buchstaben": ["a", "b", "a", "b"], "form": "paar" } }

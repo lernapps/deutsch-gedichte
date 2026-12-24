@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Reimformen
+summary: Reime folgen einem Muster. Du erkennst Paarreim, Kreuzreim und umarmenden Reim und baust Strophen selbst.
+pages: [reimformen, strophen-bauen]
