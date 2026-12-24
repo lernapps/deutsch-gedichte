@@ -310,7 +310,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
 
 - Aufgabe: Bring die Verse in die richtige Reihenfolge. Es sind zwei Paarreime, und die Sätze ergeben eine Geschichte.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Igel wacht am Abend auf,, 2. er reckt sich und beginnt den Lauf., 3. Dann findet er im Gras den Wurm, 4. und frisst ihn auf noch vor dem Sturm.
+- Lösung: 1. Der Igel wacht am Abend auf, 2. und schnuppert in die Luft darauf, 3. Dann findet er im Gras den Wurm, 4. und frisst ihn noch vor Wind und Sturm
 - Erklärung: Reimwörter stehen in Nachbarversen, und „Dann“ und „und“ zeigen, was danach kommt.
 - Link: [../?via=tutor#re-ordnen](../?via=tutor#re-ordnen)
 

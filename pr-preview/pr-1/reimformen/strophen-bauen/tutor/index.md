@@ -207,8 +207,7 @@ Jetzt mit Kreuzreim und umarmendem Reim.
   - Nr. 24: Gesuchte Reimform: Kreuzreim. Welcher Vers passt in die Lücke? „Die Tür fällt leise zu,“ „Im Keller piepst die Maus,“ „____“ „Das Licht geht langsam aus.“ - Der Opa flickt die Hose, - Der Kater schleicht ums Haus, - Die Oma will jetzt Ruh, - Wir haben Brot genug, → Lösung: Die Oma will jetzt Ruh,
   - Nr. 25: Gesuchte Reimform: Kreuzreim. Welcher Vers passt in die Lücke? „Der Ofen ist sehr heiß,“ „Der Tee ist in der Kanne,“ „____“ „Das Kind sitzt in der Wanne.“ - Die Tante näht ein Kleid, - Mein Bruder will nicht warten, - Die Kinder stehn im Kreis, - Das Auto hat eine Panne, → Lösung: Die Kinder stehn im Kreis,
   - Nr. 26: Gesuchte Reimform: Kreuzreim. Welcher Vers passt in die Lücke? „Am Waldrand grast ein Reh,“ „Wir spielen heute im Garten,“ „Im Winter fällt der Schnee,“ „____“ - Das kleine Mädchen lacht. - Das Rennen will gleich starten. - Die Oma kocht den Tee. - Der Koch wäscht zwei Tomaten. → Lösung: Das Rennen will gleich starten.
-  - Nr. 27: Gesuchte Reimform: Kreuzreim. Welcher Vers passt in die Lücke? „Die Tür fällt leise zu,“ „Im Stroh wühlt ein Schwein,“ „____“ „Die Jacke ist zu klein.“ - Die Lehrerin liest ein Buch, - Die Oma will jetzt Ruh, - Wir haben Brot genug, - Der Storch hebt nun ein Bein, → Lösung: Die Oma will jetzt Ruh,
-- Hier stehen die Nummern 1 bis 27 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sb-luecke-3
 
@@ -290,10 +289,10 @@ Jetzt mit Kreuzreim und umarmendem Reim.
 
 ### Aufgabe sb-ordnen
 
-- Aufgabe: Baue aus den vier Versen eine Strophe im umarmenden Reim.
+- Aufgabe: Baue eine Strophe im umarmenden Reim, in der die Sätze eine Geschichte ergeben.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Katze schleicht sich durch das Haus,, 2. sie will zum Fisch auf unserm Tisch,, 3. doch keiner liegt dort kalt und frisch,, 4. da geht sie wieder still hinaus.
-- Erklärung: Beim umarmenden Reim schließen „Haus“ und „hinaus“ das Paar „Tisch“ und „frisch“ ein.
+- Lösung: 1. Die Katze schleicht ins dunkle Haus, 2. sie klettert leise auf den Tisch, 3. und holt sich dort den frischen Fisch, 4. dann springt sie satt zum Fenster raus
+- Erklärung: Beim umarmenden Reim schließen „Haus“ und „raus“ das Paar „Tisch“ und „Fisch“ ein. „Dort“ meint den Tisch.
 - Link: [../?via=tutor#sb-ordnen](../?via=tutor#sb-ordnen)
 
 ### Aufgabe sb-eigene
