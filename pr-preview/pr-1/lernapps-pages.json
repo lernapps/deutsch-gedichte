@@ -21,6 +21,20 @@
       "competencies": [
         "vers-strophe-reim"
       ]
+    },
+    {
+      "path": "reimformen/reimformen/",
+      "title": "Paarreim, Kreuzreim, umarmender Reim",
+      "competencies": [
+        "reimformen"
+      ]
+    },
+    {
+      "path": "reimformen/strophen-bauen/",
+      "title": "Strophen bauen",
+      "competencies": [
+        "reimformen"
+      ]
     }
   ]
 }
