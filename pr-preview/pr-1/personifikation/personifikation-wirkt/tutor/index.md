@@ -87,6 +87,8 @@ Zum Schluss findest du Bilder aller drei Arten in einem Gedicht.
 
 - Aufgabe `pw-finden` (unten)
 
+- Aufgabe `pw-begruenden` (unten)
+
 - Aufgabe `pw-eigene` (unten)
 
 - Aufgabe `pw-deuten` (unten)
@@ -176,9 +178,7 @@ Zum Schluss findest du Bilder aller drei Arten in einem Gedicht.
   - Nr. 35: Wie wirkt das Ding durch die Personifikation? „Die Decke nimmt mich zärtlich in den Arm.“ - fröhlich und lebendig - müde - sanft und freundlich - bedrohlich → Lösung: sanft und freundlich
   - Nr. 36: Wie wirkt das Ding durch die Personifikation? „Die Waschmaschine summt uns leise ein Lied.“ - bedrohlich - müde - sanft und freundlich - fröhlich und lebendig → Lösung: sanft und freundlich
   - Nr. 37: Wie wirkt das Ding durch die Personifikation? „Der See wiegt das kleine Boot behutsam.“ - fröhlich und lebendig - bedrohlich - sanft und freundlich - müde → Lösung: sanft und freundlich
-  - Nr. 38: Wie wirkt das Ding durch die Personifikation? „Die Wellen greifen gierig nach dem Boot.“ - bedrohlich - sanft und freundlich - müde - fröhlich und lebendig → Lösung: bedrohlich
-  - Nr. 39: Wie wirkt das Ding durch die Personifikation? „Der kahle Ast klopft drohend an die Scheibe.“ - fröhlich und lebendig - müde - bedrohlich - sanft und freundlich → Lösung: bedrohlich
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe pw-wirkung-2
 
@@ -228,8 +228,7 @@ Zum Schluss findest du Bilder aller drei Arten in einem Gedicht.
   - Nr. 35: Wie wirkt das Ding durch die Personifikation? „Die Tür knallt uns zornig vor der Nase zu.“ - bedrohlich - fröhlich und lebendig - sanft und freundlich - müde → Lösung: bedrohlich
   - Nr. 36: Wie wirkt das Ding durch die Personifikation? „Die Tür knallt uns zornig vor der Nase zu.“ - bedrohlich - fröhlich und lebendig - müde - sanft und freundlich → Lösung: bedrohlich
   - Nr. 37: Wie wirkt das Ding durch die Personifikation? „Der Wecker lacht mich munter wach.“ - bedrohlich - sanft und freundlich - müde - fröhlich und lebendig → Lösung: fröhlich und lebendig
-  - Nr. 38: Wie wirkt das Ding durch die Personifikation? „Der Wecker murmelt nur noch schläfrig vor sich hin.“ - bedrohlich - müde - sanft und freundlich - fröhlich und lebendig → Lösung: müde
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe pw-bau
 
@@ -279,8 +278,7 @@ Zum Schluss findest du Bilder aller drei Arten in einem Gedicht.
   - Nr. 35: Welcher Satz macht aus dem nüchternen Satz eine Personifikation? „Der Nebel zieht über den Weg.“ - Der Nebel ist eine graue Wand. - Ein Fremder lauert hinter der Ecke. - Der Nebel lauert hinter jeder Ecke. - Der Nebel ist heute sehr dicht. → Lösung: Der Nebel lauert hinter jeder Ecke.
   - Nr. 36: Welcher Satz macht aus dem nüchternen Satz eine Personifikation? „Die Fahne bewegt sich im Wind.“ - Die Fahne jubelt über dem Tor. - Die Fahne flattert wie ein Vogel. - Die Fans jubeln über das Tor. - Die Fahne flattert sehr stark. → Lösung: Die Fahne jubelt über dem Tor.
   - Nr. 37: Welcher Satz macht aus dem nüchternen Satz eine Personifikation? „Der Kessel kocht auf dem Herd.“ - Der Koch pfeift vergnügt am Herd. - Der Kessel ist eine kleine Lok. - Der Kessel pfeift vergnügt ein Lied. - Der Kessel ist sehr heiß. → Lösung: Der Kessel pfeift vergnügt ein Lied.
-  - Nr. 38: Welcher Satz macht aus dem nüchternen Satz eine Personifikation? „Die Laterne flackert.“ - Der Wärter blinzelt neben der Laterne. - Die Laterne blinzelt schläfrig. - Die Laterne leuchtet schwach. - Die Laterne flackert wie eine Kerze. → Lösung: Die Laterne blinzelt schläfrig.
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe pw-finden
 
@@ -329,8 +327,21 @@ Zum Schluss findest du Bilder aller drei Arten in einem Gedicht.
   - Nr. 34: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Mein Fahrrad ist schneller als der Wind, 2. Mein Turm ist höher als deiner, 3. Der Roboter steht da wie eine Säule, 4. Die Lehrerin lacht über den Witz. → Lösung: - 1: „schneller als der Wind“, Vergleich - 3: „wie eine Säule“, Vergleich
   - Nr. 35: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Straße ist am Morgen ein Spiegel, 2. Wie spät ist es schon? 3. Der Zug fährt um acht Uhr ab, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 1: „ein Spiegel“, Metapher - 4: „wie ein Bär“, Vergleich
   - Nr. 36: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Am Abend regnet es stark, 2. Oma singt leise ein Schlaflied, 3. Mein Wecker schimpft schon früh am Morgen, 4. Der Roboter steht da wie eine Säule. → Lösung: - 3: „schimpft“, Personifikation - 4: „wie eine Säule“, Vergleich
-  - Nr. 37: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Im Zimmer brennt ein Feuerwerk der Farben, 2. Der Roboter steht da wie eine Säule, 3. Wie heißt dein neuer Hund? 4. Oma singt leise ein Schlaflied. → Lösung: - 1: „ein Feuerwerk der Farben“, Metapher - 2: „wie eine Säule“, Vergleich
-- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe pw-begruenden
+
+- Aufgabe: „Die alte Weide lässt den Kopf hängen und seufzt.“ Ein Kind sagt: „Die Weide wirkt traurig und müde.“ Welche Begründungen passen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wer den Kopf hängen lässt, hat keine Kraft oder keinen Mut. – So fühlt sich ein Mensch, der das tut.
+  - ✗ Eine Weide ist ein großer Baum mit langen Zweigen. – Das stimmt, sagt aber nichts darüber, wie sie wirkt.
+  - ✓ Wer seufzt, dem ist etwas schwer. – Das Seufzen zeigt, dass etwas bedrückt.
+  - ✗ Der Satz klingt schön und lebendig. – Das ist kein Grund für „traurig“ und „müde“.
+  - ✗ Die Weide ist wirklich krank und braucht Wasser. – Der Satz ist ein Bild. Er sagt nichts über eine Krankheit.
+- Lösung: Wer den Kopf hängen lässt, hat keine Kraft oder keinen Mut.; Wer seufzt, dem ist etwas schwer.
+- Erklärung: Eine Begründung nennt das menschliche Tun und wie sich jemand dabei fühlt.
+- Link: [../?via=tutor#pw-begruenden](../?via=tutor#pw-begruenden)
 
 ### Aufgabe pw-eigene
 

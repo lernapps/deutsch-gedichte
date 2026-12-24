@@ -89,6 +89,8 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
 
 - Aufgabe `re-teilen` (unten)
 
+- Aufgabe `re-ordnen` (unten)
+
 - Aufgabe `re-eigene` (unten)
 
 ### Aufgabe re-probe
@@ -161,8 +163,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - Nr. 32: Welcher Vers reimt sich rein auf diesen? „Die Wanne ist voll Schaum“ - Die Hexe übt den Fluch - Die Ziege springt am Zaun - Die Raupe kriecht durchs Laub - Die Amsel singt im Baum → Lösung: Die Amsel singt im Baum
   - Nr. 33: Welcher Vers reimt sich rein auf diesen? „Die Oma kocht den Tee“ - Der Wanderer kennt den Weg - Der Schwan schwimmt auf dem See - Die Hexe übt den Fluch - Die Männer bauen Stege → Lösung: Der Schwan schwimmt auf dem See
   - Nr. 34: Welcher Vers reimt sich rein auf diesen? „Das Licht geht langsam aus“ - Der Kater schleicht ums Haus - Der Vater reibt den Bauch - Der Schwan schwimmt auf dem See - Der Hamster sitzt im Strauch → Lösung: Der Kater schleicht ums Haus
-  - Nr. 35: Welcher Vers reimt sich rein auf diesen? „Mein Freund schleckt ein Eis“ - Mein Bruder würfelt eine Eins - Der Ofen ist sehr heiß - Die Tante näht ein Kleid - Der Opa flickt die Hose → Lösung: Der Ofen ist sehr heiß
-- Hier stehen die Nummern 1 bis 35 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe re-buchstaben
 
@@ -209,8 +210,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - Nr. 32: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Köchin kocht den Reis, 2. Das Bad ist eine Wonne, 3. Die Katze döst in der Sonne, 4. Der Ofen ist sehr heiß. → Lösung: a b b a
   - Nr. 33: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Im Teich schwimmt ein Fisch, 2. Das Rennen will gleich starten, 3. Wir spielen heute im Garten, 4. Der Vater deckt den Tisch. → Lösung: a b b a
   - Nr. 34: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Hexe übt den Fluch, 2. Die Oma will jetzt Ruh, 3. Die Mutter trägt ein Tuch, 4. Am Zaun steht eine Kuh. → Lösung: a b a b
-  - Nr. 35: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Im Apfel wohnt ein Wurm, 2. Die Lehrerin liest ein Buch, 3. Die Möwe liebt den Sturm, 4. Die Tante kommt zu Besuch. → Lösung: a b a b
-- Hier stehen die Nummern 1 bis 35 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe re-fast-2
 
@@ -257,8 +257,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - Nr. 32: Welcher Vers reimt sich rein auf diesen? „Die Katze liegt im Schoß“ - Der Kürbis ist sehr groß - Der Affe sitzt auf dem Ross - Der Ritter baut ein Schloss → Lösung: Der Kürbis ist sehr groß
   - Nr. 33: Welcher Vers reimt sich rein auf diesen? „Der Tisch steht in der Mitte“ - Ich habe eine Bitte - Wir fahren mit dem Schlitten - Der Nachbar zahlt die Miete → Lösung: Ich habe eine Bitte
   - Nr. 34: Welcher Vers reimt sich rein auf diesen? „Der Tisch steht in der Mitte“ - Wir fahren mit dem Schlitten - Ich habe eine Bitte - Der Nachbar zahlt die Miete → Lösung: Ich habe eine Bitte
-  - Nr. 35: Welcher Vers reimt sich rein auf diesen? „Im Wald ist alles still“ - Der Besen hat den Stiel - Ich mache, was ich will - Das Pferd frisst gern und viel → Lösung: Ich mache, was ich will
-- Hier stehen die Nummern 1 bis 35 von 42. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 34 von 42. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe re-teilen
 
@@ -306,6 +305,14 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - Nr. 33: Aus diesem Gedicht ist ein fortlaufender Text geworden: Satzzeichen fehlen, und Verse beginnen klein. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende). Im Teich schwimmt ein Fisch das Rennen will gleich starten der Vater deckt den Tisch wir spielen heute im Garten der Nachbar hat im Garten ein Beet für uns gemacht wir müssen nicht lang warten schon blüht es voller Pracht → Lösung: 1. Im Teich schwimmt ein Fisch 2. das Rennen will gleich starten 3. der Vater deckt den Tisch 4. wir spielen heute im Garten 5. der Nachbar hat im Garten 6. ein Beet für uns gemacht 7. wir müssen nicht lang warten 8. schon blüht es voller Pracht
   - Nr. 34: Aus diesem Gedicht ist ein fortlaufender Text geworden: Satzzeichen fehlen, und Verse beginnen klein. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende). Die Hexe übt den Fluch die Mutter trägt ein Tuch die Oma will jetzt Ruh am Zaun steht eine Kuh mein Vater geht am Morgen mit unserm Hund hinaus und kauft um vorzusorgen ein Brot im Bäckerhaus → Lösung: 1. Die Hexe übt den Fluch 2. die Mutter trägt ein Tuch 3. die Oma will jetzt Ruh 4. am Zaun steht eine Kuh 5. mein Vater geht am Morgen 6. mit unserm Hund hinaus 7. und kauft um vorzusorgen 8. ein Brot im Bäckerhaus
 - Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe re-ordnen
+
+- Aufgabe: Bring die Verse in die richtige Reihenfolge. Es sind zwei Paarreime, und die Sätze ergeben eine Geschichte.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Der Igel wacht am Abend auf,, 2. er reckt sich und beginnt den Lauf., 3. Dann findet er im Gras den Wurm, 4. und frisst ihn auf noch vor dem Sturm.
+- Erklärung: Reimwörter stehen in Nachbarversen, und „Dann“ und „und“ zeigen, was danach kommt.
+- Link: [../?via=tutor#re-ordnen](../?via=tutor#re-ordnen)
 
 ### Aufgabe re-eigene
 

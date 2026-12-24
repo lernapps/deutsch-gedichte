@@ -80,6 +80,8 @@ Erst fragst du, was gemeint ist, dann, was beide gemeinsam haben, dann, was das 
 
 Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen.
 
+- Aufgabe `bw-zuordnen` (unten)
+
 - Aufgabe `bw-finden` (unten)
 
 - Aufgabe `bw-eigene` (unten)
@@ -256,8 +258,15 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - Nr. 33: Was siehst oder fühlst du durch das Bild genauer? „Die Laterne ist ein Wächter an der Ecke.“ - Man sieht genauer, wie still sie wacht. - Man sieht genauer, wie alt sie ist. - Man sieht genauer, wie dünn sie ist. - Man sieht genauer, wie schief sie an der Ecke steht. → Lösung: Man sieht genauer, wie still sie wacht.
   - Nr. 34: Was siehst oder fühlst du durch das Bild genauer? „Die Wolke ist ein Kissen am Himmel.“ - Man sieht genauer, wie weich sie aussieht. - Man sieht genauer, wie dunkel sie wird. - Man sieht genauer, wie rasch sie zieht. - Man sieht genauer, wie hoch oben sie dahinfliegt. → Lösung: Man sieht genauer, wie weich sie aussieht.
   - Nr. 35: Was siehst oder fühlst du durch das Bild genauer? „Die Suppe ist flüssiges Feuer.“ - Man spürt genauer, wie süß sie ist. - Man spürt genauer, wie salzig sie ist. - Man spürt genauer, wie dick sie ist. - Man spürt genauer, wie heiß sie ist. → Lösung: Man spürt genauer, wie heiß sie ist.
-  - Nr. 36: Was siehst oder fühlst du durch das Bild genauer? „Die Klasse ist ein Bienenstock.“ - Man hört genauer, wie lange alle danach schweigen. - Man hört genauer, wie schön alle singen. - Man hört genauer, wie leise alle flüstern. - Man hört genauer, wie alle durcheinander summen. → Lösung: Man hört genauer, wie alle durcheinander summen.
-- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 35 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe bw-zuordnen
+
+- Aufgabe: Was sagt die Metapher über die Sache? Ordne zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Der Sturm ist ein wilder Stier. – Er tobt und wirft alles um.; Mein Bett ist ein Nest. – Dort ist es warm, und man fühlt sich sicher.; Der Bahnhof ist ein Ameisenhaufen. – Viele laufen kreuz und quer.; Opas Gedächtnis ist ein Sieb. – Vieles rutscht durch und ist weg.
+- Erklärung: Zu jeder Metapher gehört das, was Bild und Sache gemeinsam haben.
+- Link: [../?via=tutor#bw-zuordnen](../?via=tutor#bw-zuordnen)
 
 ### Aufgabe bw-finden
 
@@ -305,8 +314,7 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - Nr. 33: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Der Roboter steht da wie eine Säule, 3. Am Abend regnet es stark, 4. Mein Fahrrad ist schneller als der Wind. → Lösung: - 1: „ein blaues Zelt“, Metapher - 2: „wie eine Säule“, Vergleich - 4: „schneller als der Wind“, Vergleich
   - Nr. 34: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Mein Fahrrad ist schneller als der Wind, 2. Lea ist größer als ihr Bruder, 3. Die Katze trinkt ihre Milch, 4. Der Himmel ist heute ein blaues Zelt. → Lösung: - 1: „schneller als der Wind“, Vergleich - 4: „ein blaues Zelt“, Metapher
   - Nr. 35: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Katze schläft auf dem Sofa, 2. Im Zimmer brennt ein Feuerwerk der Farben, 3. Die Waschmaschine brummt wie ein Bär, 4. Die Lehrerin lacht über den Witz. → Lösung: - 2: „ein Feuerwerk der Farben“, Metapher - 3: „wie ein Bär“, Vergleich
-  - Nr. 36: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Der Himmel ist heute ein blaues Zelt, 3. Mein Turm ist höher als deiner, 4. Der Hund bellt laut im Hof. → Lösung: - 1: „wie eine Säule“, Vergleich - 2: „ein blaues Zelt“, Metapher
-- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 35 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe bw-eigene
 

@@ -75,6 +75,8 @@ Jetzt mit Kreuzreim und umarmendem Reim.
 
 - Aufgabe `sb-tausch-2` (unten)
 
+- Aufgabe `sb-ordnen` (unten)
+
 - Aufgabe `sb-eigene` (unten)
 
 ### Aufgabe sb-probe
@@ -166,8 +168,7 @@ Jetzt mit Kreuzreim und umarmendem Reim.
   - Nr. 24: Gesuchte Reimform: umarmender Reim. Welche zwei Verse musst du dafür tauschen? „Das Auto hat eine Panne,“ „Ein Specht klopft an die Tanne,“ „Die Möwe liebt den Sturm,“ „Die Fahne weht vom Turm.“ - Vers 1 und Vers 2 tauschen - Vers 2 und Vers 3 tauschen - Vers 2 und Vers 4 tauschen - Vers 3 und Vers 4 tauschen → Lösung: Vers 2 und Vers 4 tauschen
   - Nr. 25: Gesuchte Reimform: Paarreim. Welche zwei Verse musst du dafür tauschen? „Die Oma will jetzt Ruh,“ „Im Keller piepst die Maus,“ „Das Licht geht langsam aus,“ „Der Junge sucht den Schuh.“ - Vers 1 und Vers 2 tauschen - Vers 1 und Vers 3 tauschen - Vers 1 und Vers 4 tauschen - Vers 2 und Vers 3 tauschen → Lösung: Vers 1 und Vers 3 tauschen
   - Nr. 26: Gesuchte Reimform: Paarreim. Welche zwei Verse musst du dafür tauschen? „Das Licht geht langsam aus,“ „Ein Specht klopft an die Tanne,“ „Das Auto hat eine Panne,“ „Im Keller piepst die Maus.“ - Vers 1 und Vers 4 tauschen - Vers 2 und Vers 3 tauschen - Vers 2 und Vers 4 tauschen - Vers 3 und Vers 4 tauschen → Lösung: Vers 2 und Vers 4 tauschen
-  - Nr. 27: Gesuchte Reimform: Paarreim. Welche zwei Verse musst du dafür tauschen? „Der Nachbar fährt Roller,“ „Die Kinder stehn im Kreis,“ „Der Ofen ist sehr heiß,“ „Der Kobold kriegt den Koller.“ - Vers 1 und Vers 3 tauschen - Vers 1 und Vers 4 tauschen - Vers 2 und Vers 3 tauschen - Vers 3 und Vers 4 tauschen → Lösung: Vers 1 und Vers 3 tauschen
-- Hier stehen die Nummern 1 bis 27 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sb-luecke-2
 
@@ -286,6 +287,14 @@ Jetzt mit Kreuzreim und umarmendem Reim.
   - Nr. 25: Gesuchte Reimform: Paarreim. Welche zwei Verse musst du dafür tauschen? „Der Torwart hält den Ball,“ „Der Spatz sitzt auf der Tonne,“ „Das Fohlen schläft im Stall,“ „Die Katze döst in der Sonne.“ - Vers 1 und Vers 3 tauschen - Vers 1 und Vers 4 tauschen - Vers 2 und Vers 4 tauschen - Vers 3 und Vers 4 tauschen → Lösung: Vers 1 und Vers 4 tauschen
   - Nr. 26: Gesuchte Reimform: umarmender Reim. Welche zwei Verse musst du dafür tauschen? „Die Tante kommt zu Besuch,“ „Die Katze döst in der Sonne,“ „Die Mutter trägt ein Tuch,“ „Der Spatz sitzt auf der Tonne.“ - Vers 1 und Vers 2 tauschen - Vers 1 und Vers 3 tauschen - Vers 1 und Vers 4 tauschen - Vers 2 und Vers 4 tauschen → Lösung: Vers 1 und Vers 2 tauschen
 - Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe sb-ordnen
+
+- Aufgabe: Baue aus den vier Versen eine Strophe im umarmenden Reim.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Die Katze schleicht sich durch das Haus,, 2. sie will zum Fisch auf unserm Tisch,, 3. doch keiner liegt dort kalt und frisch,, 4. da geht sie wieder still hinaus.
+- Erklärung: Beim umarmenden Reim schließen „Haus“ und „hinaus“ das Paar „Tisch“ und „frisch“ ein.
+- Link: [../?via=tutor#sb-ordnen](../?via=tutor#sb-ordnen)
 
 ### Aufgabe sb-eigene
 
