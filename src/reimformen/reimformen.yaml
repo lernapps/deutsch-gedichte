@@ -45,13 +45,22 @@ blocks:
         text: |
           Gib jedem Versende einen Buchstaben. Gleicher Klang bekommt denselben Buchstaben. Der erste Klang heißt a,
           der nächste neue b.
+      - type: definition
+        term: Paarreim
+        explanation: Zwei benachbarte Verse reimen sich, a a b b.
+      - type: definition
+        term: Kreuzreim
+        explanation: Die Reime wechseln sich ab, a b a b.
+      - type: definition
+        term: Umarmender Reim
+        explanation: Ein Reimpaar steht zwischen den Versen des anderen, a b b a.
       - type: table
         caption: Die drei Reimformen
-        header: [Reimform, Buchstaben, Merke]
+        header: [Reimform, Buchstaben]
         rows:
-          - [Paarreim, a a b b, Zwei Nachbarn reimen sich]
-          - [Kreuzreim, a b a b, Die Reime wechseln sich ab]
-          - [umarmender Reim, a b b a, Ein Paar steckt in der Mitte]
+          - [Paarreim (Nachbarn reimen sich), a a b b]
+          - [Kreuzreim (Reime wechseln), a b a b]
+          - [umarmender Reim (Paar in der Mitte), a b b a]
       - type: note
         title: Typischer Fehler
         blocks:

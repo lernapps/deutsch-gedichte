@@ -2,9 +2,9 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
-failedChecks: { checks-pass: 5 }
+failedChecks: { checks-pass: 6 }
 ---
 
 # Plan: deutsch-gedichte, first version
@@ -30,6 +30,7 @@ Kinder bestimmen Verse, Strophen, Reime und sprachliche Bilder an Gedichten und 
 
 ## Notes
 
+- Gesamtprüfung in Code (Kind Klasse 5-6, Fach Deutsch): behoben u. a. zwei unreine Reime, zu enge Markierstellen, falsche Rückmeldung bei Lückenversen, erratbare Ablenker, Zählanzeige im Elfchen-Raster, fehlende Worterklärungen. Offen: Plattform-Texte (Z. statt Vers, Wiederholungs-Link, wiederholte Einleitung).
 - Bausteine: K1 `vers-strophe-reim`, K2 `reimformen`, K3 `vergleich-und-metapher`, K4 `personifikation` (Strang `texte-medien`), K5 `gedicht-schreiben` (Strang `schreiben`).
 - Konzepte: K-01 Schreibfahrplan (Kopie aus deutsch-maerchen-fabeln-sagen, Zusatzzeile aus deutsch-vortragen-und-szenen-spielen), K-16 aus der Plattform. Eigen: `GedichtRaster`, `Reimbaukasten.ts`.
 - Didaktik: Gedicht als Raster; Reimbuchstaben; Etiketten für Bilder; leeres Raster als Bauplan.
@@ -166,11 +167,11 @@ page, which a link. -->
 - [x] Seiten elfchen und parallelgedicht (ElfchenPruefen, GedichtBauplan, Schreibfahrplan)
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

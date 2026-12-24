@@ -51,7 +51,7 @@ blocks:
     title: Die Bilder markieren
     blocks:
       - type: text
-        text: Markiere in „Mondnacht“ erst den Vergleich in der letzten Strophe, dann die Metapher.
+        text: Markiere in der letzten Strophe von „Mondnacht“ die Bilder. Mit „Neue Aufgabe“ kommst du zur zweiten Suche.
       - type: vue-component
         id: bw-markieren
         component: MarkingExercise

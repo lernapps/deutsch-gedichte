@@ -110,12 +110,10 @@ function zaehlen(props: Props, next: () => number): Task {
   return {
     modus: "zaehlen",
     strophen: strophen.map((s) => {
-      // ein Satzanfang über zwei Verse bleibt ohne Komma
-      const letzte = s.length - 1;
-      return s.map((v, i) => {
+      // Jeder Vers ist hier ein eigener Satz; nur ein Satz über zwei Verse bleibt nach dem ersten Vers offen.
+      return s.map((v) => {
         const offen = sprung.some((z) => z.text.split("/")[0] === v);
-        if (offen) return v;
-        return /[.!?,]$/.test(v) ? v : `${v}${i === letzte ? "." : ","}`;
+        return offen || /[.!?,]$/.test(v) ? v : `${v}.`;
       });
     }),
   };

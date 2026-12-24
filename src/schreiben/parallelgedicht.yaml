@@ -13,7 +13,7 @@ blocks:
     title: Gleiche Form, neue Wörter
     blocks:
       - type: text
-        text: Nach dieser Seite kannst du ein eigenes Gedicht nach einem Vorbild schreiben. Das ist das Vorbild.
+        text: Nach dieser Seite kannst du ein eigenes Gedicht nach einem Vorbild schreiben. Das Vorbild kennst du schon aus „Reime finden“.
       - type: vue-component
         id: pg-lesen
         component: TextReader
@@ -44,6 +44,11 @@ blocks:
     id: regel
     title: So baust du nach
     blocks:
+      - type: definition
+        term: Parallelgedicht
+        explanation: Ein eigenes Gedicht in der Form eines Vorbilds.
+      - type: text
+        text: "Das Vorbild hat Paarreime. Es erzählt in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben."
       - type: example
         title: Die Form bleibt, die Wörter ändern sich
         blocks:
@@ -67,7 +72,7 @@ blocks:
         id: pg-weiter
         text: "Ein neues Gedicht beginnt: „Zwei Kinder aus der Stadt am Rhein, die wollten einmal Forscher sein.“ Welche zwei Verse gehen so weiter wie das Vorbild?"
         options:
-          - text: "Schon bald, da kamen beide an / und badeten im Ozean."
+          - text: "Schon bald, da waren beide dort / und blieben lange an dem Ort."
             correct: false
             info: Die Verse reimen sich, aber sie springen ans Ende. Im Vorbild kommt erst ein Problem unterwegs.
           - text: "Am Gartenzaun, gleich nebenan, / da fing der Fuß zu brennen an."
@@ -126,7 +131,7 @@ blocks:
           - { text: "Mein Gedicht hat sechs Verse wie das Vorbild.", source: /schreiben/parallelgedicht/#regel }
           - { text: "Immer zwei Nachbarverse reimen sich.", source: /reimformen/reimformen/#regel }
           - { text: "Es gibt ein sprachliches Bild.", source: /bilder/vergleich-metapher/#regel }
-          - { text: "Die Überschrift passt zum Gedicht.", kind: form }
+          - { text: "Die Überschrift passt zum Gedicht.", source: /schreiben/parallelgedicht/#regel }
         solution: |
           Zum Beispiel:
 

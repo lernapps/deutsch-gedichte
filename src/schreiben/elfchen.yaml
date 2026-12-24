@@ -42,6 +42,9 @@ blocks:
     id: regel
     title: Der Bauplan
     blocks:
+      - type: definition
+        term: Elfchen
+        explanation: Ein Gedicht aus elf Wörtern in fünf Versen, mit 1, 2, 3, 4 und 1 Wort.
       - type: table
         caption: So baust du ein Elfchen
         header: [Vers, Wörter, Inhalt]
@@ -87,7 +90,7 @@ blocks:
           rejected:
             - { seed: 1, answer: 0 }
       - type: text
-        text: Ein Gedicht entsteht in vier Schritten. Ordne die Karten den Stationen zu.
+        text: Ein Gedicht entsteht in vier Schritten. Ordne die Karten den Stationen zu. Der Adressat ist, wer dein Gedicht lesen soll.
       - type: vue-component
         id: el-fahrplan
         component: Schreibfahrplan
@@ -137,7 +140,7 @@ blocks:
         points:
           - { text: "Mein Elfchen hat 1, 2, 3, 4 und 1 Wort.", source: /schreiben/elfchen/#regel }
           - { text: "Es gibt ein sprachliches Bild.", source: /personifikation/personifikation-finden/#regel }
-          - { text: "Die Überschrift passt zum Gedicht.", kind: form }
+          - { text: "Die Überschrift passt zum Gedicht.", source: /schreiben/elfchen/#regel }
         solution: |
           Zum Beispiel:
 

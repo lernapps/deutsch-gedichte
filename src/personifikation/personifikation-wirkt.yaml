@@ -52,7 +52,7 @@ blocks:
     title: Ein Kuss in der Nacht
     blocks:
       - type: text
-        text: Markiere in der ersten Strophe von „Mondnacht“, was Himmel und Erde tun, als wären sie Menschen.
+        text: Markiere in der ersten Strophe von „Mondnacht“, was Himmel und Erde tun, als wären sie Menschen. Der Satz mit „als hätt’“ ist ein Vergleich, und darin steckt eine Personifikation, denn der Himmel küsst.
       - type: vue-component
         id: pw-markieren
         component: MarkingExercise
@@ -65,7 +65,7 @@ blocks:
               share: 0.2
               passages:
                 - geküsst
-            - task: Markiere in der ersten Strophe das Wort, das sagt, was die Erde wie ein Mensch tun soll.
+            - task: Markiere in der ersten Strophe das Wort, mit dem die Erde etwas tut wie ein Mensch.
               category: Wie ein Mensch
               share: 0.2
               passages:

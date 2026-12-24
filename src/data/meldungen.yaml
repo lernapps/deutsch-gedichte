@@ -13,7 +13,7 @@
 - { "id": "zaehlen.offen", "text": "Trag beide Zahlen ein." }
 - {
     "id": "teilen.aufgabe",
-    "text": "Aus diesem Gedicht ist Fließtext geworden: Satzzeichen fehlen, und Verse beginnen klein. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende).",
+    "text": "Aus diesem Gedicht ist ein fortlaufender Text geworden: Satzzeichen fehlen, und Verse beginnen klein. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende).",
   }
 - {
     "id": "teilen.falsch",
@@ -71,12 +71,12 @@
     "id": "fast.falsch",
     "text": "„{a}“ und „{b}“ sind kein reiner Reim. Lies beide Wörter laut ab dem betonten Vokal: Jeder Laut muss gleich sein.",
   }
-- { "id": "luecke.aufgabe", "text": "Die Strophe soll ein {form} werden. Welcher Vers passt in die Lücke?" }
+- { "id": "luecke.aufgabe", "text": "Gesuchte Reimform: {form}. Welcher Vers passt in die Lücke?" }
 - {
     "id": "luecke.falsch",
     "text": "Dann endet Vers {luecke} auf „{b}“. Er soll denselben Buchstaben bekommen wie Vers {nr}. Reimen sich die beiden rein?",
   }
-- { "id": "tausch.aufgabe", "text": "Welche zwei Verse musst du tauschen, damit ein {form} entsteht?" }
+- { "id": "tausch.aufgabe", "text": "Gesuchte Reimform: {form}. Welche zwei Verse musst du dafür tauschen?" }
 - { "id": "tausch.option", "text": "Vers {a} und Vers {b} tauschen" }
 - {
     "id": "tausch.falsch",
@@ -141,5 +141,6 @@
 - { "id": "bauplan.z1", "text": "ein Wort: eine Farbe oder Eigenschaft" }
 - { "id": "bauplan.z2", "text": "zwei Wörter: ein Ding" }
 - { "id": "bauplan.z3", "text": "drei Wörter: wo es ist oder was es tut" }
-- { "id": "bauplan.z4", "text": "vier Wörter: etwas über mich" }
+- { "id": "bauplan.z4", "text": "vier Wörter: etwas über dich" }
 - { "id": "bauplan.z5", "text": "ein Schlusswort" }
+- { "id": "bauplan.standElf", "text": "{ist} von {soll} Versen haben die richtige Wortzahl." }

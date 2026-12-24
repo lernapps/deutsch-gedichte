@@ -35,6 +35,9 @@ blocks:
     title: Zwei Arten von Bildern
     blocks:
       - type: definition
+        term: Sprachliches Bild
+        explanation: Wörter, die etwas wie gemalt zeigen. Vergleich und Metapher sind zwei Arten davon.
+      - type: definition
         term: Vergleich
         explanation: Zwei Dinge stehen nebeneinander, verbunden mit „wie“, „als ob“ oder „als“.
       - type: definition
@@ -77,10 +80,10 @@ blocks:
         id: vm-mond
         text: „Und meine Seele spannte weit ihre Flügel aus.“ Welches Bild steckt darin?
         options:
-          - text: Ein Vergleich, denn die Seele ist wie ein Vogel.
+          - text: Ein Vergleich, denn die Seele ist in diesem Vers wie ein kleiner Vogel.
             correct: false
             info: Im Satz steht kein „wie“. Der Vogel wird nicht einmal genannt.
-          - text: Kein Bild, denn eine Seele hat Flügel.
+          - text: Kein Bild, denn auch eine Seele hat Flügel, die sie ausbreiten kann.
             correct: false
             info: Eine Seele hat keine Federn. Die Flügel sind ein Bild.
           - text: Eine Metapher, denn die Flügel stehen für das Gefühl, leicht zu sein.

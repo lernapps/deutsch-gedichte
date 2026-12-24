@@ -34,7 +34,7 @@ blocks:
     blocks:
       - type: definition
         term: reiner Reim
-        explanation: Zwei Wörter klingen ab dem betonten Vokal gleich, zum Beispiel „H-aus“ und „M-aus“.
+        explanation: Zwei Wörter klingen ab dem betonten Vokal gleich. Das ist der Selbstlaut, den du am stärksten sprichst. Zum Beispiel „H-aus“ und „M-aus“.
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:

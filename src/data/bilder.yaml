@@ -6,7 +6,7 @@
     "steigerung": "Der Mond ist kleiner als die Erde",
     "neben": "Neben dem Käse liegt ein Messer",
     "gemeinsam": "Beide sind rund und gelb.",
-    "falsch": ["Beide kann man aufs Brot legen.", "Beide sind laut und schnell.", "Beide wachsen auf Bäumen."],
+    "falsch": ["Beide kann man essen.", "Beide leuchten in der Nacht.", "Beide liegen im Kühlschrank."],
     "wirkung": "Man sieht genauer, wie rund und gelb der Mond ist.",
     "wirkungFalsch":
       [
@@ -25,7 +25,7 @@
     "steigerung": "Die Wolke ist größer als das Haus",
     "neben": "Auf dem Bett liegt ein Kissen",
     "gemeinsam": "Beide sehen weich und bauschig aus.",
-    "falsch": ["Beide sind hart wie Stein.", "Beide liegen nachts im Bett.", "Beide sind aus Federn genäht."],
+    "falsch": ["Beide liegen auf dem Sofa.", "Beide ziehen am Himmel.", "Beide bringen Regen."],
     "wirkung": "Man sieht genauer, wie weich die Wolke aussieht.",
     "wirkungFalsch":
       [
@@ -44,7 +44,7 @@
     "steigerung": "Der Schnee ist heute tiefer als gestern",
     "neben": "Auf dem Sofa liegt eine Decke",
     "gemeinsam": "Beide bedecken alles, was darunter liegt.",
-    "falsch": ["Beide sind kalt und nass.", "Beide kann man waschen.", "Beide sind immer weiß."],
+    "falsch": ["Beide kann man waschen.", "Beide schmelzen in der Sonne.", "Beide liegen auf dem Bett."],
     "wirkung": "Man sieht genauer, wie der Schnee alles zudeckt.",
     "wirkungFalsch":
       [
@@ -63,7 +63,7 @@
     "steigerung": "Seine Hände sind größer als meine",
     "neben": "Im Glas schwimmt ein Stück Eis",
     "gemeinsam": "Beide sind sehr kalt.",
-    "falsch": ["Beide sind durchsichtig.", "Beide schmecken süß.", "Beide sind aus Wasser."],
+    "falsch": ["Beide haben fünf Finger.", "Beide sind durchsichtig.", "Beide schmelzen in der Sonne."],
     "wirkung": "Man spürt genauer, wie kalt die Hände sind.",
     "wirkungFalsch":
       [
@@ -82,7 +82,7 @@
     "steigerung": "Mein Bruder ist älter als ich",
     "neben": "Im Garten kriecht ein Wurm",
     "gemeinsam": "Beide stecken immer tief in Büchern.",
-    "falsch": ["Beide sind lang und dünn.", "Beide leben in der Erde.", "Beide haben keine Beine."],
+    "falsch": ["Beide graben in der Erde.", "Beide gehen zur Schule.", "Beide haben keine Beine."],
     "wirkung": "Man sieht genauer, wie viel der Bruder liest.",
     "wirkungFalsch":
       [
@@ -101,7 +101,7 @@
     "steigerung": "Das neue Auto ist teurer als das alte",
     "neben": "Im Winter rollt eine Lawine ins Tal",
     "gemeinsam": "Beide sind eine große Masse, die kaum aufzuhalten ist.",
-    "falsch": ["Beide sind aus Schnee.", "Beide sind ganz leise.", "Beide fahren auf vier Rädern."],
+    "falsch": ["Beide sind aus Schnee.", "Beide haben vier Räder.", "Beide rutschen den Berg hinab."],
     "wirkung": "Man sieht genauer, wie dicht die Autos drängen.",
     "wirkungFalsch":
       [
@@ -120,7 +120,7 @@
     "steigerung": "Die Wiese ist breiter als der Weg",
     "neben": "Im Sommer fahren wir ans Meer",
     "gemeinsam": "Beide sind so weit, dass man kein Ende sieht.",
-    "falsch": ["Beide sind salzig.", "Beide sind tief und dunkel.", "Beide sind voller Fische."],
+    "falsch": ["Beide sind voller Fische.", "Beide duften süß.", "Beide sind salzig."],
     "wirkung": "Man sieht genauer, wie viele Blumen dort blühen.",
     "wirkungFalsch":
       [
@@ -139,7 +139,7 @@
     "steigerung": "Die Straße ist länger als der Schulweg",
     "neben": "Im Flur hängt ein Spiegel",
     "gemeinsam": "Beide glänzen und werfen ein Bild zurück.",
-    "falsch": ["Beide hängen an der Wand.", "Beide sind aus Teer.", "Beide kann man befahren."],
+    "falsch": ["Beide hängen an der Wand.", "Auf beiden fahren Autos.", "Beide sind aus Glas."],
     "wirkung": "Man sieht genauer, wie stark die Straße glänzt.",
     "wirkungFalsch":
       [
@@ -158,7 +158,7 @@
     "steigerung": "Die Laterne ist höher als der Zaun",
     "neben": "Vor dem Tor steht ein Wächter",
     "gemeinsam": "Beide stehen still und passen die ganze Nacht auf.",
-    "falsch": ["Beide tragen eine Uniform.", "Beide sind aus Glas.", "Beide schlafen am Abend."],
+    "falsch": ["Beide tragen eine Uniform.", "Beide machen nachts Licht.", "Beide gehen auf und ab."],
     "wirkung": "Man sieht genauer, wie still die Laterne wacht.",
     "wirkungFalsch":
       [
@@ -177,7 +177,7 @@
     "steigerung": "Ihr Haar ist länger als meins",
     "neben": "Im Safe liegt Gold",
     "gemeinsam": "Beide glänzen hell und gelb.",
-    "falsch": ["Beide sind hart und schwer.", "Beide kosten viel Geld.", "Beide kommen aus dem Berg."],
+    "falsch": ["Beide kosten sehr viel Geld.", "Beide wachsen jeden Tag.", "Beide kommen aus dem Berg."],
     "wirkung": "Man sieht genauer, wie hell das Haar glänzt.",
     "wirkungFalsch":
       [

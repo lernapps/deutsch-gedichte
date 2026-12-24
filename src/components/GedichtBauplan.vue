@@ -22,7 +22,11 @@ const soll = [1, 2, 3, 4, 1];
 const anzahl = computed(() => (props.modus === "elfchen" ? 5 : (props.vorbild?.length ?? 0)));
 const titel = ref("");
 const verse = ref<string[]>([]);
-const stehen = computed(() => verse.value.filter((v) => zaehle(v ?? "") > 0).length);
+const stehen = computed(
+  () =>
+    verse.value.filter((v, i) => (props.modus === "elfchen" ? zaehle(v ?? "") === soll[i] : zaehle(v ?? "") > 0))
+      .length,
+);
 </script>
 
 <template>
@@ -48,7 +52,7 @@ const stehen = computed(() => verse.value.filter((v) => zaehle(v ?? "") > 0).len
         </span>
       </li>
     </ol>
-    <p>{{ t("bauplan.stand", { ist: stehen, soll: anzahl }) }}</p>
+    <p>{{ t(modus === "elfchen" ? "bauplan.standElf" : "bauplan.stand", { ist: stehen, soll: anzahl }) }}</p>
     <p class="hinweis">{{ t("bauplan.hinweis") }}</p>
   </div>
 </template>
