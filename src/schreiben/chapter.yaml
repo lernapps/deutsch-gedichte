@@ -2,3 +2,9 @@
 title: Gedichte schreiben
 summary: Das leere Raster wird dein Bauplan. Du schreibst ein Elfchen und ein Parallelgedicht.
 pages: [elfchen, parallelgedicht]
+selfAssessment:
+  pages:
+    - exercises:
+        - /schreiben/elfchen/#el-pruefen-1
+        - /schreiben/elfchen/#el-pruefen-2
+        - /schreiben/parallelgedicht/#pg-weiter

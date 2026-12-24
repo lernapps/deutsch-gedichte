@@ -65,8 +65,8 @@ Eichendorff „Mondnacht“, Claudius „Abendlied“ (erste Strophe). Übungsve
 ## Adding a chapter or round
 
 1. Baustein auf der Karte prüfen. 2. Seite nach „Content structure“ in `src/<kapitel>/`, in `chapter.yaml` und
-`app.yaml` eintragen. 3. Wörter nur in `src/data/`. 4. Tests der Komponente über viele Seeds, `npx --no -- lernapps
-check`. 5. Commit.
+`app.yaml` eintragen. 3. Wörter nur in `src/data/`. 4. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. 5. Tests der Komponente über viele Seeds, `npx --no -- lernapps
+check`. 6. Commit.
 
 ## Rules learned from mistakes
 

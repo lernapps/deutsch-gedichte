@@ -2,3 +2,11 @@
 title: Reimformen
 summary: Reime folgen einem Muster. Du erkennst Paarreim, Kreuzreim und umarmenden Reim und baust Strophen selbst.
 pages: [reimformen, strophen-bauen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /reimformen/reimformen/#rf-form-2
+        - /reimformen/reimformen/#rf-buchstaben
+    - exercises:
+        - /reimformen/strophen-bauen/#sb-luecke-2
+        - /reimformen/strophen-bauen/#sb-tausch-2

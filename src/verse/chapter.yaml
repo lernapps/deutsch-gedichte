@@ -2,3 +2,11 @@
 title: Vers, Strophe, Reim
 summary: Du liest das Raster eines Gedichts. Eine Zeile ist ein Vers, ein Block ist eine Strophe, und am Versende steht der Reim.
 pages: [das-brauchst-du, verse-strophen, reime]
+selfAssessment:
+  pages:
+    - exercises:
+        - /verse/verse-strophen/#vs-zaehlen-2
+        - /verse/verse-strophen/#vs-zaehlen-3
+    - exercises:
+        - /verse/reime/#re-buchstaben
+        - /verse/reime/#re-fast-2
