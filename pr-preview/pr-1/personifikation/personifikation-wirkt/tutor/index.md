@@ -65,7 +65,7 @@ müde oder fröhlich.
 
 ### Ein Kuss in der Nacht
 
-Markiere in der ersten Strophe von „Mondnacht“, was Himmel und Erde tun, als wären sie Menschen. Der Satz mit „als hätt’“ ist ein Vergleich, und darin steckt eine Personifikation, denn der Himmel küsst.
+Markiere in der ersten Strophe von „Mondnacht“, was Himmel und Erde tun, als wären sie Menschen. Der Satz mit „als hätt’“ ist ein Vergleich, und darin steckt eine Personifikation.
 
 - Aufgabe `pw-markieren` (unten)
 
@@ -118,7 +118,7 @@ Zum Schluss findest du Bilder aller drei Arten in einem Gedicht.
 
 ### Aufgabe pw-kuss
 
-- Aufgabe: Der Himmel küsst die Erde „still“. Wie wirkt die Nacht dadurch?
+- Aufgabe: In „Mondnacht“ tut der Himmel etwas „still“. Wie wirkt die Nacht dadurch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ wild und laut – „still“ sagt das Gegenteil.
