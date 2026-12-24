@@ -27,7 +27,7 @@
       [
         { "id": "ge-k1", "text": "Ich stelle mir vor, wer die Zeilen später liest.", "stationen": [1] },
         { "id": "ge-k2", "text": "Ich entscheide, ob es um den Hund oder den Herbst geht.", "stationen": [1, 2] },
-        { "id": "ge-k3", "text": "Ich zähle, wie viele Zeilen das Vorbild hat.", "stationen": [2] },
+        { "id": "ge-k3", "text": "Ich schaue nach, wie viele Zeilen mein Gedicht haben soll.", "stationen": [2] },
         { "id": "ge-k4", "text": "Auf einem Zettel sammle ich Einfälle.", "stationen": [2] },
         { "id": "ge-k5", "text": "Vers für Vers setze ich meine Sätze ein.", "stationen": [3] },
         { "id": "ge-k6", "text": "Über die Verse kommt ein Name für das Ganze.", "stationen": [3, 4] },
