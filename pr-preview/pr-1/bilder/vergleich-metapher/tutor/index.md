@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Sprachliche Bilder erkennen und Vergleich und Metapher unterscheiden.
 
-### Ein Käse am Himmel
+### Eine weiße Decke
 
 Nach dieser Seite erkennst du, ob ein Satz vergleicht oder ein Bild an die Stelle einer Sache setzt.
 
@@ -96,14 +96,14 @@ Suche die Bilder jetzt in vier Versen.
 
 ### Aufgabe vm-probe
 
-- Aufgabe: „Der Mond ist ein Käse am Himmel.“ Was ist damit gemeint?
+- Aufgabe: „Der Schnee ist eine weiße Decke.“ Was ist damit gemeint?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Mond besteht wirklich aus Käse. – Das glaubt niemand. Der Satz malt nur ein Bild.
-  - ✓ Der Mond sieht rund und gelb aus wie Käse. – Der Käse steht für das Aussehen des Mondes. So ein Bild heißt Metapher.
-  - ✗ Neben dem Mond liegt ein Käse. – Es geht nur um eine Sache, den Mond.
-- Lösung: Der Mond sieht rund und gelb aus wie Käse.
-- Erklärung: Das Bild „Käse“ steht an der Stelle von etwas, das der Mond ist, nämlich rund und gelb.
+  - ✗ Aus dem Schnee wurde Stoff. – Das glaubt niemand. Der Satz malt nur ein Bild.
+  - ✓ Der Schnee deckt alles zu, wie ein Tuch. – Die Decke steht dafür, dass alles bedeckt ist. So ein Bild heißt Metapher.
+  - ✗ Neben dem Schnee liegt eine Decke. – Es geht nur um eine Sache, den Schnee.
+- Lösung: Der Schnee deckt alles zu, wie ein Tuch.
+- Erklärung: Das Bild „Decke“ steht an der Stelle von etwas, das der Schnee tut, er deckt alles zu.
 - Link: [../?via=tutor#vm-probe](../?via=tutor#vm-probe)
 
 ### Aufgabe vm-mond

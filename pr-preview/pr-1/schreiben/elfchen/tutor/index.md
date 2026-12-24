@@ -47,11 +47,11 @@ Prüfen, ob ein Text ein Elfchen ist, und selbst eines schreiben.
 
 Nach dieser Seite kannst du ein Elfchen prüfen und selbst eines schreiben. Lies dieses hier.
 
-> Grün  
-> die Gurke  
-> tanzt im Regen  
-> ich lache mit ihr  
-> Gurkenwalzer
+> Gelb  
+> die Sonne  
+> wärmt den Garten  
+> ich sitze im Gras  
+> Sommertag
 >
 > – Für diese App geschrieben
 
@@ -69,7 +69,7 @@ So baust du ein Elfchen:
 
 **Merke: Typischer Fehler**
 
-„Gurkenwalzer“ ist ein Wort, auch wenn zwei darin stecken. „Ein Walzer“ sind zwei Wörter.
+„Sommertag“ ist ein Wort, auch wenn zwei darin stecken. „Ein Tag“ sind zwei Wörter.
 
 ### Elfchen prüfen
 
@@ -96,7 +96,7 @@ Interaktiv: Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei W
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ 2, 2, 3, 3, 1 – Im ersten Vers steht nur ein Wort.
   - ✓ 1, 2, 3, 4, 1 – Zusammen sind es elf Wörter. Daher der Name Elfchen.
-  - ✗ 1, 2, 4, 3, 1 – „tanzt im Regen“ sind drei Wörter, „ich lache mit ihr“ sind vier.
+  - ✗ 1, 2, 4, 3, 1 – „wärmt den Garten“ sind drei Wörter, „ich sitze im Gras“ sind vier.
 - Lösung: 1, 2, 3, 4, 1
 - Erklärung: Ein Elfchen hat fünf Verse mit 1, 2, 3, 4 und 1 Wort.
 - Link: [../?via=tutor#el-probe](../?via=tutor#el-probe)
