@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "verse/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/epik-lyrik-dramatik"
+    },
+    {
+      "path": "verse/verse-strophen/",
+      "title": "Verse und Strophen",
+      "competencies": [
+        "vers-strophe-reim"
+      ]
+    }
+  ]
+}
