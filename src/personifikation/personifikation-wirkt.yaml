@@ -161,7 +161,7 @@ blocks:
                       [
                         { "vers": 0, "von": 2, "bis": 2, "art": "personifikation" },
                         { "vers": 1, "von": 4, "bis": 6, "art": "vergleich" },
-                        { "vers": 2, "von": 3, "bis": 6, "art": "vergleich" },
+                        { "vers": 2, "von": 4, "bis": 6, "art": "vergleich" },
                       ],
                   },
               }
@@ -169,7 +169,7 @@ blocks:
             - { seed: 1, answer: { "bilder": [] } }
       - type: multiple-choice
         id: pw-begruenden
-        text: "„Die alte Weide lässt den Kopf hängen und seufzt.“ Ein Kind sagt: „Die Weide wirkt traurig und müde.“ Welche Begründungen passen?"
+        text: "„Die alte Weide lässt den Kopf hängen und seufzt.“ Ein Kind sagt: „Die Weide wirkt traurig und müde.“ Kreuze alle Begründungen an, die passen."
         options:
           - text: Wer den Kopf hängen lässt, hat keine Kraft oder keinen Mut.
             correct: true

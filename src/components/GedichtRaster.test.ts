@@ -75,9 +75,10 @@ test("Bild: jedes Bild hat seinen Kern im Vers, zu kurz und der ganze lange Vers
       const v = task.verse[m.vers];
       const kern = v?.kern;
       if (!v || !kern) return false;
-      const mehr = kern[0];
+      const vorher = kern[0];
+      const nachher = m.bis - kern[1];
       const ganz = m.bis + 1 === v.text.split(" ").length;
-      return mehr + (m.bis - kern[1]) <= (ganz ? 1 : 2);
+      return vorher <= 3 && nachher <= 1 && (!ganz || vorher + nachher <= 1);
     });
     expect(check(task, { bilder: weit })).toBe(erlaubt);
     const alles = loesung.bilder.map((m) => ({
@@ -88,6 +89,7 @@ test("Bild: jedes Bild hat seinen Kern im Vers, zu kurz und der ganze lange Vers
     const lang = alles.some((m, i) => m.bis - ((loesung.bilder[i]?.bis ?? 0) - (loesung.bilder[i]?.von ?? 0)) >= 2);
     if (lang) expect(check(task, { bilder: alles })).toBe(false);
     const kurz = loesung.bilder.map((m) => ({ ...m, bis: m.von }));
-    expect(check(task, { bilder: kurz })).toBe(false);
+    // Ein Bild aus nur einem Wort lässt sich nicht kürzen.
+    if (loesung.bilder.some((m) => m.bis > m.von)) expect(check(task, { bilder: kurz })).toBe(false);
   }
 });

@@ -249,10 +249,10 @@ blocks:
         id: re-ordnen
         text: Bring die Verse in die richtige Reihenfolge. Es sind zwei Paarreime, und die Sätze ergeben eine Geschichte.
         items:
-          - Der Igel wacht am Abend auf,
-          - er reckt sich und beginnt den Lauf.
+          - Der Igel wacht am Abend auf
+          - und schnuppert in die Luft darauf
           - Dann findet er im Gras den Wurm
-          - und frisst ihn auf noch vor dem Sturm.
+          - und frisst ihn noch vor Wind und Sturm
         explanation: Reimwörter stehen in Nachbarversen, und „Dann“ und „und“ zeigen, was danach kommt.
       - type: open-task
         id: re-eigene

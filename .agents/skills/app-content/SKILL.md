@@ -58,8 +58,8 @@ Reim“. Ein Vergleich im Sinn der App ist bildhaft (anderer Bereich: „wie“,
 
 - Feste Fragen wechseln die Art: `ordering` (Verse ordnen: `reime`, `strophen-bauen`), `matching` (Metapher und
   Bedeutung: `bilder-wirken`), `multiple-choice` (Deutung mit Begründung: `personifikation-wirkt`).
-- Markieren hat Grenzen: `GedichtRaster` bild höchstens zwei Wörter mehr als das Bild; K-16 `share` 0.5 bei einem
-  Wort, 0.6 bei einer Wortgruppe.
+- Markieren hat Grenzen: `GedichtRaster` bild bis drei Wörter davor und eines danach; K-16 `share` 0.5 bei einem
+  Wort, 0.8 bei einer Wortgruppe. `kern` in `saetze` ist das kleinste Wort, das das Bild macht (ohne Artikel).
 
 ## Figures
 

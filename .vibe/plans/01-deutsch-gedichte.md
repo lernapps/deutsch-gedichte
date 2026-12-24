@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 0
-failedChecks: { checks-pass: 7 }
+failedChecks: { checks-pass: 8 }
 ---
 
 # Plan: deutsch-gedichte, first version

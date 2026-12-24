@@ -44,7 +44,7 @@
     "art": "vergleich",
     "stufe": 2,
     "satz": "Der See liegt still, als ob er aus Glas wäre",
-    "kern": "als ob er aus Glas wäre",
+    "kern": "als ob er aus Glas",
     "grund": "„als ob“ vergleicht den stillen See mit Glas.",
   }
 - {
@@ -52,7 +52,7 @@
     "art": "vergleich",
     "stufe": 3,
     "satz": "Mein Fahrrad ist schneller als der Wind",
-    "kern": "schneller als der Wind",
+    "kern": "als der Wind",
     "grund": "Hier wird das Rad mit etwas aus einem anderen Bereich verglichen, dem Wind. Das ist ein bildhafter Vergleich.",
   }
 - {
@@ -76,7 +76,7 @@
     "art": "metapher",
     "stufe": 1,
     "satz": "Der Mond ist ein Käse am Himmel",
-    "kern": "ein Käse",
+    "kern": "Käse",
     "grund": "Der Mond ist in Wirklichkeit kein Käse, und kein Vergleichswort steht da.",
   }
 - {
@@ -92,7 +92,7 @@
     "art": "metapher",
     "stufe": 1,
     "satz": "Der Schnee ist eine weiße Decke",
-    "kern": "eine weiße Decke",
+    "kern": "weiße Decke",
     "grund": "Der Schnee ist keine Decke aus Stoff. Das Bild steht an der Stelle der Sache, ohne „wie“.",
   }
 - {
@@ -100,7 +100,7 @@
     "art": "metapher",
     "stufe": 2,
     "satz": "Auf der Autobahn steht eine Blechlawine",
-    "kern": "eine Blechlawine",
+    "kern": "Blechlawine",
     "grund": "Eine Lawine ist aus Schnee. Hier steht das Bild für die vielen Autos, ohne „wie“.",
   }
 - {
@@ -108,7 +108,7 @@
     "art": "metapher",
     "stufe": 2,
     "satz": "Vor uns liegt ein Meer aus Blumen",
-    "kern": "ein Meer aus Blumen",
+    "kern": "Meer",
     "grund": "Es ist kein Meer da. „Meer“ steht für sehr viele Blumen.",
   }
 - {
@@ -116,7 +116,7 @@
     "art": "metapher",
     "stufe": 2,
     "satz": "Mein Bruder ist ein Bücherwurm",
-    "kern": "ein Bücherwurm",
+    "kern": "Bücherwurm",
     "grund": "Der Bruder ist kein Wurm. Das Bild sagt: Er liest sehr viel.",
   }
 - {
@@ -124,7 +124,7 @@
     "art": "metapher",
     "stufe": 3,
     "satz": "Die Straße ist am Morgen ein Spiegel",
-    "kern": "ein Spiegel",
+    "kern": "Spiegel",
     "grund": "Die Straße ist kein Spiegel. Sie glänzt so, und „wie“ fehlt.",
   }
 - {
@@ -132,7 +132,7 @@
     "art": "metapher",
     "stufe": 3,
     "satz": "Im Zimmer brennt ein Feuerwerk der Farben",
-    "kern": "ein Feuerwerk der Farben",
+    "kern": "Feuerwerk",
     "grund": "Kein Feuerwerk ist im Zimmer. Das Bild steht für die vielen Farben.",
   }
 - {
@@ -164,7 +164,7 @@
     "art": "personifikation",
     "stufe": 2,
     "satz": "Der alte Baum streckt müde seine Arme aus",
-    "kern": "streckt müde seine Arme",
+    "kern": "streckt",
     "grund": "Ein Baum hat keine Arme und ist nicht müde.",
   }
 - {
@@ -180,7 +180,7 @@
     "art": "personifikation",
     "stufe": 2,
     "satz": "Der Nebel tastet sich durch die Gassen",
-    "kern": "tastet sich",
+    "kern": "tastet",
     "grund": "Sich vorwärtstasten kann nur, wer Hände hat und sucht.",
   }
 - {
@@ -308,7 +308,7 @@
     "art": "metapher",
     "stufe": 2,
     "satz": "Unser Garten ist ein Dschungel",
-    "kern": "ein Dschungel",
+    "kern": "Dschungel",
     "grund": "Der Garten ist kein Dschungel, und „wie“ fehlt.",
   }
 - {
@@ -316,7 +316,7 @@
     "art": "metapher",
     "stufe": 3,
     "satz": "Der Himmel ist heute ein blaues Zelt",
-    "kern": "ein blaues Zelt",
+    "kern": "blaues Zelt",
     "grund": "Der Himmel ist kein Zelt, und „wie“ fehlt.",
   }
 - {
@@ -324,7 +324,7 @@
     "art": "personifikation",
     "stufe": 1,
     "satz": "Der Mond guckt neugierig ins Zimmer",
-    "kern": "guckt neugierig",
+    "kern": "guckt",
     "grund": "Neugierig gucken ist etwas, das Menschen tun. Der Mond hat keine Augen.",
   }
 - {

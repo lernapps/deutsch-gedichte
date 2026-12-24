@@ -254,13 +254,16 @@ const gleichesMuster = (verse: Vers[], buchstaben: string[] | undefined): boolea
 const markenStimmen = (soll: number[], ist: number[] | undefined): boolean =>
   ist !== undefined && soll.slice(0, -1).every((m, i) => (ist[i] ?? 0) === m);
 
-/** Höchstens zwei Wörter mehr als das Bild, und nicht der ganze Vers, wenn er zwei Wörter länger ist. */
+/**
+ * Vor dem Bild zählen Wer und Was noch dazu (bis drei Wörter), danach höchstens eines. Der ganze Vers gilt nur, wenn er
+ * höchstens ein Wort länger ist als das Bild.
+ */
 const zuWeit = (m: Mark, v: BildVers): boolean => {
   if (v.kern === undefined) return false;
-  const bild = v.kern[1] - v.kern[0] + 1;
-  const mehr = m.bis - m.von + 1 - bild;
+  const vorher = v.kern[0] - m.von;
+  const nachher = m.bis - v.kern[1];
   const ganz = m.bis - m.von + 1 === woerter(v.text).length;
-  return mehr > 2 || (ganz && mehr > 1);
+  return vorher > 3 || nachher > 1 || (ganz && vorher + nachher > 1);
 };
 
 const deckt = (m: Mark, v: BildVers): boolean =>

@@ -61,10 +61,10 @@ blocks:
           tasks:
             - task: Markiere in der letzten Strophe den Vergleich.
               category: Vergleich
-              share: 0.6
+              share: 0.8
               passages:
                 - Als flöge sie nach Haus
-            - task: Markiere in der letzten Strophe das Wort, mit dem die Seele wie ein Vogel wird.
+            - task: Markiere in der letzten Strophe das Nomen für etwas, das sonst ein Vogel hat und hier die Seele.
               category: Metapher
               share: 0.5
               passages:
@@ -154,7 +154,7 @@ blocks:
                   {
                     "bilder":
                       [
-                        { "vers": 2, "von": 5, "bis": 6, "art": "metapher" },
+                        { "vers": 2, "von": 6, "bis": 6, "art": "metapher" },
                         { "vers": 3, "von": 3, "bis": 5, "art": "vergleich" },
                       ],
                   },
