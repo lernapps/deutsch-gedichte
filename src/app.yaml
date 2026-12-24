@@ -4,8 +4,7 @@ subject: deutsch
 title: Gedichte
 intro: |
   Wie ist ein Gedicht gebaut? Hier liegt es als Raster vor dir, wie ein Röntgenbild: Jeder Vers ist eine Zeile, jede
-  Strophe ein Block. Du zählst sie, setzt Buchstaben an die Reime und findest sprachliche Bilder. Am Ende wird das
-  leere Raster zum Bauplan, und du schreibst selbst ein Gedicht.
+  Strophe ein Block. Du zählst sie, findest die Reime und die Bilder aus Wörtern. Am Ende schreibst du selbst ein Gedicht.
 languages: [de]
 chapters: [verse]
 sources:

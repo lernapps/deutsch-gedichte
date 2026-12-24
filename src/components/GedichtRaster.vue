@@ -57,7 +57,7 @@ watch(
 function zaehlen(): void {
   const v = Number(verse.value);
   const s = Number(strophen.value);
-  emit("answer", verse.value !== "" && strophen.value !== "" ? { verse: v, strophen: s } : undefined);
+  emit("answer", v >= 1 && s >= 1 ? { verse: v, strophen: s } : undefined);
 }
 
 function teilen(i: number): void {

@@ -1,17 +1,14 @@
 # Texte der Übungskomponenten.
-- {
-    "id": "zaehlen.aufgabe",
-    "text": "Zähle die Verse und die Strophen. Ein Vers ist eine Zeile im Gedicht, eine Strophe ein Block aus Zeilen.",
-  }
+- { "id": "zaehlen.aufgabe", "text": "Zähle die Verse und die Strophen." }
 - { "id": "zaehlen.verse", "text": "Verse" }
 - { "id": "zaehlen.strophen", "text": "Strophen" }
 - {
     "id": "zaehlen.falschVerse",
-    "text": "Du zählst {zahl} Verse. Ein Vers ist genau eine Zeile: Ein Satz kann über zwei Verse laufen, und in einem Vers können zwei Sätze stehen. Zähle Zeilen, nicht Sätze.",
+    "text": "Bei den Versen hast du {zahl} eingetragen. Ein Vers ist genau eine Zeile: Ein Satz kann über zwei Verse laufen, und in einem Vers können zwei Sätze stehen. Zähle Zeilen, nicht Sätze.",
   }
 - {
     "id": "zaehlen.falschStrophen",
-    "text": "Du zählst {zahl} Strophen. Eine neue Strophe beginnt nach einer Leerzeile.",
+    "text": "Bei den Strophen hast du {zahl} eingetragen. Eine neue Strophe beginnt nach einer Leerzeile.",
   }
 - { "id": "zaehlen.offen", "text": "Trag beide Zahlen ein." }
 - {

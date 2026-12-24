@@ -10,11 +10,12 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: Was ist eine Zeile?
+    title: Satz oder Vers?
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du Verse und Strophen eines Gedichts zählen. Lies zuerst dieses kleine Gedicht.
+          Nach dieser Seite kannst du die Verse und Strophen eines Gedichts zählen. Was ein Vers ist, findest du an diesem
+          kleinen Gedicht heraus.
       - type: quote
         text: |
           Die Ente watschelt heute  
@@ -32,9 +33,9 @@ blocks:
           - text: Zwei Verse, denn es sind zwei Zeilen.
             correct: true
             info: Ein Vers ist eine Zeile. Der Satz läuft über zwei Verse.
-          - text: Sechs Verse, denn jedes Wort zählt.
+          - text: Keinen Vers, denn die Zeilen reimen sich nicht.
             correct: false
-            info: Ein Vers ist eine ganze Zeile, kein einzelnes Wort.
+            info: Ein Vers muss sich nicht reimen. Jede Zeile eines Gedichts ist ein Vers.
         explanation: Ein Vers ist eine Zeile im Gedicht, auch wenn ein Satz darüber hinaus weiterläuft.
   - type: section
     id: regel
@@ -57,24 +58,37 @@ blocks:
     blocks:
       - type: text
         text: |
-          Sieh dir das Gedicht „Die drei Spatzen“ an. Wie viele Blöcke siehst du? Die Zahlen am Rand zählen die Verse.
+          Lies „Die drei Spatzen“. Die Zahlen am Rand zählen die Verse. Wenn du willst, markierst du die Sätze: Wo
+          fängt einer an, und wo hört er auf? „Obendrüber“ heißt oben darüber, „Gepoch“ ist das Klopfen.
       - type: vue-component
         id: vs-lesen
         component: TextReader
         props:
           id: die-drei-spatzen
           name: Die drei Spatzen von Christian Morgenstern
-          numberEvery: 2
+          numberEvery: 1
           categories:
-            - { id: reimwort, name: Reimwort }
+            - { id: satz, name: Satz }
           text: { file: die-drei-spatzen }
           credit: { file: die-drei-spatzen, as: credit }
         nojs: { file: die-drei-spatzen }
-      - type: true-false
+      - type: single-choice
         id: vs-spatzen
-        text: "„Die drei Spatzen“ hat fünf Strophen, und jede Strophe hat zwei Verse."
-        answer: true
-        explanation: Zwischen den Zweiergruppen steht jeweils eine Leerzeile. Fünf mal zwei sind zehn Verse.
+        text: In welcher Strophe der „Drei Spatzen“ stehen zwei Sätze?
+        options:
+          - text: In der ersten Strophe
+            correct: false
+            info: Die erste Strophe ist ein einziger Satz über zwei Verse.
+          - text: In der zweiten Strophe
+            correct: false
+            info: Die zweite Strophe ist ein einziger Satz über zwei Verse.
+          - text: In der dritten Strophe
+            correct: false
+            info: Die dritte Strophe ist ein einziger Satz über zwei Verse.
+          - text: In der vierten Strophe
+            correct: true
+            info: "„Sie rücken zusammen dicht an dicht.“ und „So warm wie der Hans hats niemand nicht.“ sind zwei Sätze."
+        explanation: Sätze enden mit einem Punkt, Verse am Zeilenende. Beides muss nicht zusammenfallen.
   - type: section
     id: uebung
     title: Zählen
@@ -98,7 +112,7 @@ blocks:
             - seed: 1
               answer: { verse: 1, strophen: 1 }
       - type: text
-        text: Jetzt laufen Sätze über zwei Verse. Lass dich nicht von den Punkten täuschen.
+        text: Jetzt läuft auch mal ein Satz über zwei Verse. Zähle Zeilen, nicht Sätze.
       - type: vue-component
         id: vs-zaehlen-2
         component: GedichtRaster
@@ -146,5 +160,5 @@ blocks:
           Am Morgen kräht der Hahn so laut,
           dass niemand weiterschläft.
 
-          Ich ziehe mir die Socken an
-          und suche meinen Schuh.
+          Ich suche meinen Schuh.
+          Die Katze schläft darin.

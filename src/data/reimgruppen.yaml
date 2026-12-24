@@ -24,7 +24,12 @@
 - {
     "id": "baum",
     "verse":
-      ["Die Eule sitzt im Baum", "Der Dackel hat im Traum", "Die Wanne ist voll Schaum", "Das Sofa braucht viel Raum"],
+      [
+        "Die Eule sitzt im Baum",
+        "Der Dackel bellt im Traum",
+        "Die Wanne ist voll Schaum",
+        "Das Sofa braucht viel Raum",
+      ],
     "fast": ["Die Ziege springt am Zaun"],
   }
 - {
