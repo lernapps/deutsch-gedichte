@@ -8,12 +8,16 @@ scope: |
   Figuren brechen zu einer weiten Reise auf und geben unterwegs auf. Die App zählt nur, ob Verse dastehen und ungefähr
   so lang sind wie im Vorbild; Reim, Bild und Überschrift prüft das Kind mit der Checkliste.
 blocks:
+  - type: text
+    text: |
+      Dein Elfchen hatte einen Bauplan. Auch ein ganzes Gedicht kann dein Bauplan sein: Du behältst die Form und erzählst
+      etwas Eigenes, zum Beispiel für die Klassenzeitung.
   - type: section
     id: einstieg
     title: Gleiche Form, neue Wörter
     blocks:
       - type: text
-        text: Nach dieser Seite kannst du ein eigenes Gedicht nach einem Vorbild schreiben. Das Vorbild kennst du schon aus „Reime finden“.
+        text: Dieses Gedicht kennst du schon aus „Reime finden“. Sieh dir diesmal an, wie es gebaut ist.
       - type: vue-component
         id: pg-lesen
         component: TextReader
@@ -42,28 +46,20 @@ blocks:
         explanation: Die Form ist dreimal Paarreim, also aabbcc.
   - type: section
     id: regel
-    title: So baust du nach
+    title: Form behalten, Inhalt neu
     blocks:
+      - type: text
+        text: |
+          Die Ameisen brechen auf, bekommen unterwegs ein Problem und geben auf, in sechs Versen, von denen sich immer zwei
+          Nachbarn reimen. Beim Nachbauen behältst du genau das: die Zahl der Verse, ungefähr ihre Länge, die Paarreime und die
+          drei Schritte. Neu sind die Figuren, das Ziel und das Problem. Aus „In Hamburg lebten zwei Ameisen, / Die wollten nach
+          Australien reisen.“ wird zum Beispiel „Zwei Kinder aus der Stadt am Rhein, / die wollten einmal Forscher sein.“
+          Reimen sich die Nachbarn nicht mehr, hast du die Form verlassen.
+
+          **Merke: Die Form bleibt, die Wörter und die Geschichte sind deine.**
       - type: definition
         term: Parallelgedicht
         explanation: Ein eigenes Gedicht in der Form eines Vorbilds.
-      - type: text
-        text: "Eine passende Überschrift nennt, worum es geht, oder macht neugierig. Das Vorbild hat Paarreime. Es erzählt in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben."
-      - type: example
-        title: Die Form bleibt, die Wörter ändern sich
-        blocks:
-          - type: text
-            text: |
-              **Vorbild:** In Hamburg lebten zwei Ameisen, / Die wollten nach Australien reisen.
-
-              **Neu:** Zwei Kinder aus der Stadt am Rhein, / die wollten einmal Forscher sein.
-
-              Behalte: wer, wohin, was passiert, und den Reim am Ende der Nachbarverse.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: Wenn die Verse sich nicht mehr reimen, ist die Form verlassen. Lies laut und höre nach.
   - type: section
     id: uebung
     title: Die Form üben
@@ -151,27 +147,38 @@ blocks:
             - Dann auf den letzten Teil der Reise.
           texte: { data: meldungen }
         nojs: "Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie im Vorbild."
+  - type: section
+    id: anwenden
+    title: Miras Radtour
+    blocks:
       - type: open-task
-        id: pg-eigenes
+        id: pg-radtour
         task: |
-          Schreib dein Parallelgedicht mit Überschrift auf. Überarbeite es mit der Liste und baue ein Bild ein.
+          Mira schreibt dir: „Ich will unsere Radtour als Gedicht wie ‚Die Ameisen‘ in die Klassenzeitung bringen. Hilfst du?“
+
+          Miras Notiz: „Ben und ich, Sonntagfrüh los, wir wollten bis zum See. Hinter dem Dorf kam Regen, meine Kette sprang ab.
+          Wir sind umgekehrt. Zu Hause gab es Waffeln.“
+
+          Schreib das Gedicht mit Überschrift.
         points:
-          - { text: "Mein Gedicht hat sechs Verse wie das Vorbild.", source: /schreiben/parallelgedicht/#regel }
-          - { text: "Immer zwei Nachbarverse reimen sich.", source: /reimformen/reimformen/#regel }
-          - {
-              text: "Mein Gedicht geht in drei Schritten: Aufbruch, Problem unterwegs, Aufgeben.",
-              source: /schreiben/parallelgedicht/#regel,
-            }
-          - { text: "Es gibt ein sprachliches Bild.", source: /bilder/vergleich-metapher/#regel }
-          - { text: "Die Überschrift passt zum Gedicht.", source: /schreiben/parallelgedicht/#regel }
+          - text: |-
+              Aus Miras Notiz: Zwei brechen zum See auf, unterwegs kommen Regen oder die kaputte Kette, am Ende kehren sie um.
+            source: /schreiben/parallelgedicht/#regel
+          - text: |-
+              Es sind sechs Verse, und Vers 1 und 2, 3 und 4, 5 und 6 reimen sich jeweils rein.
+            source: /reimformen/reimformen/#regel
+          - text: |-
+              Ein Vers enthält ein sprachliches Bild, zum Beispiel „nass wie Fische“.
+            source: /bilder/vergleich-metapher/#regel
+          - text: |-
+              Die Überschrift nennt, worum es geht, oder macht neugierig.
+            source: /schreiben/parallelgedicht/#regel
         solution: |
-          Zum Beispiel:
+          **Nicht bis zum See**
 
-          **Die Forscher**
-
-          Zwei Kinder aus der Stadt am Rhein,\
-          die wollten einmal Forscher sein.\
-          Sie liefen mutig in den Wald,\
-          da wurde ihnen ziemlich kalt.\
-          Sie kehrten um, und das war klug,\
-          zu Haus war warmer Tee genug.
+          Zwei Freunde wollten an den See,\
+          sie radelten durch Gras und Klee.\
+          Da sprang die Kette ab, o Schreck,\
+          sie standen mitten tief im Dreck.\
+          Sie kehrten um, so nass wie Fische,\
+          und saßen bald am Küchentische.

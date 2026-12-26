@@ -8,14 +8,15 @@ scope: |
   Bild an die Stelle der Sache. Kein sprachliches Bild: Menschen, die menschlich handeln (Oma singt). Lesegedicht ist
   der Anfang des „Abendlieds“ von Matthias Claudius (der Wald „schweiget“).
 blocks:
+  - type: text
+    text: |
+      [Vergleich und Metapher](/bilder/vergleich-metapher/#regel) holen ein Bild aus einem anderen Bereich. Oft ist dieser
+      Bereich der Mensch: „Mein Wecker schreit mich an.“ So reden wir, wenn uns eine Sache vorkommt, als wollte sie etwas.
+      Geschichten und Gedichte machen dir damit Stimmung, und du kannst das auch.
   - type: section
     id: einstieg
     title: Wer seufzt da?
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite erkennst du, wann ein Ding in einem Gedicht wie ein Mensch handelt. Vergleich und Metapher
-          kennst du schon: [Vergleich oder Metapher?](/bilder/vergleich-metapher/#regel)
       - type: single-choice
         id: pf-probe
         text: „Die alte Tür seufzt beim Öffnen.“ Was ist an diesem Satz besonders?
@@ -34,23 +35,20 @@ blocks:
     id: regel
     title: Dinge wie Menschen
     blocks:
+      - type: text
+        text: |
+          Eine Tür hat keinen Mund und keine Sorgen, trotzdem „seufzt“ sie. Sie bekommt etwas, das nur Menschen tun. Das ist eine
+          Personifikation: eine besondere Art der Metapher, denn auch hier fehlt das Vergleichswort. Sobald etwas, das kein
+          Mensch ist, wie ein Mensch handelt oder fühlt, nennen wir das Bild Personifikation. Mit „wie“ oder „als ob“ ist es
+          zuerst ein Vergleich.
+
+          Zum Prüfen fragst du zweimal. Handelt hier ein Mensch? „Opa pfeift ein Lied“ ist keine Personifikation, denn Opa darf
+          pfeifen. Und kann das wirklich nur ein Mensch? „Der Hund bellt“ ist keine, denn bellen kann ein Hund.
+
+          **Merke: Kein Mensch handelt, und doch geschieht etwas Menschliches.**
       - type: definition
         term: Personifikation
         explanation: Ein Ding, eine Pflanze, ein Tier oder das Wetter tut oder fühlt etwas, das nur Menschen tun.
-      - type: table
-        caption: Drei Bilder vom Regen
-        header: [Satz, Art]
-        rows:
-          - [Der Regen prasselt wie tausend Trommeln., Vergleich]
-          - [Der Regen ist ein grauer Vorhang., Metapher]
-          - [Der Regen wäscht geduldig die Straße., Personifikation]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Opa pfeift ein Lied“ ist keine Personifikation. Opa ist ein Mensch und darf pfeifen. Frag: Ist das, was
-              handelt, ein Mensch?
   - type: section
     id: beispiel
     title: Ein stiller Wald

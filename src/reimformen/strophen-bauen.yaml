@@ -6,12 +6,14 @@ scope: |
   Zu einer gewünschten Reimform den passenden Vers finden (er reimt rein auf seinen Partnervers) und durch Tauschen
   zweier Verse eine Reimform in eine andere verwandeln. Paarreim aabb, Kreuzreim abab, umarmender Reim abba.
 blocks:
+  - type: text
+    text: |
+      Die drei Reimformen erkennst du. Jetzt baust du selbst: Wenn für eine Geburtstagskarte oder die Gedichtwand eine
+      Strophe in einer bestimmten Form her soll, musst du wissen, welcher Vers wohin gehört.
   - type: section
     id: einstieg
     title: Zwei Plätze wechseln
     blocks:
-      - type: text
-        text: Nach dieser Seite kannst du eine Strophe so bauen, dass sie eine bestimmte Reimform hat.
       - type: single-choice
         id: sb-probe
         text: Eine Strophe hat abba. Du vertauschst Vers 3 und Vers 4. Was entsteht?
@@ -28,22 +30,16 @@ blocks:
         explanation: Die Reimform hängt an der Reihenfolge der Verse.
   - type: section
     id: regel
-    title: So baust du
+    title: Vom Muster zur Strophe
     blocks:
-      - type: example
-        title: Schritt für Schritt
-        blocks:
-          - type: text
-            text: |
-              1. Schreib das Zielmuster auf, zum Beispiel a b b a.
-              2. Schau, welcher Vers den Partner braucht: Gleicher Buchstabe, gleicher Klang.
-              3. Prüfe laut: Klingt das Versende ab dem betonten Vokal wie beim Partner?
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein Vers, der nur fast klingt, sieht verlockend aus. „Haus“ und „Bauch“ sind kein Reim.
+      - type: text
+        text: |
+          Beim Tauschen ändert sich kein einziger Klang, nur die Reihenfolge, und trotzdem entsteht eine andere Form. Deshalb
+          schreibst du beim Bauen zuerst das Muster auf, zum Beispiel a b b a. Dann siehst du, welcher Platz welchen Partner
+          braucht. Fehlt ein Vers, muss er rein auf seinen Partner klingen. Ein Versende, das nur fast passt, wie „Haus“ und
+          „Bauch“, macht die Form kaputt.
+
+          **Merke: Erst das Muster, dann die Plätze, dann laut prüfen.**
   - type: section
     id: uebung
     title: Bauen und tauschen
@@ -124,21 +120,35 @@ blocks:
           - und holt sich dort den frischen Fisch
           - dann springt sie satt zum Fenster raus
         explanation: Beim umarmenden Reim schließen „Haus“ und „raus“ das Paar „Tisch“ und „Fisch“ ein. „Dort“ meint den Tisch.
+  - type: section
+    id: anwenden
+    title: Toms Strophe
+    blocks:
       - type: open-task
-        id: sb-eigene
+        id: sb-tom
         task: |
-          Schreib eine Strophe mit vier Versen im umarmenden Reim. Schreib hinter jeden Vers seinen Reimbuchstaben.
-        points:
-          - { text: Meine Strophe hat vier Verse., source: /verse/verse-strophen/#regel }
-          - {
-              text: "Vers 1 und Vers 4 reimen sich rein, Vers 2 und Vers 3 auch.",
-              source: /reimformen/reimformen/#regel,
-            }
-          - { text: Die Buchstaben heißen a b b a., source: /reimformen/reimformen/#regel }
-        solution: |
-          Zum Beispiel:
+          Für die Gedichtwand braucht Tom eine Strophe im **umarmenden** Reim. Er schickt dir seinen Entwurf: „Passt das so?“
 
-          Die Sonne scheint so warm, (a)\
-          wir laufen in den Wald, (b)\
-          dort ist es schön und kalt, (b)\
-          ein Korb hängt mir am Arm. (a)
+          Im Winter liegt der Schnee\
+          ganz dick auf unserm Dach.\
+          Ich koche heißen Tee\
+          und bleibe lange satt.
+
+          Schreib Tom, was er ändern muss, und schreib die fertige Strophe darunter.
+        points:
+          - text: |-
+              Vers 3 und Vers 4 müssen die Plätze tauschen, damit „Schnee“ und „Tee“ außen stehen.
+            source: /reimformen/strophen-bauen/#regel
+          - text: |-
+              „Dach“ und „satt“ klingen nur fast gleich, deshalb braucht Vers „und bleibe lange satt“ ein neues Ende.
+            source: /reimformen/strophen-bauen/#regel
+          - text: |-
+              In meiner Strophe reimen sich Vers 1 und 4 rein und Vers 2 und 3 auch, also a b b a.
+            source: /reimformen/strophen-bauen/#regel
+        solution: |
+          Tom, tausche Vers 3 und 4 und ändere das Wort „satt“: Es reimt sich nicht rein auf „Dach“. So geht es:
+
+          Im Winter liegt der Schnee\
+          ganz dick auf unserm Dach.\
+          Ich bleibe lange wach\
+          und koche heißen Tee.

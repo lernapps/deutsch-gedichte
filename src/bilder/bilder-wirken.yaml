@@ -7,45 +7,40 @@ scope: |
   Gemeinsamkeit hebt das Bild hervor: So wirkt es. Zum Beschreiben: Was wird verglichen? Was haben beide gemeinsam?
   Was sieht, hört oder fühlt man dadurch genauer? Lesegedicht ist die dritte Strophe von „Mondnacht“.
 blocks:
+  - type: text
+    text: |
+      Du erkennst Vergleich und Metapher. Aber warum nimmt man gerade dieses Bild? Wenn du deiner Oma vom Pausenhof
+      schreibst, entscheidet das Bild mit, was sie sich vorstellt.
   - type: section
     id: einstieg
-    title: Warum gerade dieses Bild?
+    title: Ein Hof, zwei Bilder
     blocks:
-      - type: text
-        text: Nach dieser Seite kannst du sagen, was ein sprachliches Bild dich sehen oder fühlen lässt.
       - type: single-choice
-        id: bw-probe
-        text: „Die Katze ist leise wie eine Feder.“ Was haben Katze und Feder hier gemeinsam?
+        id: bw-hof
+        text: "„Der Pausenhof ist ein Ameisenhaufen.“ – „Der Pausenhof ist ein Gefängnis.“ Beide Sätze meinen denselben Hof. Was ändert sich?"
         options:
-          - text: Beide machen kaum ein Geräusch.
+          - text: Die Größe, denn ein Haufen ist kleiner als ein Haus.
+            correct: false
+            info: Über die Größe sagen die Bilder hier nichts. Gemeint ist der Hof selbst.
+          - text: Was man sich vorstellt, Gewimmel oder Eingesperrtsein.
             correct: true
-            info: Die Feder fällt lautlos, die Katze schleicht lautlos.
-          - text: Beide haben ein weiches Fell.
+            info: Jedes Bild bringt etwas anderes mit, das du auf den Hof überträgst.
+          - text: Nur die Wörter, denn der Hof bleibt ja derselbe Ort.
             correct: false
-            info: Eine Feder hat kein Fell. Außerdem geht es um „leise“.
-          - text: Beide können hoch fliegen.
-            correct: false
-            info: Katzen fliegen nicht. Lies, was der Satz über die Katze sagt.
-        explanation: Die Gemeinsamkeit ist das, was der Satz hervorhebt.
+            info: Der Ort bleibt, aber du stellst ihn dir ganz verschieden vor.
+        explanation: Ein Bild lenkt, was man an einer Sache bemerkt.
   - type: section
     id: regel
-    title: In drei Schritten
+    title: Was das Bild hervorhebt
     blocks:
-      - type: example
-        title: „Die Turnhalle ist laut wie ein Bahnhof.“
-        blocks:
-          - type: text
-            text: |
-              1. **Was wird verglichen?** Die Turnhalle und ein Bahnhof.
-              2. **Was haben sie gemeinsam?** In beiden reden und rufen viele durcheinander.
-              3. **Was wirkt dadurch stärker?** Man hört richtig, wie laut es in der Halle ist.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Das Bild macht den Text schöner“ sagt noch nichts. Nenne, was man durch das Bild genauer sieht, hört oder
-              fühlt.
+      - type: text
+        text: |
+          Ein Bild bringt mehr mit als seinen Namen. Beim Ameisenhaufen denkst du an viele, die durcheinanderlaufen, beim
+          Gefängnis an Mauern und daran, dass man nicht hinausdarf. Was die Sache und das Bild gemeinsam haben sollen, hebt das
+          Bild hervor: Das ist seine Wirkung. Um sie zu beschreiben, fragst du drei Dinge: Was wird verglichen? Was haben beide
+          gemeinsam? Was sieht, hört oder fühlt man dadurch genauer? „Das Bild macht den Text schöner“ beantwortet keine davon.
+
+          **Merke: Nenne, was beide gemeinsam haben und was man dadurch genauer wahrnimmt.**
   - type: section
     id: beispiel
     title: Die Bilder markieren
@@ -64,7 +59,7 @@ blocks:
               share: 0.8
               passages:
                 - Als flöge sie nach Haus
-            - task: Markiere in der letzten Strophe das Nomen für etwas, das sonst ein Vogel hat und hier die Seele.
+            - task: Markiere in der letzten Strophe die Metapher.
               category: Metapher
               share: 0.5
               passages:
@@ -161,41 +156,35 @@ blocks:
               }
           rejected:
             - { seed: 1, answer: { "bilder": [] } }
+  - type: section
+    id: anwenden
+    title: Eine Mail an Oma
+    blocks:
       - type: open-task
-        id: bw-eigene
+        id: bw-mail
         task: |
-          Schreib zu etwas in deinem Zimmer einen Vergleich und eine Metapher. Schreib dazu in einem Satz, was man
-          dadurch genauer sieht oder fühlt.
+          Du schreibst deiner Oma über die neue Schule. Dir gefällt es dort: In der Pause ist viel los, und du hast schon Freunde
+          gefunden. Zwei Sätze stehen zur Wahl:
+
+          A: „Unser Pausenhof ist ein Jahrmarkt.“\
+          B: „Unser Pausenhof ist eine Baustelle.“
+
+          Schreib Oma zwei bis vier Sätze: Welcher Satz passt zu deiner Stimmung, und warum der andere nicht? Schreib dann einen
+          eigenen Vergleich für dein neues Klassenzimmer, das du gemütlich findest.
         points:
-          - { text: "Mein Vergleich hat „wie“, „als ob“ oder „als“.", source: /bilder/vergleich-metapher/#regel }
-          - { text: "Meine Metapher hat kein Vergleichswort.", source: /bilder/vergleich-metapher/#regel }
-          - { text: "Ich nenne, was die beiden gemeinsam haben.", source: /bilder/bilder-wirken/#regel }
-          - { text: "Ich sage, was man dadurch genauer sieht oder fühlt.", source: /bilder/bilder-wirken/#regel }
+          - text: |-
+              Ich wähle A: Jahrmarkt und Hof haben gemeinsam, dass viele Leute da sind, es laut ist und Spaß macht.
+            source: /bilder/bilder-wirken/#regel
+          - text: |-
+              B passt nicht: Bei einer Baustelle denkt Oma an Lärm, Dreck und Unfertiges, nicht an Freude und Freunde.
+            source: /bilder/bilder-wirken/#regel
+          - text: |-
+              Mein Vergleich für das Klassenzimmer hat ein Vergleichswort und nennt etwas, das gemütlich ist.
+            source: /bilder/vergleich-metapher/#regel
+          - text: |-
+              Ich sage, was Zimmer und Bild gemeinsam haben, zum Beispiel warm, weich oder sicher.
+            source: /bilder/bilder-wirken/#regel
         solution: |
-          Zum Beispiel:
-
-          **Vergleich:** Meine Lampe leuchtet wie eine kleine Sonne.
-
-          **Metapher:** Meine Lampe ist eine kleine Sonne auf dem Schreibtisch.
-
-          Beide leuchten warm und hell. So spürt man, wie gemütlich das Licht ist.
-      - type: open-task
-        id: bw-deuten
-        task: |
-          In „Mondnacht“ heißt es von der Seele: „Flog durch die stillen Lande, / Als flöge sie nach Haus.“ Beschreibe das
-          Bild in drei Schritten: Was wird verglichen? Was haben beide gemeinsam? Was fühlt man dadurch?
-        points:
-          - {
-              text: "Ich nenne beide Seiten: die Seele und etwas, das heimfliegt.",
-              source: /bilder/bilder-wirken/#regel,
-            }
-          - { text: "Ich sage, was sie gemeinsam haben.", source: /bilder/bilder-wirken/#regel }
-          - {
-              text: "Ich sage, was man dadurch fühlt, nicht nur, dass es schön ist.",
-              source: /bilder/bilder-wirken/#regel,
-            }
-        solution: |
-          Zum Beispiel:
-
-          Verglichen wird das Gefühl der Seele mit einem Flug nach Hause, etwa wie bei einem Vogel. Beide sind leicht
-          und wissen, wohin sie wollen. Man fühlt sich dadurch ruhig und geborgen, als käme man endlich an.
+          Liebe Oma, unser Pausenhof ist ein Jahrmarkt: Überall sind Leute, es wird gerufen und gelacht. Eine Baustelle wäre
+          falsch, da denkt man an Krach und Dreck. Unser Klassenzimmer ist gemütlich wie dein Sofa, denn dort fühle ich mich
+          wohl und sicher.

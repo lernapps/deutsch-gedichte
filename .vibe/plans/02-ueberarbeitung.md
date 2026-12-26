@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -34,6 +34,9 @@ Kinder wissen auf jeder Seite, wozu sie Vers, Reim und sprachliche Bilder lernen
 - Branch `ueberarbeitung` statt `increment/…`: Auftrag des Orchestrators.
 - Umbau nach Nachtrag 7 (Teile A und B); Generatoren, Lesegedichte, Daten und Quellen bleiben.
 - Auf den Personifikationsseiten ein Satz: Die Personifikation ist eine besondere Art der Metapher (Orchestrator).
+- `scope` bleibt auf jeder Seite, unverändert gültig.
+- Kein neues Muster (keine neue Komponente oder Übungsart): keine eigene Musterseite; die Prüfung läuft über alle geänderten Seiten.
+- `bw-probe` durch `bw-hof` ersetzt; neue offene Aufgaben haben neue Ids.
 - Checkpoints beantwortet der Orchestrator; nach dem Ja zum Plan kein weiterer Zwischenstopp.
 
 ## Notes
@@ -83,16 +86,17 @@ Kinder wissen auf jeder Seite, wozu sie Vers, Reim und sprachliche Bilder lernen
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: keine neue Komponente oder Uebungsart) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja zu Recherche und Plan. Weiter: Bau nach dem freigegebenen Plan bis „Fertig“ ohne Zwischenstopp.
 
 ### Content method
 
@@ -125,15 +129,20 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] (skipped: keine neuere Version: update aenderte nichts) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [x] Verse und Strophen (dazu erster Satz in das-brauchst-du) und Reime finden umbauen; ich selbst
+- [x] Reimformen und Strophen bauen umbauen; ich selbst
+- [x] Vergleich oder Metapher und Was ein Bild zeigt umbauen; ich selbst
+- [x] Beide Personifikationsseiten umbauen; ich selbst
+- [x] Elfchen und Parallelgedicht umbauen; ich selbst
+<!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
