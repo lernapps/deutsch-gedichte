@@ -62,37 +62,37 @@
 - {
     "id": "ast",
     "nuechtern": "Ein Ast steht vor dem Fenster",
-    "person": "Der kahle Ast kratzt und klopft an die Scheibe",
+    "person": "Der kahle Ast droht mir vor dem Fenster",
     "vergleich": "Der Ast sieht aus wie eine Kralle",
     "metapher": "Der Ast ist eine schwarze Kralle",
     "sachlich": "Der Ast ist lang und kahl",
     "mensch": "Ein Mann klopft drohend an die Scheibe",
     "wirkung": "bedrohlich",
-    "probe": "an die Scheibe kratzen und klopfen",
+    "probe": "jemandem drohen",
     "stufe": 1,
   }
 - {
     "id": "nebel",
     "nuechtern": "Der Nebel zieht über den Weg",
-    "person": "Der Nebel lauert hinter jeder Ecke",
+    "person": "Der Nebel will uns in die Irre führen",
     "vergleich": "Der Nebel ist dicht wie Watte",
     "metapher": "Der Nebel ist eine graue Wand",
     "sachlich": "Der Nebel ist heute sehr dicht",
     "mensch": "Ein Fremder lauert hinter der Ecke",
     "wirkung": "bedrohlich",
-    "probe": "jemandem auflauern",
+    "probe": "jemanden in die Irre führen",
     "stufe": 1,
   }
 - {
     "id": "feuer",
     "nuechtern": "Das Feuer breitet sich aus",
-    "person": "Das Feuer frisst sich durch die Scheune",
+    "person": "Das Feuer wütet in der Scheune",
     "vergleich": "Das Feuer ist rot wie Blut",
     "metapher": "Das Feuer ist ein rotes Tier",
     "sachlich": "Das Feuer wird immer größer",
     "mensch": "Der Bauer läuft wütend durch die Scheune",
     "wirkung": "bedrohlich",
-    "probe": "alles verschlingen",
+    "probe": "wüten",
     "stufe": 1,
   }
 - {
@@ -134,13 +134,13 @@
 - {
     "id": "kerze",
     "nuechtern": "Die Kerze brennt herunter",
-    "person": "Die Kerze sinkt in sich zusammen",
+    "person": "Die Kerze nickt langsam ein",
     "vergleich": "Die Kerze brennt wie ein Stern",
     "metapher": "Die Kerze ist ein kleiner Stern",
     "sachlich": "Die Kerze ist fast abgebrannt",
     "mensch": "Opa sinkt erschöpft in seinen Sessel",
     "wirkung": "müde",
-    "probe": "in sich zusammensinken",
+    "probe": "einnicken",
     "stufe": 1,
   }
 - {

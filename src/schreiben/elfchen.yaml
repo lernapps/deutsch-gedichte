@@ -106,7 +106,7 @@ blocks:
     title: So gehst du vor
     blocks:
       - type: text
-        text: Die Form kennst du. Bevor du selbst schreibst, klär, für wen und wozu. Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Der Schreibfahrplan zeigt die vier Schritte als Stationen. Ordne die Karten zu.
+        text: "Die Form kennst du. Bevor du selbst schreibst: Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Der Schreibfahrplan zeigt die vier Schritte als Stationen. Ordne die Karten zu."
       - type: vue-component
         id: el-fahrplan
         component: Schreibfahrplan
@@ -144,7 +144,7 @@ blocks:
           Deine Oma hat ein Gipsbein und kann nicht hinaus. Sie schreibt dir: „Ich sehe nur noch aus dem Fenster. Der
           Kastanienbaum wird langsam bunt, unten fegt jemand Laub, und abends brennt die Laterne ganz allein.“
 
-          Bau dein Elfchen für sie im Raster. Die App zählt mit, speichert aber nichts.
+          Bau im Raster ein Elfchen für sie, mit einem sprachlichen Bild. Die App zählt mit, speichert aber nichts.
       - type: vue-component
         id: el-bauplan
         component: GedichtBauplan

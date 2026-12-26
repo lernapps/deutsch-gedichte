@@ -116,6 +116,8 @@ blocks:
 
           Miras Notiz: „Ben und ich, Sonntagfrüh los, wir wollten bis zum See. Hinter dem Dorf kam Regen, meine Kette sprang ab.
           Wir sind umgekehrt. Zu Hause gab es Waffeln.“
+
+          Bau ihr Gedicht im Raster, mit mindestens einem sprachlichen Bild.
       - type: vue-component
         id: pg-anzeige
         component: SchreibfahrplanAnzeige
