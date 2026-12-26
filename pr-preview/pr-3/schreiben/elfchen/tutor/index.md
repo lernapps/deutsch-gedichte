@@ -81,7 +81,7 @@ oder was es tut („wärmt den Garten“), dann etwas über dich („ich sitze i
 
 ### So gehst du vor
 
-Die Form kennst du. Bevor du selbst schreibst, klär, für wen und wozu. Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Der Schreibfahrplan zeigt die vier Schritte als Stationen. Ordne die Karten zu.
+Die Form kennst du. Bevor du selbst schreibst: Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Der Schreibfahrplan zeigt die vier Schritte als Stationen. Ordne die Karten zu.
 
 - Aufgabe `el-fahrplan` (unten)
 
@@ -90,7 +90,7 @@ Die Form kennst du. Bevor du selbst schreibst, klär, für wen und wozu. Ein Ged
 Deine Oma hat ein Gipsbein und kann nicht hinaus. Sie schreibt dir: „Ich sehe nur noch aus dem Fenster. Der
 Kastanienbaum wird langsam bunt, unten fegt jemand Laub, und abends brennt die Laterne ganz allein.“
 
-Bau dein Elfchen für sie im Raster. Die App zählt mit, speichert aber nichts.
+Bau im Raster ein Elfchen für sie, mit einem sprachlichen Bild. Die App zählt mit, speichert aber nichts.
 
 Interaktiv: Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei Wörter (ein Ding), Vers 3 drei Wörter (wo oder was es tut), Vers 4 vier Wörter (etwas über dich), Vers 5 ein Schlusswort.
 

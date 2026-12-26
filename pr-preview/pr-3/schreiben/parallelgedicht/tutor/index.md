@@ -81,6 +81,8 @@ Mira aus deiner Klasse schreibt dir: „Ich will unsere Radtour als Gedicht wie 
 Miras Notiz: „Ben und ich, Sonntagfrüh los, wir wollten bis zum See. Hinter dem Dorf kam Regen, meine Kette sprang ab.
 Wir sind umgekehrt. Zu Hause gab es Waffeln.“
 
+Bau ihr Gedicht im Raster, mit mindestens einem sprachlichen Bild.
+
 Interaktiv: Der Schreibfahrplan: Ziel und Adressat, Plan, Schreiben, Überarbeiten.
 
 Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie im Vorbild.
