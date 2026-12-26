@@ -277,7 +277,7 @@ Zum Schluss stehen auch zwei Sätze in einem Vers.
 
 ### Aufgabe vs-ben
 
-- Aufgabe: Ben will euer Gedicht an die Gedichtwand hängen und dazuschreiben, wie es gebaut ist. Er schreibt dir: „Ich glaube, es hat 4 Verse, weil es 4 Sätze sind, und 1 Strophe, weil alles von meinem Drachen handelt. Stimmt das?“ Er fliegt. Der Wind\ zieht mich ganz quer\ durch unsern Park. Auf einmal reißt\ die dünne Schnur.\ Der Drachen hängt\ im Apfelbaum. Antworte Ben in drei bis fünf Sätzen. Zeig ihm an einer Stelle seines Gedichts, warum.
+- Aufgabe: Ben aus deiner Klasse will sein Gedicht an die Gedichtwand hängen und dazuschreiben, wie es gebaut ist. Er schreibt dir: „Ich glaube, es hat 4 Verse, weil es 4 Sätze sind, und 1 Strophe, weil alles von meinem Drachen handelt. Stimmt das?“ Er fliegt. Der Wind\ zieht mich ganz quer\ durch unsern Park. Auf einmal reißt\ die dünne Schnur.\ Der Drachen hängt\ im Apfelbaum. Antworte Ben in drei bis fünf Sätzen. Zeig ihm an einer Stelle seines Gedichts, warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe Ben geschrieben: Es sind 7 Verse, weil jede Zeile ein Vers ist, egal wie viele Sätze es sind. Quelle: [/verse/verse-strophen/#regel](../../../verse/verse-strophen/#regel)

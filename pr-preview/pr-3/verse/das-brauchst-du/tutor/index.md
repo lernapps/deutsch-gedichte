@@ -43,7 +43,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt, woran du erkennst, dass ein Gedicht zur Lyrik gehört.
 
-Gedichte sehen anders aus als Geschichten und Theaterszenen. Bevor du in ihnen zählst und suchst, kurz zu Epik, Lyrik, Dramatik:
+Bevor du in Gedichten zählst und suchst, kurz zu Epik, Lyrik, Dramatik:
 
 - **Epik** erzählt eine Geschichte, zum Beispiel ein Märchen.
 - **Dramatik** ist zum Spielen da: Figuren sprechen mit verteilten Rollen.

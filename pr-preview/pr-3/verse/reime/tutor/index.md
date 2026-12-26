@@ -63,7 +63,7 @@ Buchstabe. Der erste Klang heißt a, der nächste neue b.
 
 **Merke: Sprich beide Wörter laut und vergleiche ab dem betonten Selbstlaut.**
 
-- **reiner Reim**: Zwei Wörter klingen ab dem betonten Selbstlaut gleich.
+- **reiner Reim**: Zwei Wörter klingen ab dem betonten Selbstlaut (Vokal) gleich.
 
 ### Zwei Ameisen
 
@@ -116,7 +116,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - ✗ Ameisen – „Ameisen“ gehört zu „reisen“, die Enden klingen gleich.
   - ✗ Altona – „Altona“ steht mitten im Vers und endet auf a.
 - Lösung: Chaussee
-- Erklärung: Der Reim sitzt am Versende, und es zählt der Klang, nicht die Schrift. Ein Paar schummelt übrigens: „Ameisen“ betont man vorne, nur die Enden klingen wie „reisen“.
+- Erklärung: Der Reim sitzt am Versende, und es zählt der Klang, nicht die Schrift. „Ameisen“ und „reisen“ sind übrigens kein reiner Reim: „Ameisen“ betont man vorne, nur die Enden klingen gleich.
 - Link: [../?via=tutor#re-ameisen](../?via=tutor#re-ameisen)
 
 ### Aufgabe re-fast-1
@@ -314,7 +314,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
 
 ### Aufgabe re-lia
 
-- Aufgabe: Lia hat ein Gedicht zu Opas Geburtstag geschrieben und fragt dich: „Reimt sich alles? Opa hört so genau hin!“ Lieber Opa, du bist schlau,\ du kennst hier jeden Strauch.\ Du flickst mir auch den Reifen\ und kannst so prima pfeifen.\ Heut Abend scheint der Mond,\ dein Bart war früher blond. Schreib Lia zurück: Welche Versenden reimen sich rein, welche nicht und warum? Schlag für **ein** Paar, das nicht rein ist, einen neuen Vers vor.
+- Aufgabe: Deine Freundin Lia hat ein Gedicht zu Opas Geburtstag geschrieben und fragt dich: „Reimt sich alles? Opa hört so genau hin!“ Lieber Opa, du bist schlau,\ du kennst hier jeden Strauch.\ Du flickst mir auch den Reifen\ und kannst so prima pfeifen.\ Heut Abend scheint der Mond,\ dein Bart war früher blond. Schreib Lia zurück: Welche Versenden reimen sich rein, welche nicht und warum? Schlag für **ein** Paar, das nicht rein ist, einen neuen Vers vor.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „Reifen“ und „pfeifen“ reimen sich rein: Ab dem ei klingt alles gleich. Quelle: [/verse/reime/#regel](../../../verse/reime/#regel)

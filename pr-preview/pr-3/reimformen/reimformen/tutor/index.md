@@ -358,7 +358,7 @@ Zum Schluss setzt du nur die Buchstaben. Manche Verse klingen fast gleich, hör 
 
 ### Aufgabe rf-nour
 
-- Aufgabe: Ihr sollt zu dieser Strophe die Reimform an die Tafel schreiben. Nour sagt zu dir: „Ganz klar Paarreim! ‚Warmen‘ und ‚Armen‘ stehen doch direkt nebeneinander.“ Der Regen klopft ans Dach,\ ich sitze hier im Warmen,\ die Katze in den Armen,\ und bin noch lange wach. Erkläre Nour in drei bis vier Sätzen, welche Form die Strophe hat und was Nour übersehen hat.
+- Aufgabe: Ihr sollt zu dieser Strophe die Reimform an die Tafel schreiben. Nour neben dir sagt: „Ganz klar Paarreim! ‚Warmen‘ und ‚Armen‘ stehen doch direkt nebeneinander.“ Der Regen klopft ans Dach,\ ich sitze hier im Warmen,\ die Katze in den Armen,\ und bin noch lange wach. Erkläre Nour in drei bis vier Sätzen, welche Form die Strophe hat und was Nour übersehen hat.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe jedem Versende einen Buchstaben gegeben: Dach a, Warmen b, Armen b, wach a. Quelle: [/reimformen/reimformen/#regel](../../../reimformen/reimformen/#regel)

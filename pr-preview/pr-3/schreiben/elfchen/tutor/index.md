@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Prüfen, ob ein Text ein Elfchen ist, und selbst eines schreiben.
 
-Reime, Strophen und Bilder kennst du jetzt. Nun schreibst du selbst, und zwar kurz: Ein Elfchen passt auf eine Karte,
+Du hast viele Gedichte untersucht. Nun schreibst du selbst, und zwar kurz: Ein Elfchen passt auf eine Karte,
 mit der du jemandem eine Freude machen kannst.
 
 ### Elf Wörter
@@ -62,8 +62,8 @@ Lies dieses Gedicht und zähle dabei die Wörter.
 
 ### Der Bauplan
 
-Das Gedicht vom Sommertag hat elf Wörter in fünf Versen, und jeder Vers hat eine Aufgabe. So führt es von einem
-Eindruck zu einem Schluss: zuerst eine Farbe oder Eigenschaft („Gelb“), dann ein Ding („die Sonne“), dann wo es ist
+Das Gedicht vom Sommertag hat elf Wörter in fünf Versen, und jeder Vers hat eine Aufgabe. Oft verteilt man sie so, dass es von einem
+Eindruck zu einem Schluss führt: zuerst eine Farbe oder Eigenschaft („Gelb“), dann ein Ding („die Sonne“), dann wo es ist
 oder was es tut („wärmt den Garten“), dann etwas über dich („ich sitze im Gras“) und am Ende ein Schlusswort
 („Sommertag“). Ein zusammengesetztes Wort zählt als eines, „ein Tag“ sind zwei. Eine Überschrift darf neugierig machen.
 
@@ -77,7 +77,7 @@ oder was es tut („wärmt den Garten“), dann etwas über dich („ich sitze i
 
 - Aufgabe `el-pruefen-2` (unten)
 
-Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Ordne die Karten zu.
+Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Der Schreibfahrplan zeigt die vier Schritte als Stationen. Ordne die Karten zu.
 
 - Aufgabe `el-fahrplan` (unten)
 

@@ -62,7 +62,7 @@ drei Schritte. Neu sind die Figuren, das Ziel und das Problem. Aus „In Hamburg
 Australien reisen.“ wird zum Beispiel „Zwei Kinder aus der Stadt am Rhein, / die wollten einmal Forscher sein.“
 Reimen sich die Nachbarn nicht mehr, hast du die Form verlassen.
 
-**Merke: Die Form bleibt, die Wörter und die Geschichte sind deine.**
+**Merke: Die Form bleibt, die Wörter und die Geschichte sind deine. Ein eigenes sprachliches Bild darf dazukommen.**
 
 - **Parallelgedicht**: Ein eigenes Gedicht in der Form eines Vorbilds.
 
@@ -93,12 +93,12 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
   - ✗ Sechs Verse, die Reime wechseln sich ab – Vers 1 und Vers 3 reimen sich nicht.
   - ✗ Vier Verse, der erste reimt mit dem letzten – Zähle die Verse noch einmal.
 - Lösung: Sechs Verse, immer zwei Nachbarn reimen sich
-- Erklärung: Die Form ist dreimal Paarreim, also aabbcc.
+- Erklärung: Die Form ist dreimal Paarreim, also aabbcc, auch wenn beim ersten Paar nur die Enden klingen.
 - Link: [../?via=tutor#pg-form](../?via=tutor#pg-form)
 
 ### Aufgabe pg-weiter
 
-- Aufgabe: Ein neues Gedicht beginnt: „Zwei Kinder aus der Stadt am Rhein, die wollten einmal Forscher sein.“ Welche zwei Verse gehen so weiter wie das Vorbild?
+- Aufgabe: Ein neues Gedicht beginnt: „Zwei Kinder aus der Stadt am Rhein, die wollten einmal Forscher sein.“ Das Vorbild „Die Ameisen“ geht so: Aufbruch, Problem unterwegs, Aufgeben, immer in Paarreimen. Welche zwei Verse gehen so weiter?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Schon bald, da waren beide dort / und blieben lange an dem Ort. – Die Verse reimen sich, aber sie springen ans Ende. Im Vorbild kommt erst ein Problem unterwegs.
@@ -110,7 +110,7 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
 
 ### Aufgabe pg-ende
 
-- Aufgabe: Die neuen Forscher sind im Wald, und ihnen ist kalt. Welche zwei Verse passen als Schluss zum Vorbild?
+- Aufgabe: Angenommen, die zwei Kinder sind bis in den Wald gekommen und frieren dort. Welche zwei Verse passen als Schluss zum Vorbild?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Da kehrten sie beim Abendschein / noch um und ließen alles Forschen sein. – Die zwei geben auf, wie die Ameisen, und die Verse reimen sich.
@@ -134,13 +134,13 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
 
 ### Aufgabe pg-radtour
 
-- Aufgabe: Mira schreibt dir: „Ich will unsere Radtour als Gedicht wie ‚Die Ameisen‘ in die Klassenzeitung bringen. Hilfst du?“ Miras Notiz: „Ben und ich, Sonntagfrüh los, wir wollten bis zum See. Hinter dem Dorf kam Regen, meine Kette sprang ab. Wir sind umgekehrt. Zu Hause gab es Waffeln.“ Schreib das Gedicht mit Überschrift.
+- Aufgabe: Mira aus deiner Klasse schreibt dir: „Ich will unsere Radtour als Gedicht wie ‚Die Ameisen‘ in die Klassenzeitung bringen. Hilfst du?“ Miras Notiz: „Ben und ich, Sonntagfrüh los, wir wollten bis zum See. Hinter dem Dorf kam Regen, meine Kette sprang ab. Wir sind umgekehrt. Zu Hause gab es Waffeln.“ Schreib das Gedicht mit Überschrift und bau ein sprachliches Bild ein.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Aus Miras Notiz: Zwei brechen zum See auf, unterwegs kommen Regen oder die kaputte Kette, am Ende kehren sie um. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
   - P2 (Inhalt) Es sind sechs Verse, und Vers 1 und 2, 3 und 4, 5 und 6 reimen sich jeweils rein. Quelle: [/reimformen/reimformen/#regel](../../../reimformen/reimformen/#regel)
   - P3 (Inhalt) Ein Vers enthält ein sprachliches Bild, zum Beispiel „nass wie Fische“. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
   - P4 (Inhalt) Die Überschrift nennt, worum es geht, oder macht neugierig. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
-- Musterantwort: **Nicht bis zum See** Zwei Freunde wollten an den See,\ sie radelten durch Gras und Klee.\ Da sprang die Kette ab, o Schreck,\ sie standen mitten tief im Dreck.\ Sie kehrten um, so nass wie Fische,\ und saßen bald am Küchentische.
+- Musterantwort: **Nicht bis zum See** Zwei Freunde wollten an den See,\ sie radelten durch Gras und Klee.\ Da sprang die Kette ab, o Schreck,\ sie standen mitten tief im Dreck.\ Sie kehrten um, nass wie zwei Fische,\ und aßen Waffeln froh am Tische.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#pg-radtour](../?via=tutor#pg-radtour)

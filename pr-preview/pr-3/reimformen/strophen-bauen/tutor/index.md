@@ -283,8 +283,7 @@ Jetzt mit Kreuzreim und umarmendem Reim.
   - Nr. 23: Gesuchte Reimform: Kreuzreim. Welche zwei Verse musst du dafür tauschen? „Der Ofen ist sehr heiß,“ „Die Suppe ist gemacht,“ „Die Uhr schlägt leise acht,“ „Die Köchin kocht den Reis.“ - Vers 1 und Vers 3 tauschen - Vers 1 und Vers 4 tauschen - Vers 2 und Vers 3 tauschen - Vers 3 und Vers 4 tauschen → Lösung: Vers 3 und Vers 4 tauschen
   - Nr. 24: Gesuchte Reimform: Kreuzreim. Welche zwei Verse musst du dafür tauschen? „Der Dackel bellt im Traum,“ „Der Storch hebt nun ein Bein,“ „Im Stroh wühlt ein Schwein,“ „Die Amsel singt im Baum.“ - Vers 1 und Vers 4 tauschen - Vers 2 und Vers 3 tauschen - Vers 2 und Vers 4 tauschen - Vers 3 und Vers 4 tauschen → Lösung: Vers 3 und Vers 4 tauschen
   - Nr. 25: Gesuchte Reimform: Paarreim. Welche zwei Verse musst du dafür tauschen? „Der Torwart hält den Ball,“ „Der Spatz sitzt auf der Tonne,“ „Das Fohlen schläft im Stall,“ „Die Katze döst in der Sonne.“ - Vers 1 und Vers 3 tauschen - Vers 1 und Vers 4 tauschen - Vers 2 und Vers 4 tauschen - Vers 3 und Vers 4 tauschen → Lösung: Vers 1 und Vers 4 tauschen
-  - Nr. 26: Gesuchte Reimform: umarmender Reim. Welche zwei Verse musst du dafür tauschen? „Die Tante kommt zu Besuch,“ „Die Katze döst in der Sonne,“ „Die Mutter trägt ein Tuch,“ „Der Spatz sitzt auf der Tonne.“ - Vers 1 und Vers 2 tauschen - Vers 1 und Vers 3 tauschen - Vers 1 und Vers 4 tauschen - Vers 2 und Vers 4 tauschen → Lösung: Vers 1 und Vers 2 tauschen
-- Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 25 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sb-ordnen
 
@@ -296,12 +295,13 @@ Jetzt mit Kreuzreim und umarmendem Reim.
 
 ### Aufgabe sb-tom
 
-- Aufgabe: Für die Gedichtwand braucht Tom eine Strophe im **umarmenden** Reim. Er schickt dir seinen Entwurf: „Passt das so?“ Im Winter liegt der Schnee\ ganz dick auf unserm Dach.\ Ich koche heißen Tee\ und bleibe lange satt. Schreib Tom, was er ändern muss, und schreib die fertige Strophe darunter.
+- Aufgabe: Für die Gedichtwand braucht Tom aus deiner Klasse eine Strophe im **umarmenden** Reim. Er schickt dir seinen Entwurf: „Passt das so?“ Im Winter liegt der Schnee\ ganz dick auf unserm Dach.\ Ich koche heißen Tee\ und bleibe lange satt. Schreib Tom, was er ändern muss, und schreib die fertige Strophe darunter.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Vers 3 und Vers 4 müssen die Plätze tauschen, damit „Schnee“ und „Tee“ außen stehen. Quelle: [/reimformen/strophen-bauen/#regel](../../../reimformen/strophen-bauen/#regel)
   - P2 (Inhalt) „Dach“ und „satt“ klingen nur fast gleich, deshalb braucht Vers „und bleibe lange satt“ ein neues Ende. Quelle: [/reimformen/strophen-bauen/#regel](../../../reimformen/strophen-bauen/#regel)
   - P3 (Inhalt) In meiner Strophe reimen sich Vers 1 und 4 rein und Vers 2 und 3 auch, also a b b a. Quelle: [/reimformen/strophen-bauen/#regel](../../../reimformen/strophen-bauen/#regel)
+  - P4 (Inhalt) Meine Strophe ergibt auch mit der neuen Reihenfolge Sinn. Quelle: [/reimformen/strophen-bauen/#regel](../../../reimformen/strophen-bauen/#regel)
 - Musterantwort: Tom, tausche Vers 3 und 4 und ändere das Wort „satt“: Es reimt sich nicht rein auf „Dach“. So geht es: Im Winter liegt der Schnee\ ganz dick auf unserm Dach.\ Ich bleibe lange wach\ und koche heißen Tee.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sb-tom](../?via=tutor#sb-tom)
