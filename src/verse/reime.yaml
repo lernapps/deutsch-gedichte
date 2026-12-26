@@ -8,12 +8,15 @@ scope: |
   das „fast ein Reim“. Reimbuchstaben: Verse mit gleichem Reim bekommen denselben Buchstaben. Lesegedicht ist
   „Die Ameisen“ von Joachim Ringelnatz (sechs Verse, Reimpaare zwei Ameisen/reisen, Chaussee/weh, weise/Reise).
 blocks:
+  - type: text
+    text: |
+      Verse und Strophen kannst du jetzt zählen. Viele Verse enden so, dass zwei zueinander klingen. Wenn du zu einem
+      Geburtstag selbst etwas reimst, merken alle beim Vorlesen sofort, ob es klingt oder holpert. Dafür musst du hören,
+      was sich wirklich reimt.
   - type: section
     id: einstieg
-    title: Was reimt sich?
+    title: Was klingt zusammen?
     blocks:
-      - type: text
-        text: Nach dieser Seite hörst du, ob sich zwei Verse wirklich reimen.
       - type: single-choice
         id: re-probe
         text: Welches Wort reimt sich auf „Nacht“?
@@ -32,34 +35,28 @@ blocks:
     id: regel
     title: Der reine Reim
     blocks:
+      - type: text
+        text: |
+          „Nacht“ und „lacht“ fangen verschieden an, aber ab dem a klingen sie gleich: „acht“. Auf diesen Teil kommt es an, also
+          auf den Selbstlaut, den du am stärksten sprichst, und alles danach. Stimmt davon nur ein Stück, wie bei „Haus“ und
+          „Bauch“, klingt es nur fast. Auch die Schrift kann täuschen: „der Weg“ und „weg“ sehen fast gleich aus, aber das e
+          ist einmal lang und einmal kurz. Deshalb hörst du beim Reim und schaust nicht nur.
+
+          Um zu zeigen, welche Verse zusammengehören, bekommt jedes Versende einen Buchstaben: gleicher Klang, gleicher
+          Buchstabe. Der erste Klang heißt a, der nächste neue b.
+
+          **Merke: Sprich beide Wörter laut und vergleiche ab dem betonten Selbstlaut.**
       - type: definition
         term: reiner Reim
-        explanation: Zwei Wörter klingen ab dem betonten Vokal gleich. Das ist der Selbstlaut, den du am stärksten sprichst. Zum Beispiel „H-aus“ und „M-aus“.
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              **Reim:** s-ingen und kl-ingen.
-
-              **Fast ein Reim:** H-aus und B-auch. Der Vokal stimmt, der Rest nicht.
-      - type: note
-        title: Höre, schau nicht nur
-        blocks:
-          - type: text
-            text: |
-              „Der Weg“ und „weg“ sehen fast gleich aus. Sprich beide: Beim Weg ist das e lang, bei weg kurz. Das ist
-              kein reiner Reim.
-
-              In den Übungen bekommt jedes Versende einen Buchstaben, Verse mit Reim denselben. Der erste Klang heißt a, der nächste neue b.
+        explanation: Zwei Wörter klingen ab dem betonten Selbstlaut (Vokal) gleich.
   - type: section
     id: beispiel
     title: Zwei Ameisen
     blocks:
       - type: text
         text: |
-          Lies „Die Ameisen“ laut. Markiere, wenn du magst, die Wörter am Versende, die sich reimen. „Chaussee“ spricht
-          man „Schossee“, das ist eine Landstraße. Bei „Ameisen“ und „reisen“ schummelt Ringelnatz ein wenig: „Ameisen“ betont man vorne, auf dem A. Nur die Enden klingen gleich. Ganz rein sind „Chaussee“ und „weh“, „weise“ und „Reise“. Altona ist ein Teil von Hamburg.
+          Lies „Die Ameisen“ laut. „Chaussee“ spricht man „Schossee“, das ist eine Landstraße. Altona ist ein Teil von Hamburg.
+          Markiere, wenn du magst, die Wörter am Versende, die zusammenklingen.
       - type: vue-component
         id: re-lesen
         component: TextReader
@@ -88,7 +85,7 @@ blocks:
           - text: Altona
             correct: false
             info: „Altona“ steht mitten im Vers und endet auf a.
-        explanation: Der Reim sitzt am Versende. „Chaussee“ sieht anders aus als „weh“, klingt am Ende aber gleich.
+        explanation: "Der Reim sitzt am Versende, und es zählt der Klang, nicht die Schrift. „Ameisen“ und „reisen“ sind übrigens kein reiner Reim: „Ameisen“ betont man vorne, nur die Enden klingen gleich."
   - type: section
     id: uebung
     title: Reime hören
@@ -247,25 +244,45 @@ blocks:
               }
       - type: ordering
         id: re-ordnen
-        text: Bring die Verse in die richtige Reihenfolge. Es sind zwei Paarreime, und die Sätze ergeben eine Geschichte.
+        text: Bring die Verse in die richtige Reihenfolge. Immer zwei Verse hintereinander reimen sich, und die Sätze ergeben eine Geschichte.
         items:
           - Der Igel wacht am Abend auf
           - und schnuppert in die Luft darauf
           - Dann findet er im Gras den Wurm
           - und frisst ihn noch vor Wind und Sturm
-        explanation: Reimwörter stehen in Nachbarversen, und „Dann“ und „und“ zeigen, was danach kommt.
+        explanation: Die Reimwörter stehen hier in Nachbarversen, und „Dann“ und „und“ zeigen, was danach kommt.
+  - type: section
+    id: anwenden
+    title: Lias Geburtstagsgedicht
+    blocks:
       - type: open-task
-        id: re-eigene
+        id: re-lia
         task: |
-          Schreib vier Verse. Je zwei sollen sich rein reimen. Lies sie am Ende laut.
-        points:
-          - { text: Ich habe vier Zeilen., source: /verse/verse-strophen/#regel }
-          - { text: "Zweimal klingen zwei Versenden ab dem betonten Vokal gleich.", source: /verse/reime/#regel }
-          - { text: "Ich habe die Reime laut gesprochen, nicht nur angeschaut.", source: /verse/reime/#regel }
-        solution: |
-          Zum Beispiel:
+          Deine Freundin Lia hat ein Gedicht zu Opas Geburtstag geschrieben und fragt dich: „Reimt sich alles? Opa hört so genau hin!“
 
-          Ich hole mir ein Eis,\
-          die Sonne brennt so heiß.\
-          Dann lauf ich in das Haus\
-          und ruhe mich dort aus.
+          Lieber Opa, du bist schlau,\
+          du kennst hier jeden Strauch.\
+          Du flickst mir auch den Reifen\
+          und kannst so prima pfeifen.\
+          Heut Abend scheint der Mond,\
+          dein Bart war früher blond.
+
+          Schreib Lia zurück: Welche Versenden reimen sich rein, welche nicht und warum? Schlag für **ein** Paar, das nicht
+          rein ist, einen neuen Vers vor.
+        points:
+          - text: |-
+              „Reifen“ und „pfeifen“ reimen sich rein: Ab dem ei klingt alles gleich.
+            source: /verse/reime/#regel
+          - text: |-
+              „schlau“ und „Strauch“ klingen nur fast gleich: „Strauch“ hat am Ende noch ein ch.
+            source: /verse/reime/#regel
+          - text: |-
+              „Mond“ und „blond“ sehen ähnlich aus, reimen sich aber nicht: Das o ist bei „Mond“ lang und bei „blond“ kurz.
+            source: /verse/reime/#regel
+          - text: |-
+              Mein neuer Vers klingt am Ende ab dem betonten Selbstlaut genau wie sein Partnervers.
+            source: /verse/reime/#regel
+        solution: |
+          Liebe Lia, „Reifen“ und „pfeifen“ passen: Ab dem ei klingt alles gleich. „schlau“ und „Strauch“ klingen nur fast,
+          denn bei „Strauch“ kommt noch ein ch. „Mond“ und „blond“ sehen ähnlich aus, aber das o klingt einmal lang und einmal
+          kurz. Nimm als zweiten Vers: „du kennst den Garten ganz genau.“

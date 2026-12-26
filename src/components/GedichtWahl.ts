@@ -234,8 +234,8 @@ function tausch(props: Props, t: T, next: () => number): Task {
     PAARE.filter((p) => formVon(nach(p)) !== ziel),
     next,
   );
-  const wahl = [...gut.slice(0, 1), ...schlecht.slice(0, 3)].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
-  return fest(
+  const wahl = [...gut.slice(0, 1), ...schlecht.slice(0, 3)];
+  return aus(
     t("tausch.aufgabe", { form: t(`form.${ziel}`) }),
     gesetzt(verse.map((v) => v.text)),
     wahl.map((p) => ({
@@ -243,6 +243,7 @@ function tausch(props: Props, t: T, next: () => number): Task {
       ok: formVon(nach(p)) === ziel,
       grund: t("tausch.falsch", { muster: muster(nach(p)) }),
     })),
+    next,
   );
 }
 

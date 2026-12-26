@@ -62,32 +62,20 @@ test("Zählen: Verse sind nie leer und ab Stufe 2 läuft ein Satz über zwei Ver
   }
 });
 
-test("Bild: jedes Bild hat seinen Kern im Vers, zu kurz und der ganze lange Vers gelten nicht", () => {
+test("Bild: jedes Bild hat seinen Kern im Vers, zu kurz gilt nicht, der ganze Vers schon", () => {
   for (const seed of seeds) {
     const task = generate(seed, props("bild", 3, ["vergleich", "metapher"]));
     if (task.modus !== "bild") throw new Error("Modus");
     expect(task.verse.filter((v) => v.kern).length).toBeGreaterThanOrEqual(2);
     const loesung = solution(task);
     if (!("bilder" in loesung)) throw new Error("Lösung");
-    // Alles bis zum Anfang dazuzunehmen gilt nur, solange höchstens zwei Wörter zu viel markiert sind.
-    const weit = loesung.bilder.map((m) => ({ ...m, von: 0 }));
-    const erlaubt = weit.every((m) => {
-      const v = task.verse[m.vers];
-      const kern = v?.kern;
-      if (!v || !kern) return false;
-      const vorher = kern[0];
-      const nachher = m.bis - kern[1];
-      const ganz = m.bis + 1 === v.text.split(" ").length;
-      return vorher <= 3 && nachher <= 1 && (!ganz || vorher + nachher <= 1);
-    });
-    expect(check(task, { bilder: weit })).toBe(erlaubt);
+    // Wer die Sache oder den Rest des Satzes mitmarkiert, hat das Bild trotzdem gefunden.
     const alles = loesung.bilder.map((m) => ({
       ...m,
       von: 0,
       bis: (task.verse[m.vers]?.text.split(" ").length ?? 1) - 1,
     }));
-    const lang = alles.some((m, i) => m.bis - ((loesung.bilder[i]?.bis ?? 0) - (loesung.bilder[i]?.von ?? 0)) >= 2);
-    if (lang) expect(check(task, { bilder: alles })).toBe(false);
+    expect(check(task, { bilder: alles })).toBe(true);
     const kurz = loesung.bilder.map((m) => ({ ...m, bis: m.von }));
     // Ein Bild aus nur einem Wort lässt sich nicht kürzen.
     if (loesung.bilder.some((m) => m.bis > m.von)) expect(check(task, { bilder: kurz })).toBe(false);

@@ -26,9 +26,21 @@ Klassenstufe.
 
 ## Content structure
 
-Je Seite: Ziel in Kinderworten und eine feste Frage zur Probe (`einstieg`), die Regel mit Beispiel und typischem Fehler
-(`regel`), ein Lesegedicht (`beispiel`, K-16), generierte Übungen in drei Stufen (`uebung`). Am Ende jedes Kapitels eine
-offene Aufgabe mit Checkliste und Musterlösung. `scope` auf jeder Seite.
+Jede Erklärseite, in dieser Reihenfolge:
+
+1. Erster Textblock ohne Abschnitt: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben des Kindes, wozu
+   die Seite da ist. Nie „Nach dieser Seite kannst du …“.
+2. `einstieg`: ein Fund oder Rätsel mit Pflichtfrage, keine Definition.
+3. `regel`: eine Erklärung als Fließtext, die den Fund erklärt, am Ende ein `**Merke: …**`. Danach Definitionskarten
+   nur für neue Fachwörter. Keine Tabelle und kein „Typischer Fehler“-Kasten, der dasselbe noch einmal sagt.
+4. `beispiel` (wo vorhanden): Lesegedicht (K-16). Der Vortext nennt keine Lösung.
+5. `uebung`: generierte Übungen in Stufen.
+6. `anwenden`: offene Aufgabe mit Lage, Adressat und abgedrucktem Material, die mehr verlangt als die Übungen davor.
+   3–4 Punkte, die den Inhalt an genau diesem Material nennen, Musterlösung erfüllt genau diese. Alle Seiten außer
+   der Wiederholung. Auf den Schreibseiten stehen Lage, Raster und offene Aufgabe zusammen im Abschnitt `schreiben`.
+
+`scope` auf jeder Seite. Gedruckte Verse im Material sind kurz (höchstens etwa 30 Zeichen), damit sie bei 360 px nicht
+umbrechen. Material ist ausgedacht und kommt in keiner Übung vor.
 
 ## Terminology
 
@@ -36,6 +48,12 @@ Vers, Strophe, Reim, Reimwort, Paarreim, Kreuzreim, umarmender Reim, Vergleich, 
 Bild), Elfchen, Parallelgedicht. Anrede „du“. Ein Reim ist **rein**: ab dem betonten Vokal gleich; sonst „fast ein
 Reim“. Ein Vergleich im Sinn der App ist bildhaft (anderer Bereich: „wie“, „als ob“, „als“ mit Konjunktiv,
 „schneller als der Wind“); „schneller als Tom“ ist nur eine Steigerung. Nicht verwenden: Metrum, Symbol, lyrisches Ich.
+
+## Categories
+
+Personifikation ist eine besondere Art der Metapher (ohne Vergleichswort). Festlegung der App: Tut oder fühlt etwas, das
+kein Mensch ist, was nur Menschen tun, heißt das Bild Personifikation. Mit „wie“ oder „als ob“ ist es zuerst ein
+Vergleich; die Überschneidung („als hätt’ der Himmel die Erde geküsst“) ist Thema auf `personifikation-wirkt`.
 
 ## Exercise patterns
 
@@ -56,9 +74,10 @@ Reim“. Ein Vergleich im Sinn der App ist bildhaft (anderer Bereich: „wie“,
 - `bilder.yaml`: je Bild auch `sache` und drei `sacheFalsch` (Aufgabe „gemeint“). Nicht immer die längste richtige Antwort.
 - `personifikationen.yaml`: `stufe` 2, wenn ein Wort wie „höflich“ oder „wütend“ das Gefühl entscheidet.
 
+- Hinweise, Einleitungen und Aufgabentexte nennen keine Lösung und keinen Begriff, den erst eine spätere Seite einführt.
 - Feste Fragen wechseln die Art: `ordering` (Verse ordnen: `reime`, `strophen-bauen`), `matching` (Metapher und
   Bedeutung: `bilder-wirken`), `multiple-choice` (Deutung mit Begründung: `personifikation-wirkt`).
-- Markieren hat Grenzen: `GedichtRaster` bild bis drei Wörter davor und eines danach; K-16 `share` 0.5 bei einem
+- Markieren hat Grenzen: `GedichtRaster` bild nimmt jede Stelle, die `kern` enthält; K-16 `share` 0.5 bei einem
   Wort, 0.8 bei einer Wortgruppe. `kern` in `saetze` ist das kleinste Wort, das das Bild macht (ohne Artikel).
 
 ## Figures

@@ -254,20 +254,8 @@ const gleichesMuster = (verse: Vers[], buchstaben: string[] | undefined): boolea
 const markenStimmen = (soll: number[], ist: number[] | undefined): boolean =>
   ist !== undefined && soll.slice(0, -1).every((m, i) => (ist[i] ?? 0) === m);
 
-/**
- * Vor dem Bild zählen Wer und Was noch dazu (bis drei Wörter), danach höchstens eines. Der ganze Vers gilt nur, wenn er
- * höchstens ein Wort länger ist als das Bild.
- */
-const zuWeit = (m: Mark, v: BildVers): boolean => {
-  if (v.kern === undefined) return false;
-  const vorher = v.kern[0] - m.von;
-  const nachher = m.bis - v.kern[1];
-  const ganz = m.bis - m.von + 1 === woerter(v.text).length;
-  return vorher > 3 || nachher > 1 || (ganz && vorher + nachher > 1);
-};
-
 const deckt = (m: Mark, v: BildVers): boolean =>
-  v.kern !== undefined && m.art === v.art && m.von <= v.kern[0] && m.bis >= v.kern[1] && !zuWeit(m, v);
+  v.kern !== undefined && m.art === v.art && m.von <= v.kern[0] && m.bis >= v.kern[1];
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined) return false;
@@ -338,7 +326,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   if (task.modus === "teilen" && "marken" in answer) {
     const i = task.marken.findIndex((m, j) => j < task.marken.length - 1 && (answer.marken[j] ?? 0) !== m);
     const strophe = task.marken[i] === 2 && answer.marken[i] === 1;
-    return i < 0 ? undefined : t(strophe ? "teilen.strophe" : "teilen.falsch", { wort: task.woerter[i] ?? "" });
+    return i < 0 ? undefined : t(strophe ? "teilen.strophenHinweis" : "teilen.falsch", { wort: task.woerter[i] ?? "" });
   }
   if ((task.modus === "reim" || task.modus === "form") && "buchstaben" in answer) {
     const { verse } = task;
@@ -370,7 +358,6 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
       const werte = { wort, nr: m.vers + 1, grund: v.grund };
       if (v.kern === undefined) return t("bild.zuViel", werte);
       if (m.art !== v.art) return t("bild.art", werte);
-      if (zuWeit(m, v)) return t("bild.zuWeit", werte);
       if (!deckt(m, v)) return t("bild.ganz", werte);
     }
     const i = task.verse.findIndex((v, j) => v.kern !== undefined && !answer.bilder.some((m) => m.vers === j));

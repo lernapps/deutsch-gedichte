@@ -8,12 +8,16 @@ scope: |
   Ein zusammengesetztes Wort zählt als ein Wort. Die App zählt nur Wörter; ob das Gedicht gelungen ist, prüft das Kind
   mit der Checkliste (Form, Bild, Überschrift).
 blocks:
+  - type: text
+    text: |
+      Du hast viele Gedichte untersucht. Nun schreibst du selbst, und zwar kurz: Ein Elfchen passt auf eine Karte,
+      mit der du jemandem eine Freude machen kannst.
   - type: section
     id: einstieg
     title: Elf Wörter
     blocks:
       - type: text
-        text: Nach dieser Seite kannst du ein Elfchen prüfen und selbst eines schreiben. Lies dieses hier.
+        text: Lies dieses Gedicht und zähle dabei die Wörter.
       - type: quote
         text: |
           Gelb  
@@ -42,25 +46,17 @@ blocks:
     id: regel
     title: Der Bauplan
     blocks:
+      - type: text
+        text: |
+          Das Gedicht vom Sommertag hat elf Wörter in fünf Versen, und jeder Vers hat eine Aufgabe. Oft verteilt man sie so, dass es von einem
+          Eindruck zu einem Schluss führt: zuerst eine Farbe oder Eigenschaft („Gelb“), dann ein Ding („die Sonne“), dann wo es ist
+          oder was es tut („wärmt den Garten“), dann etwas über dich („ich sitze im Gras“) und am Ende ein Schlusswort
+          („Sommertag“). Ein zusammengesetztes Wort zählt als eines, „ein Tag“ sind zwei. Eine Überschrift darf neugierig machen.
+
+          **Merke: 1, 2, 3, 4 und 1 Wort, und jeder Vers hat seine Aufgabe.**
       - type: definition
         term: Elfchen
         explanation: Ein Gedicht aus elf Wörtern in fünf Versen, mit 1, 2, 3, 4 und 1 Wort.
-      - type: table
-        caption: So baust du ein Elfchen
-        header: [Vers, Wörter, Inhalt]
-        rows:
-          - ["1", "1", eine Farbe oder Eigenschaft]
-          - ["2", "2", ein Ding]
-          - ["3", "3", wo es ist oder was es tut]
-          - ["4", "4", etwas über dich]
-          - ["5", "1", ein Schlusswort]
-      - type: text
-        text: Eine passende Überschrift nennt, worum es geht, oder macht neugierig, ohne alles zu verraten.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: „Sommertag“ ist ein Wort, auch wenn zwei darin stecken. „Ein Tag“ sind zwei Wörter.
   - type: section
     id: uebung
     title: Elfchen prüfen
@@ -91,8 +87,26 @@ blocks:
             - { seed: 1, answer: 4 }
           rejected:
             - { seed: 1, answer: 0 }
+      - type: single-choice
+        id: el-vers
+        text: "Gelb / die Zitrone / liegt im Korb / Bananen sind auch gelb / Frisch. Die Wortzahl stimmt. Was passt nicht zum Bauplan?"
+        options:
+          - text: Vers 4 sagt nichts über die Person, die schreibt.
+            correct: true
+            info: Im vierten Vers steht etwas über dich, zum Beispiel „ich rieche an ihr“.
+          - text: Vers 1 nennt kein Ding, sondern nur eine Farbe.
+            correct: false
+            info: Genau das soll er. Vers 1 nennt eine Farbe oder Eigenschaft.
+          - text: Vers 5 ist zu kurz, um das Gedicht zu beenden.
+            correct: false
+            info: Das Schlusswort ist immer nur ein Wort.
+        explanation: Neben der Wortzahl zählt, was jeder Vers sagt.
+  - type: section
+    id: vorgehen
+    title: So gehst du vor
+    blocks:
       - type: text
-        text: Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Ordne die Karten zu.
+        text: "Die Form kennst du. Bevor du selbst schreibst: Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Der Schreibfahrplan zeigt die vier Schritte als Stationen. Ordne die Karten zu."
       - type: vue-component
         id: el-fahrplan
         component: Schreibfahrplan
@@ -123,10 +137,14 @@ blocks:
             - { seed: 1, answer: { "ge-k8": 1, "ge-k4": 2, "ge-k3": 2, "ge-k1": 1, "ge-k5": 3 } }
   - type: section
     id: schreiben
-    title: Dein Elfchen
+    title: Ein Elfchen für Oma
     blocks:
       - type: text
-        text: Fülle jetzt das Raster. Die App zählt mit. Schreib dein Elfchen danach ab, sie speichert nichts.
+        text: |
+          Deine Oma hat ein Gipsbein und kann nicht hinaus. Sie schreibt dir: „Ich sehe nur noch aus dem Fenster. Der
+          Kastanienbaum wird langsam bunt, unten fegt jemand Laub, und abends brennt die Laterne ganz allein.“
+
+          Bau im Raster ein Elfchen für sie, mit einem sprachlichen Bild. Die App zählt mit, speichert aber nichts.
       - type: vue-component
         id: el-bauplan
         component: GedichtBauplan
@@ -135,27 +153,30 @@ blocks:
           texte: { data: meldungen }
         nojs: "Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei Wörter (ein Ding), Vers 3 drei Wörter (wo oder was es tut), Vers 4 vier Wörter (etwas über dich), Vers 5 ein Schlusswort."
       - type: open-task
-        id: el-eigenes
+        id: el-oma
         task: |
-          Schreib dein Elfchen noch einmal mit Überschrift auf, und überarbeite es mit der Liste. Baue ein Bild ein:
-          einen Vergleich, eine Metapher oder eine Personifikation.
+          Schreib das Elfchen für Oma jetzt mit Überschrift auf. Es soll von etwas aus ihrem Fenster handeln und ein
+          sprachliches Bild enthalten.
         points:
-          - { text: "Mein Elfchen hat 1, 2, 3, 4 und 1 Wort.", source: /schreiben/elfchen/#regel }
-          - {
-              text: "Jeder Vers sagt, was der Bauplan verlangt (Farbe, Ding, wo, über mich, Schlusswort).",
-              source: /schreiben/elfchen/#regel,
-            }
-          - { text: "Es gibt ein sprachliches Bild.", source: /personifikation/personifikation-finden/#regel }
-          - { text: "Die Überschrift passt zum Gedicht.", source: /schreiben/elfchen/#regel }
+          - text: |-
+              Mein Elfchen zeigt etwas, das Oma wirklich sieht: den Baum, das Laub, das Fegen oder die Laterne.
+            source: /schreiben/elfchen/#regel
+          - text: |-
+              Vers für Vers stimmt: Farbe oder Eigenschaft, das Ding, wo es ist oder was es tut, etwas über mich, Schlusswort, mit 1, 2, 3, 4 und 1 Wort.
+            source: /schreiben/elfchen/#regel
+          - text: |-
+              Ein Vers enthält einen Vergleich, eine Metapher oder eine Personifikation, etwa die Laterne, die wacht.
+            source: /personifikation/personifikation-finden/#regel
+          - text: |-
+              Die Überschrift verrät Oma, worum es geht, oder macht neugierig.
+            source: /schreiben/elfchen/#regel
         solution: |
-          Zum Beispiel:
-
-          **Die Lampe**
+          **Für dein Fenster**
 
           Gelb\
-          die Lampe\
-          wacht am Bett\
-          sie hält mich warm\
-          Nachtfreundin
+          die Laterne\
+          wacht für dich\
+          ich denke an dich\
+          Gutenachtlicht
 
-          Die Lampe „wacht“ wie ein Mensch: eine Personifikation.
+          Die Laterne „wacht“ wie ein Mensch: eine Personifikation.

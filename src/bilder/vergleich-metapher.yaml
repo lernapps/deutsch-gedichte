@@ -10,12 +10,15 @@ scope: |
   Vergleiche „als hätt’ der Himmel die Erde still geküsst“ und „als flöge sie nach Haus“, Metapher „ihre Flügel“ der
   Seele. „Himmel“ und „Blütenschimmer“ reimen sich nur fast.
 blocks:
+  - type: text
+    text: |
+      Reime hörst du. Gedichte arbeiten aber auch mit Bildern aus Wörtern, und solche Bilder benutzt du selbst: „Die
+      Umkleide ist heute ein Backofen.“ Wer das wörtlich nimmt, sucht nach Kuchen. Du sollst merken, wann ein Satz malt und
+      was er meint.
   - type: section
     id: einstieg
     title: Ein seltsamer Kühlschrank
     blocks:
-      - type: text
-        text: Nach dieser Seite erkennst du, ob ein Satz vergleicht oder ein Bild an die Stelle einer Sache setzt.
       - type: single-choice
         id: vm-probe
         text: „Unser Treppenhaus ist ein Kühlschrank.“ Was ist damit gemeint?
@@ -32,38 +35,35 @@ blocks:
         explanation: Das Bild „Kühlschrank“ steht für etwas, das das Treppenhaus mit ihm gemeinsam hat, die Kälte.
   - type: section
     id: regel
-    title: Zwei Arten von Bildern
+    title: Mit und ohne „wie“
     blocks:
+      - type: text
+        text: |
+          Niemand hat einen Kühlschrank ins Treppenhaus gestellt. Der Satz holt etwas aus einem anderen Bereich, um zu zeigen,
+          wie es dort ist: kalt. Solche Wörter sind ein sprachliches Bild. Du kannst beides nebeneinanderstellen, „kalt wie in
+          einem Kühlschrank“, dann sagt das „wie“, dass verglichen wird. Oder du lässt das Vergleichswort weg und setzt das Bild
+          an die Stelle: „Das Treppenhaus ist ein Kühlschrank.“
+
+          Ein „wie“ allein macht noch kein Bild. „Wie spät ist es?“ fragt nur, und „Tim ist schneller als Ben“ steigert nur.
+          „Schneller als der Wind“ dagegen holt den Wind dazu, deshalb ist das ein Vergleich.
+
+          **Merke: Frag zuerst, ob etwas aus einem anderen Bereich dazukommt, und dann, ob ein Vergleichswort dasteht.**
       - type: definition
         term: Sprachliches Bild
-        explanation: Wörter, die etwas wie gemalt zeigen. Vergleich und Metapher sind zwei Arten davon.
+        explanation: Wörter, die etwas mit Hilfe von etwas anderem zeigen.
       - type: definition
         term: Vergleich
         explanation: Zwei Dinge stehen nebeneinander, verbunden mit „wie“, „als ob“ oder „als“.
       - type: definition
         term: Metapher
         explanation: Das Bild steht ohne Vergleichswort an der Stelle der Sache.
-      - type: table
-        caption: Dasselbe Bild, zweimal gesagt
-        header: [Vergleich, Metapher]
-        rows:
-          - [Der Teich ist glatt wie eine Scheibe., Der Teich ist eine Fensterscheibe.]
-          - [Mein Opa ist klug wie eine Eule., Mein Opa ist eine alte Eule.]
-      - type: note
-        title: Kein Bild
-        blocks:
-          - type: text
-            text: |
-              „Wie spät ist es?“ fragt nur. „Tim ist schneller als Ben“ steigert nur. Aber „schneller als der Wind“
-              holt ein Bild aus einem anderen Bereich: Das ist ein Vergleich.
   - type: section
     id: beispiel
     title: Bilder in einer Mondnacht
     blocks:
       - type: text
         text: |
-          Lies „Mondnacht“ und markiere, was wie gemalt wirkt. „Sacht“ heißt leise. „Himmel“ und „Blütenschimmer“
-          reimen sich übrigens nur fast, „spannte“ und „Lande“ auch.
+          Lies „Mondnacht“ und markiere, was wie gemalt wirkt. „Sacht“ heißt leise.
       - type: vue-component
         id: vm-lesen
         component: TextReader
@@ -80,7 +80,7 @@ blocks:
         id: vm-mond
         text: „Und meine Seele spannte weit ihre Flügel aus.“ Welches Bild steckt darin?
         options:
-          - text: Ein Vergleich, denn die Seele ist in diesem Vers wie ein kleiner Vogel.
+          - text: Ein Vergleich, denn die Seele ist in diesen Versen wie ein kleiner Vogel.
             correct: false
             info: Im Satz steht kein „wie“. Der Vogel wird nicht einmal genannt.
           - text: Kein Bild, denn auch eine Seele hat Flügel, die sie ausbreiten kann.
@@ -204,3 +204,36 @@ blocks:
               }
           rejected:
             - { seed: 1, answer: { "bilder": [] } }
+  - type: section
+    id: anwenden
+    title: Elas Nachricht vom Schulfest
+    blocks:
+      - type: open-task
+        id: vm-ela
+        task: |
+          Deine Freundin Ela schreibt für die Schülerzeitung und bittet dich: „Ich will nur die Sätze behalten, die ein Bild malen. Welche sind
+          das?“
+
+          (1) Die Turnhalle war ein Taubenschlag. (2) Der Kuchen ging schneller weg als letztes Jahr. (3) Herr Brandt tanzte wie ein
+          Pinguin. (4) Und wie voll es war!
+
+          Ein Taubenschlag ist ein Häuschen, in dem Tauben ständig ein und aus fliegen.
+
+          Antworte Ela zu jedem der vier Sätze: Bild oder nicht, welche Art, und woran du es siehst.
+        points:
+          - text: |-
+              Satz 1 ist eine Metapher: Die Turnhalle wird ohne „wie“ zum Taubenschlag, weil dort ständig viele kommen und gehen.
+            source: /bilder/vergleich-metapher/#regel
+          - text: |-
+              Satz 3 ist ein Vergleich: „wie“ stellt den tanzenden Herrn Brandt neben einen Pinguin.
+            source: /bilder/vergleich-metapher/#regel
+          - text: |-
+              Satz 2 malt kein Bild: Er vergleicht nur den Kuchenverkauf mit dem vom letzten Jahr.
+            source: /bilder/vergleich-metapher/#regel
+          - text: |-
+              Satz 4 malt kein Bild: Das „wie“ sagt nur, dass es sehr voll war, nichts aus einem anderen Bereich kommt dazu.
+            source: /bilder/vergleich-metapher/#regel
+        solution: |
+          Ela, behalte Satz 1 und 3. Satz 1 ist eine Metapher: Die Halle ist ein Taubenschlag, ohne „wie“, weil ständig
+          alle kommen und gehen. Satz 3 ist ein Vergleich mit „wie“. Satz 2 vergleicht nur dieses Jahr mit dem letzten, und in
+          Satz 4 bedeutet „wie“ nur „sehr“.

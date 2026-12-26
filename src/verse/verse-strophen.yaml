@@ -8,14 +8,15 @@ scope: |
   Die Kinder zählen Verse und Strophen in selbst gebauten Versen und lesen „Die drei Spatzen“ von Christian
   Morgenstern (fünf Strophen mit je zwei Versen, zehn Verse).
 blocks:
+  - type: text
+    text: |
+      Gedichte sehen anders aus als Geschichten: Sie stehen in kurzen Zeilen. Wenn ihr in der Klasse ein Gedicht übt und
+      jemand fragt „Ab wo liest du?“, hilft „ab da, wo er aufsteht“ wenig. „Zweite Strophe, dritter Vers“ findet jeder
+      sofort. Dafür musst du wissen, was man da zählt.
   - type: section
     id: einstieg
-    title: Satz oder Vers?
+    title: Ein Satz, zwei Zeilen
     blocks:
-      - type: text
-        text: |
-          Nach dieser Seite kannst du die Verse und Strophen eines Gedichts zählen. Was ein Vers ist, findest du an diesem
-          kleinen Gedicht heraus.
       - type: quote
         text: |
           Die Ente watschelt heute,  
@@ -41,17 +42,20 @@ blocks:
     id: regel
     title: Vers und Strophe
     blocks:
+      - type: text
+        text: |
+          Die Zeilen mit der Ente sind ein einziger Satz, und doch sind es zwei Zeilen. Ein Gedicht hat nämlich zwei Ordnungen
+          zugleich: Sätze, die mit einem Punkt, Frage- oder Ausrufezeichen enden, und Zeilen, die beim Schreiben bewusst
+          umbrochen werden. Die Zeilen heißen Verse. Deshalb kann ein Satz über zwei Verse laufen, und in einem Vers können
+          zwei Sätze stehen. Folgt auf einige Verse eine Leerzeile, ist eine Strophe zu Ende.
+
+          **Merke: Zähle Zeilen, nicht Sätze.**
       - type: definition
         term: Vers
         explanation: Eine Zeile eines Gedichts.
       - type: definition
         term: Strophe
-        explanation: Ein Block aus Versen, durch eine Leerzeile vom nächsten getrennt.
-      - type: note
-        title: Zähle Zeilen, nicht Sätze
-        blocks:
-          - type: text
-            text: Ein Satz kann über zwei Verse laufen. In einem Vers können auch zwei Sätze stehen. Gezählt werden immer die Zeilen.
+        explanation: Eine Gruppe von Versen, durch eine Leerzeile von der nächsten getrennt.
   - type: section
     id: beispiel
     title: Ein Gedicht im Raster
@@ -141,18 +145,37 @@ blocks:
             - { seed: 1, answer: { "verse": 12, "strophen": 4 } }
           rejected:
             - { seed: 1, answer: { "verse": 13, "strophen": 4 } }
+  - type: section
+    id: anwenden
+    title: Ben zählt nach
+    blocks:
       - type: open-task
-        id: vs-eigene
-        task: Schreib zwei Strophen mit je zwei Versen. In einer Strophe soll ein Satz über beide Verse laufen.
+        id: vs-ben
+        task: |
+          Ben aus deiner Klasse will sein Gedicht an die Gedichtwand hängen und dazuschreiben, wie es gebaut ist. Er schreibt dir: „Ich glaube,
+          es hat 4 Verse, weil es 4 Sätze sind, und 1 Strophe, weil alles von meinem Drachen handelt. Stimmt das?“
+
+          Er fliegt. Der Wind\
+          zieht mich ganz quer\
+          durch unsern Park.
+
+          Auf einmal reißt\
+          die dünne Schnur.\
+          Der Drachen hängt\
+          im Apfelbaum.
+
+          Antworte Ben in drei bis fünf Sätzen. Zeig ihm an einer Stelle seines Gedichts, warum.
         points:
-          - { text: "Ich habe zwei Strophen, mit einer Leerzeile dazwischen.", source: /verse/verse-strophen/#regel }
-          - { text: Jede Strophe hat genau zwei Zeilen., source: /verse/verse-strophen/#regel }
-          - { text: Ein Satz läuft über zwei Verse., source: /verse/verse-strophen/#regel }
+          - text: |-
+              Ich habe Ben geschrieben: Es sind 7 Verse, weil jede Zeile ein Vers ist, egal wie viele Sätze es sind.
+            source: /verse/verse-strophen/#regel
+          - text: |-
+              Es sind 2 Strophen, weil nach „durch unsern Park.“ eine Leerzeile steht. Dass alles vom Drachen handelt, ändert daran nichts.
+            source: /verse/verse-strophen/#regel
+          - text: |-
+              Ich habe eine Stelle gezeigt, an der Satz und Vers nicht zusammenfallen, zum Beispiel „Auf einmal reißt / die dünne Schnur.“: ein Satz, zwei Verse.
+            source: /verse/verse-strophen/#regel
         solution: |
-          Zum Beispiel:
-
-          Am Morgen kräht der Hahn so laut,
-          dass niemand weiterschläft.
-
-          Ich suche meinen Schuh.
-          Die Katze schläft darin.
+          Hallo Ben, es sind 7 Verse, nicht 4, denn jede Zeile ist ein Vers. „Auf einmal reißt die dünne Schnur.“ ist zum
+          Beispiel nur ein Satz, steht aber in zwei Zeilen. Und es sind 2 Strophen: Nach „durch unsern Park.“ kommt eine
+          Leerzeile, auch wenn es weiter um den Drachen geht.

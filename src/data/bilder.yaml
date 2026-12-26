@@ -33,7 +33,11 @@
     "sacheFalsch": ["ein Vogel", "ein Flugzeug", "der Mond"],
     "gemeinsam": "Beide sehen weich und bauschig aus.",
     "falsch":
-      ["Beide liegen gern auf dem alten Sofa.", "Beide ziehen langsam am Himmel.", "Beide sind fast immer ganz weiß."],
+      [
+        "Beide liegen gern auf dem alten Sofa.",
+        "Beide ziehen langsam am Himmel.",
+        "Beide kann man nachts gut ausschütteln.",
+      ],
     "wirkung": "Man sieht genauer, wie weich sie aussieht.",
     "wirkungFalsch":
       [
@@ -52,7 +56,7 @@
     "neben": "Auf dem Sofa liegt eine Decke",
     "wieFalsch": "Der Schnee ist wie ein Teller auf dem Feld",
     "sache": "der Schnee",
-    "sacheFalsch": ["der Nebel", "das Gras", "der Sand"],
+    "sacheFalsch": ["der Regen", "das Gras", "der Sand"],
     "gemeinsam": "Beide bedecken, was darunter liegt.",
     "falsch":
       ["Beide kann man leicht waschen.", "Beide schmelzen schnell in der Sonne.", "Beide sind aus weicher Wolle."],
@@ -72,7 +76,7 @@
     "meta2": "Zwei Eiszapfen greifen nach der Tasse",
     "steigerung": "Seine Hände sind größer als meine",
     "neben": "Im Glas schwimmt ein Stück Eis",
-    "wieFalsch": "Seine Hände sind warm wie Eis",
+    "wieFalsch": "Seine Hände sind kalt wie ein Kühlschrank",
     "sache": "seine Hände",
     "sacheFalsch": ["seine Füße", "seine Ohren", "seine Zähne"],
     "gemeinsam": "Beide sind sehr kalt.",
@@ -187,7 +191,7 @@
     "sache": "die Laterne",
     "sacheFalsch": ["der Polizist", "der Baum", "der Zaun"],
     "gemeinsam": "Beide stehen still und passen auf.",
-    "falsch": ["Beide tragen eine Uniform.", "Beide gehen die ganze Nacht auf und ab.", "Beide sind ziemlich groß."],
+    "falsch": ["Beide tragen eine Uniform.", "Beide gehen die ganze Nacht auf und ab.", "Beide tragen eine Mütze."],
     "wirkung": "Man sieht genauer, wie still sie wacht.",
     "wirkungFalsch":
       [
@@ -246,7 +250,7 @@
     "meta2": "Auf meinem Rücken liegt ein Felsbrocken",
     "steigerung": "Mein Rucksack ist schwerer als deiner",
     "neben": "Neben dem Rucksack liegt ein Stein",
-    "wieFalsch": "Mein Rucksack ist leicht wie ein Stein",
+    "wieFalsch": "Mein Rucksack ist schwer wie ein Kissen",
     "sache": "der Rucksack",
     "sacheFalsch": ["die Jacke", "der Pulli", "der Mantel"],
     "gemeinsam": "Beide drücken schwer nach unten.",
@@ -335,7 +339,7 @@
     "sache": "ihre Augen",
     "sacheFalsch": ["ihre Zähne", "ihre Ohrringe", "ihre Knöpfe"],
     "gemeinsam": "Beide leuchten und funkeln.",
-    "falsch": ["Beide stehen am Himmel.", "Beide sind nachts weit weg.", "Beide sind ziemlich rund."],
+    "falsch": ["Beide stehen am Himmel.", "Beide sind nachts weit weg.", "Beide fallen manchmal zu."],
     "wirkung": "Man sieht genauer, wie froh sie strahlen.",
     "wirkungFalsch":
       [

@@ -8,12 +8,14 @@ scope: |
   nüchternen Satz wird eine Personifikation, wenn das Ding etwas Menschliches tut. Lesegedicht ist „Mondnacht“ von
   Joseph von Eichendorff (der Himmel küsst die Erde still).
 blocks:
+  - type: text
+    text: |
+      Du findest Personifikationen. Jetzt zählt, was sie mit dir machen. Stell dir vor, du liest eine Gruselgeschichte vor,
+      und der Wind darin „summt ein Liedchen“. Schon ist die Spannung weg.
   - type: section
     id: einstieg
     title: Freundlich oder böse?
     blocks:
-      - type: text
-        text: Nach dieser Seite kannst du erklären, wie ein Ding durch eine Personifikation wirkt.
       - type: single-choice
         id: pw-probe
         text: „Der Sturm ballt die Fäuste.“ Wie wirkt der Sturm?
@@ -32,21 +34,14 @@ blocks:
     id: regel
     title: Vom Tun zum Gefühl
     blocks:
-      - type: table
-        caption: Was das Tun sagt
-        header: [Das Ding, Es wirkt]
-        rows:
-          - [singt ein Schlaflied, sanft]
-          - [brüllt oder schimpft, bedrohlich]
-          - [gähnt, müde]
-          - [tanzt oder lacht, fröhlich]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Es wirkt lebendig“ sagt zu wenig. Lebendig wirkt jede Personifikation. Sag, **wie**: sanft, bedrohlich,
-              müde oder fröhlich.
+      - type: text
+        text: |
+          Der Sturm hat keine Fäuste, und doch weißt du sofort: Hier droht etwas. Du überträgst, was du von Menschen kennst, denn
+          wer die Fäuste ballt, ist wütend. So erklärst du jede Personifikation: Frag, wie sich jemand fühlt, der das tut. Wer
+          ein Schlaflied singt, ist sanft, wer gähnt, müde, wer lacht, fröhlich. Oft entscheidet ein einzelnes Wort mit, etwa
+          „still“, „wütend“ oder „höflich“. „Es wirkt lebendig“ sagt zu wenig, denn lebendig wirkt jede Personifikation.
+
+          **Merke: Nenne das Tun und dann das Gefühl, das dazu passt.**
   - type: section
     id: beispiel
     title: Ein Kuss in der Nacht
@@ -159,9 +154,9 @@ blocks:
                   {
                     "bilder":
                       [
-                        { "vers": 0, "von": 2, "bis": 2, "art": "personifikation" },
-                        { "vers": 1, "von": 4, "bis": 6, "art": "vergleich" },
-                        { "vers": 2, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 1, "von": 5, "bis": 6, "art": "metapher" },
+                        { "vers": 2, "von": 3, "bis": 5, "art": "vergleich" },
+                        { "vers": 3, "von": 6, "bis": 6, "art": "metapher" },
                       ],
                   },
               }
@@ -187,41 +182,34 @@ blocks:
             correct: false
             info: Der Satz ist ein Bild. Er sagt nichts über eine Krankheit.
         explanation: Eine Begründung nennt das menschliche Tun und wie sich jemand dabei fühlt.
+  - type: section
+    id: anwenden
+    title: Jans Gruselgeschichte
+    blocks:
       - type: open-task
-        id: pw-eigene
+        id: pw-grusel
         task: |
-          Schreib zwei Personifikationen über das Wetter: eine, die freundlich wirkt, und eine, die bedrohlich wirkt.
+          Für die Lesenacht schreibt dein Freund Jan den Anfang einer Gruselgeschichte. Er fragt dich: „Es soll richtig unheimlich sein.
+          Passt alles?“
+
+          (1) Die alten Bäume tuschelten im Dunkeln. (2) Die alte Tür ächzte. (3) Die Lampe über dem Eingang zwinkerte fröhlich. (4) Der
+          Wind heulte vor Wut.
+
+          Schreib Jan: Welcher Satz stört die Stimmung und warum? Wie wirkt einer der anderen Sätze? Schreib den störenden Satz
+          neu, ohne „wie“.
         points:
-          - {
-              text: "In beiden Sätzen tut das Wetter etwas, das nur Menschen tun.",
-              source: /personifikation/personifikation-finden/#regel,
-            }
-          - { text: "Ich habe nicht „wie“ verwendet.", source: /personifikation/personifikation-finden/#regel }
-          - {
-              text: "Der eine Satz wirkt freundlich, der andere bedrohlich.",
-              source: /personifikation/personifikation-wirkt/#regel,
-            }
+          - text: |-
+              Satz 3 stört: Wer fröhlich zwinkert, hat gute Laune. Das wirkt freundlich, nicht unheimlich.
+            source: /personifikation/personifikation-wirkt/#regel
+          - text: |-
+              Bei einem anderen Satz nenne ich das Tun und das Gefühl, zum Beispiel: Wer tuschelt, hat etwas zu verbergen.
+            source: /personifikation/personifikation-wirkt/#regel
+          - text: |-
+              In meinem neuen Satz tut die Lampe etwas Menschliches, das Angst oder Spannung macht.
+            source: /personifikation/personifikation-wirkt/#regel
+          - text: |-
+              Mein neuer Satz hat weder „wie“ noch „als ob“.
+            source: /personifikation/personifikation-finden/#regel
         solution: |
-          Zum Beispiel:
-
-          **Freundlich:** Die Sonne kitzelt mir die Nase.
-
-          **Bedrohlich:** Der Sturm rüttelt wütend an unserer Tür.
-      - type: open-task
-        id: pw-deuten
-        task: |
-          In „Mondnacht“ heißt es: „Es war, als hätt’ der Himmel / Die Erde still geküsst.“
-          Erkläre, wie die Nacht dadurch wirkt. Sag, welches Wort
-          dir das zeigt und wie sich ein Mensch fühlt, dem das geschieht.
-        points:
-          - { text: Ich nenne das menschliche Tun., source: /personifikation/personifikation-finden/#regel }
-          - {
-              text: "Ich sage, wie die Nacht wirkt, genauer als „lebendig“.",
-              source: /personifikation/personifikation-wirkt/#regel,
-            }
-          - { text: Ich belege es mit Wörtern aus dem Gedicht., source: /personifikation/personifikation-wirkt/#regel }
-        solution: |
-          Zum Beispiel:
-
-          Der Himmel „küsst“ die Erde, und zwar „still“. Ein Kuss ist zärtlich, und wer ihn bekommt, fühlt sich geliebt
-          und ruhig. Die Nacht wirkt dadurch sanft und friedlich.
+          Jan, Satz 3 passt nicht: Wer fröhlich zwinkert, meint es nett, da gruselt sich niemand. Satz 1 ist gut, denn wer
+          tuschelt, hat etwas zu verbergen. Schreib lieber: „Die Lampe über dem Eingang starrte uns böse an.“

@@ -1,7 +1,7 @@
 ---
 title: Mondnacht
 author: Joseph von Eichendorff
-year: 1864
+year: 1837
 source: "Joseph von Eichendorff, Sämmtliche Werke, Band 1, Leipzig 1864 (Wortlaut nach Wikisource, Rechtschreibung behutsam angepasst)"
 licence: gemeinfrei
 ---

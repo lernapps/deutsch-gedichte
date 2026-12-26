@@ -8,12 +8,14 @@ scope: |
   „Du bist wie eine Blume“ von Heinrich Heine reimen sich in jeder Strophe nur Vers 2 und 4 (abcb): Nicht jede
   Strophe hat eine der drei Formen.
 blocks:
+  - type: text
+    text: |
+      Du hörst jetzt, welche Versenden zusammenklingen. Nicht immer sind es Nachbarn. Wenn du ein Gedicht auswendig lernst
+      oder selbst weiterschreibst, hilft dir das Muster: Du weißt, welcher Klang noch kommen muss.
   - type: section
     id: einstieg
     title: Welche Verse gehören zusammen?
     blocks:
-      - type: text
-        text: Nach dieser Seite erkennst du, nach welchem Muster sich die Verse einer Strophe reimen.
       - type: quote
         text: |
           Mein Hund hat einen Ball,  
@@ -39,33 +41,24 @@ blocks:
         explanation: Die Reime wechseln sich ab. Das nennt man Kreuzreim.
   - type: section
     id: regel
-    title: Reimbuchstaben
+    title: Die Plätze der Reime
     blocks:
       - type: text
         text: |
-          Gib jedem Versende einen Buchstaben. Gleicher Klang bekommt denselben Buchstaben. Der erste Klang heißt a,
-          der nächste neue b.
+          In der Strophe mit dem Ball findet Vers 1 seinen Partner erst in Vers 3, Vers 2 erst in Vers 4. Mit Reimbuchstaben
+          sieht man das auf einen Blick: a b a b. Dieselben Reime könnten auch auf anderen Plätzen stehen, und dann hörst du den
+          Partner früher oder später. Für vier Verse haben drei solche Muster einen Namen. Nicht jede Strophe hat eines davon.
+
+          **Merke: Setz erst alle vier Buchstaben, dann nenne die Form.**
       - type: definition
         term: Paarreim
-        explanation: Zwei benachbarte Verse reimen sich, a a b b.
+        explanation: Zwei Nachbarverse reimen sich, a a b b.
       - type: definition
         term: Kreuzreim
         explanation: Die Reime wechseln sich ab, a b a b.
       - type: definition
         term: Umarmender Reim
         explanation: Ein Reimpaar steht zwischen den Versen des anderen, a b b a.
-      - type: table
-        caption: Die drei Reimformen
-        header: [Reimform, Buchstaben]
-        rows:
-          - [Paarreim (Nachbarn reimen sich), a a b b]
-          - [Kreuzreim (Reime wechseln), a b a b]
-          - [umarmender Reim (Paar in der Mitte), a b b a]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: Schau nicht nur auf Vers 1 und 2. Erst alle vier Buchstaben zeigen die Form.
   - type: section
     id: beispiel
     title: Nicht jede Strophe passt
@@ -151,3 +144,33 @@ blocks:
             - { seed: 1, answer: { "buchstaben": ["a", "b", "b", "c"] } }
           rejected:
             - { seed: 1, answer: { "buchstaben": ["a", "a", "a", "a"] } }
+  - type: section
+    id: anwenden
+    title: Hat Nour recht?
+    blocks:
+      - type: open-task
+        id: rf-nour
+        task: |
+          Ihr sollt zu dieser Strophe die Reimform an die Tafel schreiben. Nour neben dir sagt: „Ganz klar Paarreim! ‚Warmen‘ und
+          ‚Armen‘ stehen doch direkt nebeneinander.“
+
+          Der Regen klopft ans Dach,\
+          ich sitze hier im Warmen,\
+          die Katze in den Armen,\
+          und bin noch lange wach.
+
+          Erkläre Nour in drei bis vier Sätzen, welche Form die Strophe hat und was Nour übersehen hat.
+        points:
+          - text: |-
+              Ich habe jedem Versende einen Buchstaben gegeben: Dach a, Warmen b, Armen b, wach a.
+            source: /reimformen/reimformen/#regel
+          - text: |-
+              Nour hat nur auf Vers 2 und 3 geschaut. Beim Paarreim müssten sich auch Vers 1 und 2 reimen.
+            source: /reimformen/reimformen/#regel
+          - text: |-
+              Es ist ein umarmender Reim: „Dach“ und „wach“ schließen das Paar „Warmen“ und „Armen“ ein.
+            source: /reimformen/reimformen/#regel
+        solution: |
+          Nour, schau auf alle vier Verse: „Dach“ a, „Warmen“ b, „Armen“ b, „wach“ a. Beim Paarreim müsste sich Vers 1 mit
+          Vers 2 reimen, aber „Dach“ und „Warmen“ klingen verschieden. Es ist ein umarmender Reim, weil „Dach“ und „wach“ das
+          Paar in der Mitte einschließen.

@@ -8,13 +8,13 @@ scope: |
 blocks:
   - type: text
     text: |
-      Epik, Lyrik, Dramatik: „Ich kann erzählende, lyrische und dramatische Texte an ihren Merkmalen unterscheiden.“ Kurz zur Erinnerung:
+      Bevor du in Gedichten zählst und suchst, kurz zu Epik, Lyrik, Dramatik:
 
       - **Epik** erzählt eine Geschichte, zum Beispiel ein Märchen.
       - **Dramatik** ist zum Spielen da: Figuren sprechen mit verteilten Rollen.
       - **Lyrik** sind Gedichte. Sie stehen in Versen, sind oft kurz und reimen sich oft.
 
-      Hier geht es um Lyrik.
+      Hier geht es um Lyrik, also um die Texte, in denen du gleich Verse zählst.
   - type: self-test
     question: Welcher Text ist ein Gedicht, obwohl er sich nicht reimt?
     options:

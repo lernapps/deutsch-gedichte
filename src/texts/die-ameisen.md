@@ -1,7 +1,7 @@
 ---
 title: Die Ameisen
 author: Joachim Ringelnatz
-year: 1933
+year: 1912
 source: "Joachim Ringelnatz, 103 Gedichte, Berlin 1933 (Wortlaut nach Wikisource)"
 licence: gemeinfrei
 ---
