@@ -354,7 +354,7 @@ Zum Schluss setzt du nur die Buchstaben. Manche Verse klingen fast gleich, hör 
   - Nr. 64: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Am Zaun steht eine Kuh, 2. Im Teich schwimmt ein Fisch, 3. Der Teig wird zum Gemisch, 4. Wir haben Brot genug. → Lösung: a b b c
   - Nr. 65: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Tisch steht in der Mitte, 2. Das Kind sitzt in der Wanne, 3. Der Nachbar zahlt die Miete, 4. Ich habe eine Bitte. → Lösung: a b c a
   - Nr. 66: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Kinder spielen Karten, 2. Das Rennen will gleich starten, 3. Mein Bruder würfelt eine Eins, 4. Die Köchin kocht den Reis. → Lösung: a a b c
-  - Nr. 67: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Spatz sitzt auf der Tonne, 2. Die Katze döst in der Sonne, 3. Die Kinder spielen Karten, 4. Wir müssen lange raten. → Lösung: a a b c
+  - Nr. 67: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Spatz sitzt auf der Tonne, 2. Die Katze döst in der Sonne, 3. Die Kinder spielen Karten, 4. Die Katze hat zwei Narben. → Lösung: a a b c
 
 ### Aufgabe rf-nour
 

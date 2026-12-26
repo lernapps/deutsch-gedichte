@@ -49,7 +49,7 @@ Bevor du in Gedichten zählst und suchst, kurz zu Epik, Lyrik, Dramatik:
 - **Dramatik** ist zum Spielen da: Figuren sprechen mit verteilten Rollen.
 - **Lyrik** sind Gedichte. Sie stehen in Versen, sind oft kurz und reimen sich oft.
 
-Hier geht es um Lyrik.
+Hier geht es um Lyrik, also um die Texte, in denen du gleich Verse zählst.
 
 Kurztest: Welcher Text ist ein Gedicht, obwohl er sich nicht reimt?
 - Es war einmal ein Frosch. Er lebte in einem Brunnen.: Das erzählt in fortlaufenden Sätzen. Es gehört zur Epik.

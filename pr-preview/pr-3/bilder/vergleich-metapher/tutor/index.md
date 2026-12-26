@@ -187,16 +187,21 @@ Suche die Bilder jetzt in vier Versen.
   - F3: Einen Menschen, der etwas tut, für eine Personifikation gehalten.
 - Link zu Nummer n: `../?vm-art-3=n&via=tutor#vm-art-3`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Was steckt in diesem Satz? „Der Himmel ist heute ein blaues Zelt.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Metapher
-  - Nr. 2: Was steckt in diesem Satz? „Die Waschmaschine brummt wie ein Bär.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Vergleich
-  - Nr. 3: Was steckt in diesem Satz? „Wie man Waffeln backt, weiß ich.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: kein sprachliches Bild
-  - Nr. 4: Was steckt in diesem Satz? „Die Katze schläft auf dem Sofa.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: kein sprachliches Bild
-  - Nr. 5: Was steckt in diesem Satz? „Mein Turm ist höher als deiner.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: kein sprachliches Bild
-  - Nr. 6: Was steckt in diesem Satz? „Die Straße ist am Morgen ein Spiegel.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Metapher
-  - Nr. 7: Was steckt in diesem Satz? „Der Roboter steht da wie eine Säule.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 1: Was steckt in diesem Satz? „Der Nebel ist heute eine graue Wand.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Metapher
+  - Nr. 2: Was steckt in diesem Satz? „Der Bus schnauft wie ein altes Pferd.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 3: Was steckt in diesem Satz? „Ich mache es so wie immer.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 4: Was steckt in diesem Satz? „Der Fluss glänzt wie ein Silberband.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 5: Was steckt in diesem Satz? „Wie man Waffeln backt, weiß ich.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 6: Was steckt in diesem Satz? „Mein Turm ist höher als deiner.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 7: Was steckt in diesem Satz? „Die Straße ist am Morgen ein Spiegel.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Metapher
   - Nr. 8: Was steckt in diesem Satz? „Im Zimmer brennt ein Feuerwerk der Farben.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Metapher
-  - Nr. 9: Was steckt in diesem Satz? „Mein Fahrrad ist schneller als der Wind.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Vergleich
-  - Nr. 10: Was steckt in diesem Satz? „Lea ist größer als ihr Bruder.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 9: Was steckt in diesem Satz? „Der Himmel ist heute ein blaues Zelt.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Metapher
+  - Nr. 10: Was steckt in diesem Satz? „Der Roboter steht da wie eine Säule.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 11: Was steckt in diesem Satz? „Mein Fahrrad ist schneller als der Wind.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 12: Was steckt in diesem Satz? „Die Katze schläft auf dem Sofa.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 13: Was steckt in diesem Satz? „Lea ist größer als ihr Bruder.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 14: Was steckt in diesem Satz? „Die Waschmaschine brummt wie ein Bär.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 15: Was steckt in diesem Satz? „Die Stadt ist nachts ein Lichtermeer.“ - Vergleich - Metapher - kein sprachliches Bild → Lösung: Metapher
 
 ### Aufgabe vm-umbau
 
@@ -222,16 +227,16 @@ Suche die Bilder jetzt in vier Versen.
   - Nr. 11: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Die Sterne sind Diamanten der Nacht.“ - Die Sterne funkeln wie Diamanten. - Die Sterne sind weiter weg als der Mond. - Die Sterne sind wie Kieselsteine. - Oben glitzern tausend Diamanten. → Lösung: Die Sterne funkeln wie Diamanten.
   - Nr. 12: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Ihre Augen sind zwei Sterne.“ - Ihre Augen sind dunkler als meine. - In ihrem Gesicht funkeln zwei Sterne. - Ihre Augen sind wie Kohlen. - Ihre Augen leuchten wie Sterne. → Lösung: Ihre Augen leuchten wie Sterne.
   - Nr. 13: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Ihr Haar glänzt wie Gold.“ - Ihr Haar ist pures Gold. - Im Safe liegt Gold. - Ihr Haar ist länger als meins. - Ihr Haar leuchtet wie die Sonne. → Lösung: Ihr Haar ist pures Gold.
-  - Nr. 14: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Mein Rucksack ist ein Stein auf dem Rücken.“ - Mein Rucksack ist schwer wie ein Stein. - Mein Rucksack ist schwerer als deiner. - Auf meinem Rücken liegt ein Felsbrocken. - Mein Rucksack ist leicht wie ein Stein. → Lösung: Mein Rucksack ist schwer wie ein Stein.
+  - Nr. 14: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Mein Rucksack ist ein Stein auf dem Rücken.“ - Mein Rucksack ist schwer wie ein Stein. - Mein Rucksack ist schwerer als deiner. - Auf meinem Rücken liegt ein Felsbrocken. - Mein Rucksack ist schwer wie ein Kissen. → Lösung: Mein Rucksack ist schwer wie ein Stein.
   - Nr. 15: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Ihr Haar glänzt wie Gold.“ - Im Safe liegt Gold. - Ihr Haar ist länger als meins. - Ihr Haar leuchtet wie die Sonne. - Ihr Haar ist pures Gold. → Lösung: Ihr Haar ist pures Gold.
   - Nr. 16: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Die Sterne sind Diamanten der Nacht.“ - Oben glitzern tausend Diamanten. - Die Sterne funkeln wie Diamanten. - Die Sterne sind weiter weg als der Mond. - Die Sterne sind wie Kieselsteine. → Lösung: Die Sterne funkeln wie Diamanten.
   - Nr. 17: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Die Suppe ist heiß wie Feuer.“ - Die Suppe brennt wie Feuer. - Die Suppe ist flüssiges Feuer. - Die Suppe ist heißer als der Tee. - Unter der Suppe brennt ein Feuer. → Lösung: Die Suppe ist flüssiges Feuer.
-  - Nr. 18: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Mein Rucksack ist ein Stein auf dem Rücken.“ - Mein Rucksack ist schwer wie ein Stein. - Auf meinem Rücken liegt ein Felsbrocken. - Mein Rucksack ist leicht wie ein Stein. - Mein Rucksack ist schwerer als deiner. → Lösung: Mein Rucksack ist schwer wie ein Stein.
+  - Nr. 18: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Mein Rucksack ist ein Stein auf dem Rücken.“ - Mein Rucksack ist schwer wie ein Stein. - Auf meinem Rücken liegt ein Felsbrocken. - Mein Rucksack ist schwer wie ein Kissen. - Mein Rucksack ist schwerer als deiner. → Lösung: Mein Rucksack ist schwer wie ein Stein.
   - Nr. 19: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Ihr Haar glänzt wie Gold.“ - Im Safe liegt Gold. - Ihr Haar ist pures Gold. - Ihr Haar ist länger als meins. - Ihr Haar leuchtet wie die Sonne. → Lösung: Ihr Haar ist pures Gold.
   - Nr. 20: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Die Laterne steht da wie ein Wächter.“ - Die Laterne ist höher als der Zaun. - Vor dem Tor steht ein Wächter. - Die Laterne wacht wie ein Polizist. - Die Laterne ist ein Wächter an der Ecke. → Lösung: Die Laterne ist ein Wächter an der Ecke.
   - Nr. 21: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Der Schnee liegt wie eine Decke auf dem Feld.“ - Auf dem Sofa liegt eine Decke. - Der Schnee sieht aus wie eine Decke. - Der Schnee ist heute tiefer als gestern. - Der Schnee ist eine Decke auf dem Feld. → Lösung: Der Schnee ist eine Decke auf dem Feld.
   - Nr. 22: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Die Klasse ist laut wie ein Bienenstock.“ - In der Klasse klingt es wie in einem Bienenstock. - Die Klasse ist ein Bienenstock. - Die Klasse ist lauter als gestern. - Vor der Klasse steht ein Bienenstock. → Lösung: Die Klasse ist ein Bienenstock.
-  - Nr. 23: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Mein Rucksack ist ein Stein auf dem Rücken.“ - Mein Rucksack ist schwerer als deiner. - Mein Rucksack ist schwer wie ein Stein. - Mein Rucksack ist leicht wie ein Stein. - Auf meinem Rücken liegt ein Felsbrocken. → Lösung: Mein Rucksack ist schwer wie ein Stein.
+  - Nr. 23: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Mein Rucksack ist ein Stein auf dem Rücken.“ - Mein Rucksack ist schwerer als deiner. - Mein Rucksack ist schwer wie ein Stein. - Mein Rucksack ist schwer wie ein Kissen. - Auf meinem Rücken liegt ein Felsbrocken. → Lösung: Mein Rucksack ist schwer wie ein Stein.
   - Nr. 24: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Ihr Haar glänzt wie Gold.“ - Im Safe liegt Gold. - Ihr Haar ist länger als meins. - Ihr Haar ist pures Gold. - Ihr Haar leuchtet wie die Sonne. → Lösung: Ihr Haar ist pures Gold.
   - Nr. 25: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Die Sterne sind Diamanten der Nacht.“ - Oben glitzern tausend Diamanten. - Die Sterne funkeln wie Diamanten. - Die Sterne sind wie Kieselsteine. - Die Sterne sind weiter weg als der Mond. → Lösung: Die Sterne funkeln wie Diamanten.
   - Nr. 26: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Ihre Augen leuchten wie Sterne.“ - Ihre Augen sind zwei Sterne. - Ihre Augen glänzen wie Sterne. - Über ihr leuchten zwei Sterne. - Ihre Augen sind dunkler als meine. → Lösung: Ihre Augen sind zwei Sterne.
@@ -240,9 +245,7 @@ Suche die Bilder jetzt in vier Versen.
   - Nr. 29: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Ihr Haar ist pures Gold.“ - Ihr Haar ist länger als meins. - Ihr Haar glänzt wie Sand. - Ihr Haar glänzt wie Gold. - Auf ihrem Kopf liegt pures Gold. → Lösung: Ihr Haar glänzt wie Gold.
   - Nr. 30: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Ihr Haar glänzt wie Gold.“ - Ihr Haar ist länger als meins. - Ihr Haar ist pures Gold. - Ihr Haar leuchtet wie die Sonne. - Im Safe liegt Gold. → Lösung: Ihr Haar ist pures Gold.
   - Nr. 31: Mach aus der Metapher einen Vergleich. Welcher Satz ist es? „Ihre Augen sind zwei Sterne.“ - In ihrem Gesicht funkeln zwei Sterne. - Ihre Augen leuchten wie Sterne. - Ihre Augen sind dunkler als meine. - Ihre Augen sind wie Kohlen. → Lösung: Ihre Augen leuchten wie Sterne.
-  - Nr. 32: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Die Suppe ist heiß wie Feuer.“ - Die Suppe brennt wie Feuer. - Die Suppe ist heißer als der Tee. - Unter der Suppe brennt ein Feuer. - Die Suppe ist flüssiges Feuer. → Lösung: Die Suppe ist flüssiges Feuer.
-  - Nr. 33: Mach aus dem Vergleich eine Metapher. Welcher Satz ist es? „Ihre Augen leuchten wie Sterne.“ - Ihre Augen sind dunkler als meine. - Ihre Augen glänzen wie Sterne. - Über ihr leuchten zwei Sterne. - Ihre Augen sind zwei Sterne. → Lösung: Ihre Augen sind zwei Sterne.
-- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vm-finden-1
 
@@ -329,16 +332,15 @@ Suche die Bilder jetzt in vier Versen.
   - Nr. 28: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Ball ist rot wie eine Kirsche, 2. Auf der Autobahn steht eine Blechlawine, 3. Der Zug fährt um acht Uhr ab, 4. Die Wolke ist weich wie ein Kissen. → Lösung: - 1: „wie eine Kirsche“, Vergleich - 2: „Blechlawine“, Metapher - 4: „wie ein Kissen“, Vergleich
   - Nr. 29: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Katze trinkt ihre Milch, 2. Am Abend regnet es stark, 3. Wie spät ist es schon? 4. Auf der Autobahn steht eine Blechlawine. → Lösung: - 4: „Blechlawine“, Metapher
   - Nr. 30: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Am Abend regnet es stark, 2. Der Mond ist rund wie ein Käse, 3. Mein Bruder ist ein Bücherwurm, 4. Sie rennt, als hätte sie Flügel. → Lösung: - 2: „wie ein Käse“, Vergleich - 3: „Bücherwurm“, Metapher - 4: „als hätte sie Flügel“, Vergleich
-  - Nr. 31: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Wie heißt dein neuer Hund? 2. Der Schnee ist eine weiße Decke, 3. Die Wolke ist weich wie ein Kissen, 4. Der Ball ist rot und neu. → Lösung: - 2: „weiße Decke“, Metapher - 3: „wie ein Kissen“, Vergleich
-- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vm-ela
 
-- Aufgabe: Deine Freundin Ela schreibt für die Schülerzeitung und bittet dich: „Ich will nur die Sätze behalten, die ein Bild malen. Welche sind das?“ (1) Die Turnhalle war ein Taubenschlag. (2) Der Kuchen ging schneller weg als letztes Jahr. (3) Herr Brandt tanzte wie ein Pinguin. (4) Und wie voll es war! Antworte Ela zu jedem der vier Sätze: Bild oder nicht, welche Art, und woran du es siehst.
+- Aufgabe: Deine Freundin Ela schreibt für die Schülerzeitung und bittet dich: „Ich will nur die Sätze behalten, die ein Bild malen. Welche sind das?“ (1) Die Turnhalle war ein Taubenschlag. (2) Der Kuchen ging schneller weg als letztes Jahr. (3) Herr Brandt tanzte wie ein Pinguin. (4) Und wie voll es war! Ein Taubenschlag ist ein Häuschen, in dem Tauben ständig ein und aus fliegen. Antworte Ela zu jedem der vier Sätze: Bild oder nicht, welche Art, und woran du es siehst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Satz 1 ist eine Metapher: Die Turnhalle wird ohne „wie“ zum Taubenschlag, weil dort ständig viele kommen und gehen. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
-  - P2 (Inhalt) Satz 3 ist ein Vergleich: „wie“ stellt den tanzenden Herrn Kaya neben einen Pinguin. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
+  - P2 (Inhalt) Satz 3 ist ein Vergleich: „wie“ stellt den tanzenden Herrn Brandt neben einen Pinguin. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
   - P3 (Inhalt) Satz 2 malt kein Bild: Er vergleicht nur den Kuchenverkauf mit dem vom letzten Jahr. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
   - P4 (Inhalt) Satz 4 malt kein Bild: Das „wie“ sagt nur, dass es sehr voll war, nichts aus einem anderen Bereich kommt dazu. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
 - Musterantwort: Ela, behalte Satz 1 und 3. Satz 1 ist eine Metapher: Die Halle ist ein Taubenschlag, ohne „wie“, weil ständig alle kommen und gehen. Satz 3 ist ein Vergleich mit „wie“. Satz 2 vergleicht nur dieses Jahr mit dem letzten, und in Satz 4 bedeutet „wie“ nur „sehr“.

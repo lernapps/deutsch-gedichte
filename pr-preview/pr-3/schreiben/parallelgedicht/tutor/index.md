@@ -74,13 +74,16 @@ Reimen sich die Nachbarn nicht mehr, hast du die Form verlassen.
 
 - Aufgabe `pg-fehler` (unten)
 
-### Dein Parallelgedicht
+### Miras Radtour
+
+Mira aus deiner Klasse schreibt dir: „Ich will unsere Radtour als Gedicht wie ‚Die Ameisen‘ in die Klassenzeitung bringen. Hilfst du?“
+
+Miras Notiz: „Ben und ich, Sonntagfrüh los, wir wollten bis zum See. Hinter dem Dorf kam Regen, meine Kette sprang ab.
+Wir sind umgekehrt. Zu Hause gab es Waffeln.“
 
 Interaktiv: Der Schreibfahrplan: Ziel und Adressat, Plan, Schreiben, Überarbeiten.
 
 Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie im Vorbild.
-
-### Miras Radtour
 
 - Aufgabe `pg-radtour` (unten)
 
@@ -102,9 +105,9 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Schon bald, da waren beide dort / und blieben lange an dem Ort. – Die Verse reimen sich, aber sie springen ans Ende. Im Vorbild kommt erst ein Problem unterwegs.
-  - ✓ Am Gartenzaun, gleich nebenan, / da fing der Fuß zu brennen an. – Ein naher Ort und das Problem, dazu ein Paarreim. Genauso gehen Vers 3 und 4 des Vorbilds.
-  - ✗ Am Gartenzaun, gleich nebenan, / da taten ihnen die Füße weh. – Ort und Problem stimmen, aber die zwei Verse reimen sich nicht.
-- Lösung: Am Gartenzaun, gleich nebenan, / da fing der Fuß zu brennen an.
+  - ✓ Am Gartenzaun, nach kurzem Lauf, / da ging ein Schuh von selber auf. – Ein naher Ort und das Problem, dazu ein Paarreim. Genauso gehen Vers 3 und 4 des Vorbilds.
+  - ✗ Am Gartenzaun, nach kurzem Lauf, / da taten ihnen die Füße weh. – Ort und Problem stimmen, aber die zwei Verse reimen sich nicht.
+- Lösung: Am Gartenzaun, nach kurzem Lauf, / da ging ein Schuh von selber auf.
 - Erklärung: Die Form besteht aus Paarreimen und aus den Schritten Aufbruch, Problem unterwegs, Aufgeben.
 - Link: [../?via=tutor#pg-weiter](../?via=tutor#pg-weiter)
 
@@ -134,13 +137,13 @@ Interaktiv: Schreib sechs Verse in drei Paarreimen, jeden ungefähr so lang wie 
 
 ### Aufgabe pg-radtour
 
-- Aufgabe: Mira aus deiner Klasse schreibt dir: „Ich will unsere Radtour als Gedicht wie ‚Die Ameisen‘ in die Klassenzeitung bringen. Hilfst du?“ Miras Notiz: „Ben und ich, Sonntagfrüh los, wir wollten bis zum See. Hinter dem Dorf kam Regen, meine Kette sprang ab. Wir sind umgekehrt. Zu Hause gab es Waffeln.“ Schreib das Gedicht mit Überschrift und bau ein sprachliches Bild ein.
+- Aufgabe: Schreib Miras Gedicht jetzt mit Überschrift auf und bau ein sprachliches Bild ein.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Aus Miras Notiz: Zwei brechen zum See auf, unterwegs kommen Regen oder die kaputte Kette, am Ende kehren sie um. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
   - P2 (Inhalt) Es sind sechs Verse, und Vers 1 und 2, 3 und 4, 5 und 6 reimen sich jeweils rein. Quelle: [/reimformen/reimformen/#regel](../../../reimformen/reimformen/#regel)
   - P3 (Inhalt) Ein Vers enthält ein sprachliches Bild, zum Beispiel „nass wie Fische“. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
   - P4 (Inhalt) Die Überschrift nennt, worum es geht, oder macht neugierig. Quelle: [/schreiben/parallelgedicht/#regel](../../../schreiben/parallelgedicht/#regel)
-- Musterantwort: **Nicht bis zum See** Zwei Freunde wollten an den See,\ sie radelten durch Gras und Klee.\ Da sprang die Kette ab, o Schreck,\ sie standen mitten tief im Dreck.\ Sie kehrten um, nass wie zwei Fische,\ und aßen Waffeln froh am Tische.
+- Musterantwort: **Nicht bis zum See** Zwei Freunde wollten an den See,\ sie radelten durch Gras und Klee.\ Da kam der Regen, o Schreck,\ die Kette sprang, sie standen im Dreck.\ Sie kehrten um, nass wie zwei Fische,\ und aßen Waffeln froh am Tische.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#pg-radtour](../?via=tutor#pg-radtour)

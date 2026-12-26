@@ -89,6 +89,10 @@ Suche die Bilder in vier Versen. Es können alle drei Arten vorkommen.
 
 - Aufgabe `pf-finden-2` (unten)
 
+### Der Wetterbericht
+
+- Aufgabe `pf-wetter` (unten)
+
 ### Aufgabe pf-probe
 
 - Aufgabe: „Die alte Tür seufzt beim Öffnen.“ Was ist an diesem Satz besonders?
@@ -184,18 +188,26 @@ Suche die Bilder in vier Versen. Es können alle drei Arten vorkommen.
   - F3: Einen Menschen, der etwas tut, für eine Personifikation gehalten.
 - Link zu Nummer n: `../?pf-art-3=n&via=tutor#pf-art-3`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Was steckt in diesem Satz? „Der Kühlschrank träumt vom Sommer.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Personifikation
-  - Nr. 2: Was steckt in diesem Satz? „Der Himmel ist heute ein blaues Zelt.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Metapher
-  - Nr. 3: Was steckt in diesem Satz? „Wie man Waffeln backt, weiß ich.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: kein sprachliches Bild
-  - Nr. 4: Was steckt in diesem Satz? „Die Waschmaschine brummt wie ein Bär.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Vergleich
-  - Nr. 5: Was steckt in diesem Satz? „Mein Wecker schimpft schon früh am Morgen.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Personifikation
-  - Nr. 6: Was steckt in diesem Satz? „Mein Turm ist höher als deiner.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: kein sprachliches Bild
-  - Nr. 7: Was steckt in diesem Satz? „Der Roboter steht da wie eine Säule.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Vergleich
-  - Nr. 8: Was steckt in diesem Satz? „Die Straße ist am Morgen ein Spiegel.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Metapher
-  - Nr. 9: Was steckt in diesem Satz? „Mein Fahrrad ist schneller als der Wind.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Vergleich
-  - Nr. 10: Was steckt in diesem Satz? „Lea ist größer als ihr Bruder.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: kein sprachliches Bild
-  - Nr. 11: Was steckt in diesem Satz? „Die Katze schläft auf dem Sofa.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: kein sprachliches Bild
-  - Nr. 12: Was steckt in diesem Satz? „Im Zimmer brennt ein Feuerwerk der Farben.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Metapher
+  - Nr. 1: Was steckt in diesem Satz? „Die Uhr geht geduldig ihren Weg.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Personifikation
+  - Nr. 2: Was steckt in diesem Satz? „Die Stadt ist nachts ein Lichtermeer.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Metapher
+  - Nr. 3: Was steckt in diesem Satz? „Ich mache es so wie immer.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 4: Was steckt in diesem Satz? „Der Fluss glänzt wie ein Silberband.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 5: Was steckt in diesem Satz? „Die Sonne verschläft den ganzen Morgen.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Personifikation
+  - Nr. 6: Was steckt in diesem Satz? „Der Kühlschrank träumt vom Sommer.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Personifikation
+  - Nr. 7: Was steckt in diesem Satz? „Mein Wecker schimpft schon früh am Morgen.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Personifikation
+  - Nr. 8: Was steckt in diesem Satz? „Mein Turm ist höher als deiner.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 9: Was steckt in diesem Satz? „Der Bus schnauft wie ein altes Pferd.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 10: Was steckt in diesem Satz? „Der Nebel ist heute eine graue Wand.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Metapher
+  - Nr. 11: Was steckt in diesem Satz? „Der Regen weint an der Scheibe.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Personifikation
+  - Nr. 12: Was steckt in diesem Satz? „Die Straße ist am Morgen ein Spiegel.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Metapher
+  - Nr. 13: Was steckt in diesem Satz? „Der Roboter steht da wie eine Säule.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 14: Was steckt in diesem Satz? „Mein Fahrrad ist schneller als der Wind.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 15: Was steckt in diesem Satz? „Die Katze schläft auf dem Sofa.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 16: Was steckt in diesem Satz? „Lea ist größer als ihr Bruder.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 17: Was steckt in diesem Satz? „Die Waschmaschine brummt wie ein Bär.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Vergleich
+  - Nr. 18: Was steckt in diesem Satz? „Wie man Waffeln backt, weiß ich.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: kein sprachliches Bild
+  - Nr. 19: Was steckt in diesem Satz? „Im Zimmer brennt ein Feuerwerk der Farben.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Metapher
+  - Nr. 20: Was steckt in diesem Satz? „Der Himmel ist heute ein blaues Zelt.“ - Vergleich - Metapher - Personifikation - kein sprachliches Bild → Lösung: Metapher
 
 ### Aufgabe pf-finden-1
 
@@ -250,10 +262,7 @@ Suche die Bilder in vier Versen. Es können alle drei Arten vorkommen.
   - Nr. 40: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Ball ist rot und neu, 2. Wie spät ist es schon? 3. Die Katze trinkt ihre Milch, 4. Der Ball ist rot wie eine Kirsche. → Lösung: - 4: „wie eine Kirsche“, Vergleich
   - Nr. 41: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Wie spät ist es schon? 2. Der Schnee ist eine weiße Decke, 3. Der Ball ist rot und neu, 4. Mein Vater kocht eine Suppe. → Lösung: - 2: „weiße Decke“, Metapher
   - Nr. 42: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Ball ist rot und neu, 2. Die Katze trinkt ihre Milch, 3. Mein Vater kocht eine Suppe, 4. Die Waschmaschine singt ein Schlaflied. → Lösung: - 4: „singt“, Personifikation
-  - Nr. 43: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Am Abend regnet es stark, 2. Der Hund bellt laut im Hof, 3. Der Ball ist rot und neu, 4. Der Wind flüstert ein Geheimnis. → Lösung: - 4: „flüstert“, Personifikation
-  - Nr. 44: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Seine Hände sind kalt wie Eis, 2. Der Hund bellt laut im Hof, 3. Am Abend regnet es stark, 4. Oma singt leise ein Schlaflied. → Lösung: - 1: „wie Eis“, Vergleich
-  - Nr. 45: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Katze trinkt ihre Milch, 2. Der Mond ist ein Käse am Himmel, 3. Der Ball ist rot und neu, 4. Der Schnee ist eine weiße Decke. → Lösung: - 2: „Käse“, Metapher - 4: „weiße Decke“, Metapher
-- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe pf-finden-2
 
@@ -306,9 +315,17 @@ Suche die Bilder in vier Versen. Es können alle drei Arten vorkommen.
   - Nr. 38: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Mein Vater kocht eine Suppe, 2. Der Wind flüstert ein Geheimnis, 3. Der Zug fährt um acht Uhr ab, 4. Die Wolke ist weich wie ein Kissen. → Lösung: - 2: „flüstert“, Personifikation - 4: „wie ein Kissen“, Vergleich
   - Nr. 39: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Am Abend regnet es stark, 2. Der Zug fährt um acht Uhr ab, 3. Die Sterne sind Laternen der Nacht, 4. Der Ball ist rot und neu. → Lösung: - 3: „Laternen der Nacht“, Metapher
   - Nr. 40: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine singt ein Schlaflied, 2. Der Ball ist rot und neu, 3. Der Mond ist ein Käse am Himmel, 4. Wie heißt dein neuer Hund? → Lösung: - 1: „singt“, Personifikation - 3: „Käse“, Metapher
-  - Nr. 41: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Seine Hände sind kalt wie Eis, 2. Die Kinder wuseln wie Ameisen umher, 3. Am Abend regnet es stark, 4. Auf der Autobahn steht eine Blechlawine. → Lösung: - 1: „wie Eis“, Vergleich - 2: „wie Ameisen“, Vergleich - 4: „Blechlawine“, Metapher
-  - Nr. 42: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Mein Bruder ist ein Bücherwurm, 2. Die Sonne lacht über den Dächern, 3. Der Schnee liegt wie eine Decke da, 4. Der Hund bellt laut im Hof. → Lösung: - 1: „Bücherwurm“, Metapher - 2: „lacht“, Personifikation - 3: „wie eine Decke“, Vergleich
-  - Nr. 43: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Ampel wartet geduldig, 2. Die Kinder wuseln wie Ameisen umher, 3. Die Katze trinkt ihre Milch, 4. Oma singt leise ein Schlaflied. → Lösung: - 1: „wartet geduldig“, Personifikation - 2: „wie Ameisen“, Vergleich
-  - Nr. 44: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Seine Hände sind kalt wie Eis, 2. Wie spät ist es schon? 3. Der Hund bellt laut im Hof, 4. Die Ampel wartet geduldig. → Lösung: - 1: „wie Eis“, Vergleich - 4: „wartet geduldig“, Personifikation
-  - Nr. 45: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Unser Garten ist ein Dschungel, 2. Der See liegt still, als ob er aus Glas wäre, 3. Die Wolken sind Kissen aus Watte, 4. Der Zug fährt um acht Uhr ab. → Lösung: - 1: „Dschungel“, Metapher - 2: „als ob er aus Glas“, Vergleich - 3: „Kissen aus Watte“, Metapher
-- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe pf-wetter
+
+- Aufgabe: Für das Klassenradio schreibt deine Freundin Ida einen Wetterbericht. Sie fragt dich: „Wo habe ich aus dem Wetter einen Menschen gemacht?“ (1) Der Wind heult wie ein Wolf.\ (2) Die Sonne ist heute beleidigt.\ (3) Ein Hund bellt im Regen.\ (4) Die Wolken sind graue Säcke. Antworte Ida zu jedem der vier Sätze: welche Art es ist und warum.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Nur Satz 2 ist eine Personifikation: Beleidigt sein kann nur ein Mensch. Quelle: [/personifikation/personifikation-finden/#regel](../../../personifikation/personifikation-finden/#regel)
+  - P2 (Inhalt) Satz 1 ist ein Vergleich: Da steht „wie“, und heulen kann auch ein Wolf. Quelle: [/personifikation/personifikation-finden/#regel](../../../personifikation/personifikation-finden/#regel)
+  - P3 (Inhalt) Satz 3 ist kein Bild: Ein Hund bellt wirklich. Quelle: [/personifikation/personifikation-finden/#regel](../../../personifikation/personifikation-finden/#regel)
+  - P4 (Inhalt) Satz 4 ist eine Metapher: Die Wolken werden ohne „wie“ zu Säcken, und nichts handelt wie ein Mensch. Quelle: [/personifikation/personifikation-finden/#regel](../../../personifikation/personifikation-finden/#regel)
+- Musterantwort: Ida, einen Menschen hast du nur in Satz 2 gemacht, denn beleidigt sein können nur Menschen. Satz 1 ist ein Vergleich mit „wie“. Satz 3 ist kein Bild, der Hund bellt wirklich. Satz 4 ist eine Metapher: Die Wolken sind Säcke, ohne „wie“, aber sie tun nichts Menschliches.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#pf-wetter](../?via=tutor#pf-wetter)
