@@ -8,3 +8,8 @@ test("kein Reimwort kommt in zwei Gruppen oder doppelt vor", () => {
   expect(new Set(woerter).size).toBe(woerter.length);
   for (const g of gruppen) expect(g.verse.length).toBeGreaterThanOrEqual(3);
 });
+
+test("Meldungen: jede id steht nur einmal", () => {
+  const ids = lies<{ id: string }>("meldungen").map((m) => m.id);
+  expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
+});

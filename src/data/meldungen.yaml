@@ -107,10 +107,10 @@
     "text": "Ein Vergleich hat ein Vergleichswort („wie“, „als ob“). Die Metapher lässt es weg und setzt das Bild an die Stelle der Sache. Eine bloße Steigerung mit „als“ ist kein Bild.",
   }
 - { "id": "persoWirkung.aufgabe", "text": "Wie wirkt das Ding durch die Personifikation?" }
-- { "id": "persoWirkung.sanft", "text": "sanft und freundlich" }
+- { "id": "persoWirkung.sanft", "text": "sanft" }
 - { "id": "persoWirkung.bedrohlich", "text": "bedrohlich" }
 - { "id": "persoWirkung.müde", "text": "müde" }
-- { "id": "persoWirkung.fröhlich", "text": "fröhlich und lebendig" }
+- { "id": "persoWirkung.fröhlich", "text": "fröhlich" }
 - { "id": "persoWirkung.falsch", "text": "Frag: Wie fühlt sich ein Mensch, wenn er das tut ({probe})?" }
 - { "id": "persoBau.aufgabe", "text": "Welcher Satz macht aus dem nüchternen Satz eine Personifikation?" }
 - {
@@ -159,4 +159,4 @@
     "id": "umbau.anderesBild",
     "text": "Das ist ein Vergleich, aber mit einem anderen Bild. Behalte das Bild der Metapher.",
   }
-- { "id": "teilen.strophe", "text": "Hier endet auch die Strophe. Tippe nach „{wort}“ noch einmal." }
+- { "id": "teilen.strophenHinweis", "text": "Hier endet auch die Strophe. Tippe nach „{wort}“ noch einmal." }

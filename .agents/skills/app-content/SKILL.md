@@ -37,7 +37,7 @@ Jede Erklärseite, in dieser Reihenfolge:
 5. `uebung`: generierte Übungen in Stufen.
 6. `anwenden`: offene Aufgabe mit Lage, Adressat und abgedrucktem Material, die mehr verlangt als die Übungen davor.
    3–4 Punkte, die den Inhalt an genau diesem Material nennen, Musterlösung erfüllt genau diese. Alle Seiten außer
-   `personifikation-finden` und der Wiederholung.
+   der Wiederholung. Auf den Schreibseiten stehen Lage, Raster und offene Aufgabe zusammen im Abschnitt `schreiben`.
 
 `scope` auf jeder Seite. Gedruckte Verse im Material sind kurz (höchstens etwa 30 Zeichen), damit sie bei 360 px nicht
 umbrechen. Material ist ausgedacht und kommt in keiner Übung vor.

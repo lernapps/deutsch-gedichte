@@ -217,13 +217,15 @@ blocks:
           (1) Die Turnhalle war ein Taubenschlag. (2) Der Kuchen ging schneller weg als letztes Jahr. (3) Herr Brandt tanzte wie ein
           Pinguin. (4) Und wie voll es war!
 
+          Ein Taubenschlag ist ein Häuschen, in dem Tauben ständig ein und aus fliegen.
+
           Antworte Ela zu jedem der vier Sätze: Bild oder nicht, welche Art, und woran du es siehst.
         points:
           - text: |-
               Satz 1 ist eine Metapher: Die Turnhalle wird ohne „wie“ zum Taubenschlag, weil dort ständig viele kommen und gehen.
             source: /bilder/vergleich-metapher/#regel
           - text: |-
-              Satz 3 ist ein Vergleich: „wie“ stellt den tanzenden Herrn Kaya neben einen Pinguin.
+              Satz 3 ist ein Vergleich: „wie“ stellt den tanzenden Herrn Brandt neben einen Pinguin.
             source: /bilder/vergleich-metapher/#regel
           - text: |-
               Satz 2 malt kein Bild: Er vergleicht nur den Kuchenverkauf mit dem vom letzten Jahr.

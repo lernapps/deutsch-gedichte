@@ -2,25 +2,25 @@
 - {
     "id": "maschine",
     "nuechtern": "Die Waschmaschine brummt",
-    "person": "Die Waschmaschine summt uns leise ein Lied",
+    "person": "Die Waschmaschine singt uns in den Schlaf",
     "vergleich": "Die Waschmaschine brummt wie ein Bär",
     "metapher": "Die Waschmaschine ist ein Bär",
     "sachlich": "Die Waschmaschine brummt sehr laut",
-    "mensch": "Der Onkel summt neben der Waschmaschine",
+    "mensch": "Der Onkel singt neben der Waschmaschine",
     "wirkung": "sanft",
-    "probe": "jemandem leise ein Lied summen",
+    "probe": "jemanden in den Schlaf singen",
     "stufe": 1,
   }
 - {
     "id": "decke",
     "nuechtern": "Die Decke liegt auf dem Bett",
-    "person": "Die Decke nimmt mich zärtlich in den Arm",
+    "person": "Die Decke nimmt mich in den Arm",
     "vergleich": "Die Decke ist weich wie Moos",
     "metapher": "Die Decke ist weiches Moos",
     "sachlich": "Die Decke ist sehr dick",
     "mensch": "Die Mutter nimmt mich in den Arm",
     "wirkung": "sanft",
-    "probe": "zärtlich umarmen",
+    "probe": "jemanden in den Arm nehmen",
     "stufe": 1,
   }
 - {
@@ -50,25 +50,25 @@
 - {
     "id": "meer",
     "nuechtern": "Die Wellen schlagen ans Boot",
-    "person": "Die Wellen greifen gierig nach dem Boot",
+    "person": "Die Wellen wollen das Boot packen",
     "vergleich": "Die Wellen sind hoch wie Häuser",
     "metapher": "Die Wellen sind graue Mauern",
     "sachlich": "Die Wellen sind heute sehr hoch",
     "mensch": "Der Fischer greift rasch nach dem Boot",
     "wirkung": "bedrohlich",
-    "probe": "gierig nach etwas greifen",
+    "probe": "etwas packen wollen",
     "stufe": 1,
   }
 - {
     "id": "ast",
     "nuechtern": "Ein Ast steht vor dem Fenster",
-    "person": "Der kahle Ast klopft drohend an die Scheibe",
+    "person": "Der kahle Ast kratzt und klopft an die Scheibe",
     "vergleich": "Der Ast sieht aus wie eine Kralle",
     "metapher": "Der Ast ist eine schwarze Kralle",
     "sachlich": "Der Ast ist lang und kahl",
     "mensch": "Ein Mann klopft drohend an die Scheibe",
     "wirkung": "bedrohlich",
-    "probe": "drohend klopfen",
+    "probe": "an die Scheibe kratzen und klopfen",
     "stufe": 1,
   }
 - {
@@ -86,13 +86,13 @@
 - {
     "id": "feuer",
     "nuechtern": "Das Feuer breitet sich aus",
-    "person": "Das Feuer frisst sich wütend durch die Scheune",
+    "person": "Das Feuer frisst sich durch die Scheune",
     "vergleich": "Das Feuer ist rot wie Blut",
     "metapher": "Das Feuer ist ein rotes Tier",
     "sachlich": "Das Feuer wird immer größer",
     "mensch": "Der Bauer läuft wütend durch die Scheune",
     "wirkung": "bedrohlich",
-    "probe": "wütend alles verschlingen",
+    "probe": "alles verschlingen",
     "stufe": 1,
   }
 - {
@@ -122,61 +122,61 @@
 - {
     "id": "laterne",
     "nuechtern": "Die Laterne flackert",
-    "person": "Die Laterne blinzelt schläfrig",
+    "person": "Die Laterne gähnt und blinzelt",
     "vergleich": "Die Laterne flackert wie eine Kerze",
     "metapher": "Die Laterne ist ein kleines Glühwürmchen",
     "sachlich": "Die Laterne leuchtet schwach",
     "mensch": "Der Wärter blinzelt neben der Laterne",
     "wirkung": "müde",
-    "probe": "schläfrig blinzeln",
+    "probe": "gähnen und blinzeln",
     "stufe": 1,
   }
 - {
     "id": "kerze",
     "nuechtern": "Die Kerze brennt herunter",
-    "person": "Die Kerze sinkt erschöpft in sich zusammen",
+    "person": "Die Kerze sinkt in sich zusammen",
     "vergleich": "Die Kerze brennt wie ein Stern",
     "metapher": "Die Kerze ist ein kleiner Stern",
     "sachlich": "Die Kerze ist fast abgebrannt",
     "mensch": "Opa sinkt erschöpft in seinen Sessel",
     "wirkung": "müde",
-    "probe": "erschöpft zusammensinken",
+    "probe": "in sich zusammensinken",
     "stufe": 1,
   }
 - {
     "id": "blume",
     "nuechtern": "Die Blumen bewegen sich im Wind",
-    "person": "Die Blumen winken uns vergnügt zu",
+    "person": "Die Blumen tanzen und winken uns zu",
     "vergleich": "Die Blumen leuchten wie Lampen",
     "metapher": "Die Blumen sind bunte Lampen",
     "sachlich": "Die Blumen sind sehr bunt",
     "mensch": "Die Kinder winken zwischen den Blumen",
     "wirkung": "fröhlich",
-    "probe": "vergnügt winken",
+    "probe": "tanzen und winken",
     "stufe": 1,
   }
 - {
     "id": "bach",
     "nuechtern": "Der Bach fließt über Steine",
-    "person": "Der Bach springt jauchzend über die Steine",
+    "person": "Der Bach hüpft lachend über die Steine",
     "vergleich": "Der Bach glitzert wie Silber",
     "metapher": "Der Bach ist ein silbernes Band",
     "sachlich": "Der Bach fließt sehr schnell",
     "mensch": "Ein Mädchen springt jauchzend über die Steine",
     "wirkung": "fröhlich",
-    "probe": "jauchzend springen",
+    "probe": "lachend hüpfen",
     "stufe": 1,
   }
 - {
     "id": "kessel",
     "nuechtern": "Der Kessel kocht auf dem Herd",
-    "person": "Der Kessel pfeift vergnügt ein Lied",
+    "person": "Der Kessel pfeift ein Liedchen",
     "vergleich": "Der Kessel zischt wie eine Schlange",
     "metapher": "Der Kessel ist eine kleine Lok",
     "sachlich": "Der Kessel ist sehr heiß",
     "mensch": "Der Koch pfeift vergnügt am Herd",
     "wirkung": "fröhlich",
-    "probe": "vergnügt ein Lied pfeifen",
+    "probe": "ein Liedchen pfeifen",
     "stufe": 1,
   }
 - {
@@ -194,13 +194,13 @@
 - {
     "id": "tuer1",
     "nuechtern": "Die Tür geht auf",
-    "person": "Die Tür öffnet sich leise und lädt uns freundlich ein",
+    "person": "Die Tür öffnet sich leise und bittet uns herein",
     "vergleich": "Die Tür ist schwer wie Blei",
     "metapher": "Die Tür ist ein großes Maul",
     "sachlich": "Die Tür ist sehr schwer",
     "mensch": "Die Nachbarin lädt uns freundlich ein",
     "wirkung": "sanft",
-    "probe": "freundlich einladen",
+    "probe": "jemanden hereinbitten",
     "stufe": 2,
   }
 - {
@@ -254,13 +254,13 @@
 - {
     "id": "wecker2",
     "nuechtern": "Der Wecker tickt nur noch langsam",
-    "person": "Der Wecker murmelt nur noch schläfrig vor sich hin",
+    "person": "Der Wecker murmelt nur noch und gähnt",
     "vergleich": "Der Wecker tickt wie ein Tropfen",
     "metapher": "Der Wecker ist eine alte Uhr",
     "sachlich": "Der Wecker tickt sehr langsam",
     "mensch": "Opa murmelt schläfrig vor sich hin",
     "wirkung": "müde",
-    "probe": "schläfrig vor sich hin murmeln",
+    "probe": "murmeln und gähnen",
     "stufe": 2,
   }
 - {

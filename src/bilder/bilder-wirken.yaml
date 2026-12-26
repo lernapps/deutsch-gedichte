@@ -19,7 +19,7 @@ blocks:
         id: bw-hof
         text: "„Der Pausenhof ist ein Ameisenhaufen.“ – „Der Pausenhof ist ein Gefängnis.“ Beide Sätze meinen denselben Hof. Was ändert sich?"
         options:
-          - text: Die Größe, denn ein Haufen ist kleiner als ein Haus.
+          - text: Die Größe, denn ein Haufen ist kleiner als ein Gefängnis.
             correct: false
             info: Über die Größe sagen die Bilder hier nichts. Gemeint ist der Hof selbst.
           - text: Was man sich vorstellt, Gewimmel oder Eingesperrtsein.
@@ -59,7 +59,7 @@ blocks:
               share: 0.8
               passages:
                 - Als flöge sie nach Haus
-            - task: Markiere in der letzten Strophe die Metapher.
+            - task: Markiere in der letzten Strophe das eine Nomen, das als Metapher zur Seele gehört.
               category: Metapher
               share: 0.5
               passages:
@@ -73,6 +73,20 @@ blocks:
             - seed: 1
               answer:
                 - { quote: Flog durch die stillen Lande }
+      - type: single-choice
+        id: bw-seele
+        text: "„Und meine Seele spannte / Weit ihre Flügel aus.“ Was haben die Seele und ein Vogel hier gemeinsam?"
+        options:
+          - text: Beide fühlen sich frei und leicht und wollen los.
+            correct: true
+            info: Ein Vogel, der die Flügel ausbreitet, will fliegen. So fühlt sich hier auch die Seele.
+          - text: Beide sitzen still und hören den Wäldern zu.
+            correct: false
+            info: Die Wälder rauschen zwar, doch wer die Flügel ausspannt, sitzt nicht still.
+          - text: Beide sind klein und verstecken sich in den Ähren.
+            correct: false
+            info: Die Ähren wogen im Feld, von Verstecken steht dort nichts.
+        explanation: Die Flügel heben hervor, dass die Seele sich leicht und frei fühlt.
   - type: section
     id: uebung
     title: Gemeinsamkeit und Wirkung
@@ -118,8 +132,6 @@ blocks:
             - { seed: 1, answer: 0 }
           rejected:
             - { seed: 1, answer: 1 }
-      - type: text
-        text: Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen.
       - type: matching
         id: bw-zuordnen
         text: Was sagt die Metapher über die Sache? Ordne zu.
@@ -132,6 +144,8 @@ blocks:
           - Er ist leer, und niemand ist zu hören.
           - Es ist kalt und glatt.
         explanation: Zu jeder Metapher gehört das, was Bild und Sache gemeinsam haben.
+      - type: text
+        text: Zum Schluss findest du die Bilder wieder selbst, in vier Versen.
       - type: vue-component
         id: bw-finden
         component: GedichtRaster
@@ -149,8 +163,8 @@ blocks:
                   {
                     "bilder":
                       [
-                        { "vers": 2, "von": 6, "bis": 6, "art": "metapher" },
-                        { "vers": 3, "von": 3, "bis": 5, "art": "vergleich" },
+                        { "vers": 2, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 3, "von": 3, "bis": 6, "art": "vergleich" },
                       ],
                   },
               }

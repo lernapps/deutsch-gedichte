@@ -57,6 +57,8 @@ blocks:
             - { seed: 1, answer: 1 }
           rejected:
             - { seed: 1, answer: 0 }
+      - type: text
+        text: Jetzt tauschst du. Dafür brauchst du alle drei Reimformen.
       - type: vue-component
         id: sb-tausch-1
         component: GedichtWahl
@@ -67,11 +69,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { seed: 1, answer: 1 }
-          rejected:
             - { seed: 1, answer: 0 }
-      - type: text
-        text: Jetzt mit Kreuzreim und umarmendem Reim.
+          rejected:
+            - { seed: 1, answer: 1 }
       - type: vue-component
         id: sb-luecke-2
         component: GedichtWahl
@@ -140,7 +140,7 @@ blocks:
               Vers 3 und Vers 4 müssen die Plätze tauschen, damit „Schnee“ und „Tee“ außen stehen.
             source: /reimformen/strophen-bauen/#regel
           - text: |-
-              „Dach“ und „satt“ klingen nur fast gleich, deshalb braucht Vers „und bleibe lange satt“ ein neues Ende.
+              „Dach“ und „satt“ klingen nur fast gleich, deshalb braucht der Vers „und bleibe lange satt“ ein neues Ende.
             source: /reimformen/strophen-bauen/#regel
           - text: |-
               In meiner Strophe reimen sich Vers 1 und 4 rein und Vers 2 und 3 auch, also a b b a.

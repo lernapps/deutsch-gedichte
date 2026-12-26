@@ -154,9 +154,9 @@ blocks:
                   {
                     "bilder":
                       [
-                        { "vers": 0, "von": 2, "bis": 2, "art": "personifikation" },
-                        { "vers": 1, "von": 4, "bis": 6, "art": "vergleich" },
-                        { "vers": 2, "von": 4, "bis": 6, "art": "vergleich" },
+                        { "vers": 1, "von": 5, "bis": 6, "art": "metapher" },
+                        { "vers": 2, "von": 3, "bis": 5, "art": "vergleich" },
+                        { "vers": 3, "von": 6, "bis": 6, "art": "metapher" },
                       ],
                   },
               }
@@ -212,4 +212,4 @@ blocks:
             source: /personifikation/personifikation-finden/#regel
         solution: |
           Jan, Satz 3 passt nicht: Wer fröhlich zwinkert, meint es nett, da gruselt sich niemand. Satz 1 ist gut, denn wer
-          tuschelt, hat etwas zu verbergen. Schreib lieber: „Die Lampe über dem Eingang zitterte vor Angst.“
+          tuschelt, hat etwas zu verbergen. Schreib lieber: „Die Lampe über dem Eingang starrte uns böse an.“

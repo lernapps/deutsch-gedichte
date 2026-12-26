@@ -213,7 +213,7 @@
     "stufe": 1,
     "satz": "Oma singt leise ein Schlaflied",
     "kern": "-",
-    "grund": "Oma ist ein Mensch. Menschen dürfen singen, das ist keine Personifikation.",
+    "grund": "Oma ist ein Mensch und singt wirklich. Nichts wird verglichen oder ersetzt.",
   }
 - {
     "id": "x28",
@@ -374,4 +374,68 @@
     "satz": "Die Lehrerin lacht über den Witz",
     "kern": "-",
     "grund": "Die Lehrerin ist ein Mensch. Menschen dürfen lachen.",
+  }
+- {
+    "id": "x48",
+    "art": "vergleich",
+    "stufe": 3,
+    "satz": "Der Bus schnauft wie ein altes Pferd",
+    "kern": "wie ein altes Pferd",
+    "grund": "„wie“ vergleicht den Bus mit einem Pferd. Trotz „schnauft“ bleibt es ein Vergleich.",
+  }
+- {
+    "id": "x49",
+    "art": "vergleich",
+    "stufe": 3,
+    "satz": "Der Fluss glänzt wie ein Silberband",
+    "kern": "wie ein Silberband",
+    "grund": "„wie“ verbindet den Fluss mit einem Silberband.",
+  }
+- {
+    "id": "x50",
+    "art": "metapher",
+    "stufe": 3,
+    "satz": "Die Stadt ist nachts ein Lichtermeer",
+    "kern": "Lichtermeer",
+    "grund": "Es ist kein Meer da. Das Bild steht für die vielen Lichter.",
+  }
+- {
+    "id": "x51",
+    "art": "metapher",
+    "stufe": 3,
+    "satz": "Der Nebel ist heute eine graue Wand",
+    "kern": "graue Wand",
+    "grund": "Der Nebel ist keine Wand, und „wie“ fehlt.",
+  }
+- {
+    "id": "x52",
+    "art": "personifikation",
+    "stufe": 3,
+    "satz": "Der Regen weint an der Scheibe",
+    "kern": "weint",
+    "grund": "Weinen können nur Menschen. Nichts wird mit „wie“ verglichen.",
+  }
+- {
+    "id": "x53",
+    "art": "personifikation",
+    "stufe": 3,
+    "satz": "Die Sonne verschläft den ganzen Morgen",
+    "kern": "verschläft",
+    "grund": "Verschlafen kann nur ein Mensch.",
+  }
+- {
+    "id": "x54",
+    "art": "personifikation",
+    "stufe": 3,
+    "satz": "Die Uhr geht geduldig ihren Weg",
+    "kern": "geduldig",
+    "grund": "Geduld haben nur Menschen.",
+  }
+- {
+    "id": "x55",
+    "art": "keins",
+    "stufe": 3,
+    "satz": "Ich mache es so wie immer",
+    "kern": "-",
+    "grund": "Dieses „wie“ vergleicht nur mit sonst. Ein Bild entsteht nicht.",
   }
