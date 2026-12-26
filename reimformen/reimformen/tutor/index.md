@@ -43,9 +43,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Reimform einer Strophe mit Reimbuchstaben bestimmen.
 
-### Welche Verse gehören zusammen?
+Du hörst jetzt, welche Versenden zusammenklingen. Nicht immer sind es Nachbarn. Wenn du ein Gedicht auswendig lernst
+oder selbst weiterschreibst, hilft dir das Muster: Du weißt, welcher Klang noch kommen muss.
 
-Nach dieser Seite erkennst du, nach welchem Muster sich die Verse einer Strophe reimen.
+### Welche Verse gehören zusammen?
 
 > Mein Hund hat einen Ball,  
 > er spielt mit ihm im Garten.  
@@ -56,26 +57,19 @@ Nach dieser Seite erkennst du, nach welchem Muster sich die Verse einer Strophe 
 
 - Aufgabe `rf-probe` (unten)
 
-### Reimbuchstaben
+### Die Plätze der Reime
 
-Gib jedem Versende einen Buchstaben. Gleicher Klang bekommt denselben Buchstaben. Der erste Klang heißt a,
-der nächste neue b.
+In der Strophe mit dem Ball findet Vers 1 seinen Partner erst in Vers 3, Vers 2 erst in Vers 4. Mit Reimbuchstaben
+sieht man das auf einen Blick: a b a b. Dieselben Reime könnten auch auf anderen Plätzen stehen, und dann hörst du den
+Partner früher oder später. Für vier Verse haben drei solche Muster einen Namen. Nicht jede Strophe hat eines davon.
 
-- **Paarreim**: Zwei benachbarte Verse reimen sich, a a b b.
+**Merke: Setz erst alle vier Buchstaben, dann nenne die Form.**
+
+- **Paarreim**: Zwei Nachbarverse reimen sich, a a b b.
 
 - **Kreuzreim**: Die Reime wechseln sich ab, a b a b.
 
 - **Umarmender Reim**: Ein Reimpaar steht zwischen den Versen des anderen, a b b a.
-
-Die drei Reimformen:
-- Reimform | Buchstaben
-- Paarreim (Nachbarn reimen sich) | a a b b
-- Kreuzreim (Reime wechseln) | a b a b
-- umarmender Reim (Paar in der Mitte) | a b b a
-
-**Merke: Typischer Fehler**
-
-Schau nicht nur auf Vers 1 und 2. Erst alle vier Buchstaben zeigen die Form.
 
 ### Nicht jede Strophe passt
 
@@ -95,6 +89,10 @@ Interaktiv: Du bist wie eine Blume, So hold und schön und rein; Ich schau’ di
 Zum Schluss setzt du nur die Buchstaben. Manche Verse klingen fast gleich, hör genau hin.
 
 - Aufgabe `rf-buchstaben` (unten)
+
+### Hat Nour recht?
+
+- Aufgabe `rf-nour` (unten)
 
 ### Aufgabe rf-probe
 
@@ -356,4 +354,16 @@ Zum Schluss setzt du nur die Buchstaben. Manche Verse klingen fast gleich, hör 
   - Nr. 64: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Am Zaun steht eine Kuh, 2. Im Teich schwimmt ein Fisch, 3. Der Teig wird zum Gemisch, 4. Wir haben Brot genug. → Lösung: a b b c
   - Nr. 65: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Tisch steht in der Mitte, 2. Das Kind sitzt in der Wanne, 3. Der Nachbar zahlt die Miete, 4. Ich habe eine Bitte. → Lösung: a b c a
   - Nr. 66: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Kinder spielen Karten, 2. Das Rennen will gleich starten, 3. Mein Bruder würfelt eine Eins, 4. Die Köchin kocht den Reis. → Lösung: a a b c
-  - Nr. 67: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Spatz sitzt auf der Tonne, 2. Die Katze döst in der Sonne, 3. Die Kinder spielen Karten, 4. Wir müssen lange raten. → Lösung: a a b c
+  - Nr. 67: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Der Spatz sitzt auf der Tonne, 2. Die Katze döst in der Sonne, 3. Die Kinder spielen Karten, 4. Die Katze hat zwei Narben. → Lösung: a a b c
+
+### Aufgabe rf-nour
+
+- Aufgabe: Ihr sollt zu dieser Strophe die Reimform an die Tafel schreiben. Nour neben dir sagt: „Ganz klar Paarreim! ‚Warmen‘ und ‚Armen‘ stehen doch direkt nebeneinander.“ Der Regen klopft ans Dach,\ ich sitze hier im Warmen,\ die Katze in den Armen,\ und bin noch lange wach. Erkläre Nour in drei bis vier Sätzen, welche Form die Strophe hat und was Nour übersehen hat.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich habe jedem Versende einen Buchstaben gegeben: Dach a, Warmen b, Armen b, wach a. Quelle: [/reimformen/reimformen/#regel](../../../reimformen/reimformen/#regel)
+  - P2 (Inhalt) Nour hat nur auf Vers 2 und 3 geschaut. Beim Paarreim müssten sich auch Vers 1 und 2 reimen. Quelle: [/reimformen/reimformen/#regel](../../../reimformen/reimformen/#regel)
+  - P3 (Inhalt) Es ist ein umarmender Reim: „Dach“ und „wach“ schließen das Paar „Warmen“ und „Armen“ ein. Quelle: [/reimformen/reimformen/#regel](../../../reimformen/reimformen/#regel)
+- Musterantwort: Nour, schau auf alle vier Verse: „Dach“ a, „Warmen“ b, „Armen“ b, „wach“ a. Beim Paarreim müsste sich Vers 1 mit Vers 2 reimen, aber „Dach“ und „Warmen“ klingen verschieden. Es ist ein umarmender Reim, weil „Dach“ und „wach“ das Paar in der Mitte einschließen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#rf-nour](../?via=tutor#rf-nour)

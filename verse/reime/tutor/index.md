@@ -43,33 +43,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Reine Reime hören, sie von fast gleichen Klängen unterscheiden und Verse an den Reimen wiederfinden.
 
-### Was reimt sich?
+Verse und Strophen kannst du jetzt zählen. Viele Verse enden so, dass zwei zueinander klingen. Wenn du zu einem
+Geburtstag selbst etwas reimst, merken alle beim Vorlesen sofort, ob es klingt oder holpert. Dafür musst du hören,
+was sich wirklich reimt.
 
-Nach dieser Seite hörst du, ob sich zwei Verse wirklich reimen.
+### Was klingt zusammen?
 
 - Aufgabe `re-probe` (unten)
 
 ### Der reine Reim
 
-- **reiner Reim**: Zwei Wörter klingen ab dem betonten Vokal gleich. Das ist der Selbstlaut, den du am stärksten sprichst. Zum Beispiel „H-aus“ und „M-aus“.
+„Nacht“ und „lacht“ fangen verschieden an, aber ab dem a klingen sie gleich: „acht“. Auf diesen Teil kommt es an, also
+auf den Selbstlaut, den du am stärksten sprichst, und alles danach. Stimmt davon nur ein Stück, wie bei „Haus“ und
+„Bauch“, klingt es nur fast. Auch die Schrift kann täuschen: „der Weg“ und „weg“ sehen fast gleich aus, aber das e
+ist einmal lang und einmal kurz. Deshalb hörst du beim Reim und schaust nicht nur.
 
-**Beispiel: Beispiel und Gegenbeispiel**
+Um zu zeigen, welche Verse zusammengehören, bekommt jedes Versende einen Buchstaben: gleicher Klang, gleicher
+Buchstabe. Der erste Klang heißt a, der nächste neue b.
 
-**Reim:** s-ingen und kl-ingen.
+**Merke: Sprich beide Wörter laut und vergleiche ab dem betonten Selbstlaut.**
 
-**Fast ein Reim:** H-aus und B-auch. Der Vokal stimmt, der Rest nicht.
-
-**Merke: Höre, schau nicht nur**
-
-„Der Weg“ und „weg“ sehen fast gleich aus. Sprich beide: Beim Weg ist das e lang, bei weg kurz. Das ist
-kein reiner Reim.
-
-In den Übungen bekommt jedes Versende einen Buchstaben, Verse mit Reim denselben. Der erste Klang heißt a, der nächste neue b.
+- **reiner Reim**: Zwei Wörter klingen ab dem betonten Selbstlaut (Vokal) gleich.
 
 ### Zwei Ameisen
 
-Lies „Die Ameisen“ laut. Markiere, wenn du magst, die Wörter am Versende, die sich reimen. „Chaussee“ spricht
-man „Schossee“, das ist eine Landstraße. Bei „Ameisen“ und „reisen“ schummelt Ringelnatz ein wenig: „Ameisen“ betont man vorne, auf dem A. Nur die Enden klingen gleich. Ganz rein sind „Chaussee“ und „weh“, „weise“ und „Reise“. Altona ist ein Teil von Hamburg.
+Lies „Die Ameisen“ laut. „Chaussee“ spricht man „Schossee“, das ist eine Landstraße. Altona ist ein Teil von Hamburg.
+Markiere, wenn du magst, die Wörter am Versende, die zusammenklingen.
 
 Interaktiv: In Hamburg lebten zwei Ameisen, Die wollten nach Australien reisen. Bei Altona auf der Chaussee Da taten ihnen die Beine weh, Und da verzichteten sie weise Dann auf den letzten Teil der Reise.
 
@@ -91,7 +90,9 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
 
 - Aufgabe `re-ordnen` (unten)
 
-- Aufgabe `re-eigene` (unten)
+### Lias Geburtstagsgedicht
+
+- Aufgabe `re-lia` (unten)
 
 ### Aufgabe re-probe
 
@@ -115,7 +116,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - ✗ Ameisen – „Ameisen“ gehört zu „reisen“, die Enden klingen gleich.
   - ✗ Altona – „Altona“ steht mitten im Vers und endet auf a.
 - Lösung: Chaussee
-- Erklärung: Der Reim sitzt am Versende. „Chaussee“ sieht anders aus als „weh“, klingt am Ende aber gleich.
+- Erklärung: Der Reim sitzt am Versende, und es zählt der Klang, nicht die Schrift. „Ameisen“ und „reisen“ sind übrigens kein reiner Reim: „Ameisen“ betont man vorne, nur die Enden klingen gleich.
 - Link: [../?via=tutor#re-ameisen](../?via=tutor#re-ameisen)
 
 ### Aufgabe re-fast-1
@@ -133,7 +134,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - Nr. 2: Welcher Vers reimt sich rein auf diesen? „Das Baby öffnet den Mund“ - Im Beet verfault ein Strunk - Im Keller piepst die Maus - Im Körbchen liegt der Hund - Am Himmel steht der Mond → Lösung: Im Körbchen liegt der Hund
   - Nr. 3: Welcher Vers reimt sich rein auf diesen? „Der Hund will nun hinaus“ - Der Vater reibt den Bauch - Die Katze döst in der Sonne - Der Kater schleicht ums Haus - Der Hamster sitzt im Strauch → Lösung: Der Kater schleicht ums Haus
   - Nr. 4: Welcher Vers reimt sich rein auf diesen? „Das Fohlen schläft im Stall“ - Im Hof gibt es einen Knall - Die Schraube sitzt ganz lose - Der Schmied erhitzt den Stahl - Das Kind läuft durch das Tal → Lösung: Im Hof gibt es einen Knall
-  - Nr. 5: Welcher Vers reimt sich rein auf diesen? „Mein Bruder will nicht warten“ - Der Koch wäscht zwei Tomaten - Wir spielen heute im Garten - Wir müssen lange raten - Die Suppe ist gemacht → Lösung: Wir spielen heute im Garten
+  - Nr. 5: Welcher Vers reimt sich rein auf diesen? „Mein Bruder will nicht warten“ - Der Maler mischt die Farben - Wir spielen heute im Garten - Die Katze hat zwei Narben - Die Suppe ist gemacht → Lösung: Wir spielen heute im Garten
   - Nr. 6: Welcher Vers reimt sich rein auf diesen? „Der Teig wird zum Gemisch“ - Das Sofa braucht viel Raum - Das Brot ist heute frisch - Der Bauer fährt den Mist - Im Koffer steckt ein Stift → Lösung: Das Brot ist heute frisch
   - Nr. 7: Welcher Vers reimt sich rein auf diesen? „Das Fest wird immer toller“ - Im Schrank liegt weiche Wolle - Der Bergmann gräbt einen Stollen - Der Nachbar fährt Roller - Der Junge sucht den Schuh → Lösung: Der Nachbar fährt Roller
   - Nr. 8: Welcher Vers reimt sich rein auf diesen? „Am Waldrand grast ein Reh“ - Der Eimer wird noch voller - Die Männer bauen Stege - Der Wanderer kennt den Weg - Die Oma kocht den Tee → Lösung: Die Oma kocht den Tee
@@ -142,7 +143,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - Nr. 11: Welcher Vers reimt sich rein auf diesen? „Im Apfel wohnt ein Wurm“ - Der Mann vergisst den Schirm - Die Frau kauft einen Gurt - Die Fahne weht vom Turm - Die Blätter liegen überall → Lösung: Die Fahne weht vom Turm
   - Nr. 12: Welcher Vers reimt sich rein auf diesen? „Die Tante kommt zu Besuch“ - Der Junge isst den Kuchen - Die Lehrerin liest ein Buch - Der Arzt verbindet den Bruch - Das Kind sitzt in der Wanne → Lösung: Die Lehrerin liest ein Buch
   - Nr. 13: Welcher Vers reimt sich rein auf diesen? „Im Apfel wohnt ein Wurm“ - Der Mann vergisst den Schirm - Die Fahne weht vom Turm - Die Frau kauft einen Gurt - Der Uhu ruft bei Nacht → Lösung: Die Fahne weht vom Turm
-  - Nr. 14: Welcher Vers reimt sich rein auf diesen? „Die Kinder spielen Karten“ - Wir spielen heute im Garten - Der Koch wäscht zwei Tomaten - Die Schraube sitzt ganz lose - Wir müssen lange raten → Lösung: Wir spielen heute im Garten
+  - Nr. 14: Welcher Vers reimt sich rein auf diesen? „Die Kinder spielen Karten“ - Wir spielen heute im Garten - Der Maler mischt die Farben - Die Schraube sitzt ganz lose - Die Katze hat zwei Narben → Lösung: Wir spielen heute im Garten
   - Nr. 15: Welcher Vers reimt sich rein auf diesen? „Die Torte ist ganz rund“ - Am Himmel steht der Mond - Im Körbchen liegt der Hund - Die Suppe ist gemacht - Im Beet verfault ein Strunk → Lösung: Im Körbchen liegt der Hund
   - Nr. 16: Welcher Vers reimt sich rein auf diesen? „Das Licht geht langsam aus“ - Der Hamster sitzt im Strauch - Die Uhr schlägt leise acht - Der Hund will nun hinaus - Der Vater reibt den Bauch → Lösung: Der Hund will nun hinaus
   - Nr. 17: Welcher Vers reimt sich rein auf diesen? „Im Hof gibt es einen Knall“ - Der Schmied erhitzt den Stahl - Das Kind läuft durch das Tal - Die Oma kocht den Tee - Der Torwart hält den Ball → Lösung: Der Torwart hält den Ball
@@ -209,8 +210,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - Nr. 31: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Am Zaun steht eine Kuh, 2. Die Torte ist ganz rund, 3. Die Tür fällt leise zu, 4. Im Körbchen liegt der Hund. → Lösung: a b a b
   - Nr. 32: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Köchin kocht den Reis, 2. Das Bad ist eine Wonne, 3. Die Katze döst in der Sonne, 4. Der Ofen ist sehr heiß. → Lösung: a b b a
   - Nr. 33: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Im Teich schwimmt ein Fisch, 2. Das Rennen will gleich starten, 3. Wir spielen heute im Garten, 4. Der Vater deckt den Tisch. → Lösung: a b b a
-  - Nr. 34: Setze an jedes Versende einen Buchstaben. Gleicher Klang, gleicher Buchstabe. 1. Die Hexe übt den Fluch, 2. Die Oma will jetzt Ruh, 3. Die Mutter trägt ein Tuch, 4. Am Zaun steht eine Kuh. → Lösung: a b a b
-- Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe re-fast-2
 
@@ -256,8 +256,7 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - Nr. 31: Welcher Vers reimt sich rein auf diesen? „Die Katze liegt im Schoß“ - Der Ritter baut ein Schloss - Der Kürbis ist sehr groß - Der Affe sitzt auf dem Ross → Lösung: Der Kürbis ist sehr groß
   - Nr. 32: Welcher Vers reimt sich rein auf diesen? „Die Katze liegt im Schoß“ - Der Kürbis ist sehr groß - Der Affe sitzt auf dem Ross - Der Ritter baut ein Schloss → Lösung: Der Kürbis ist sehr groß
   - Nr. 33: Welcher Vers reimt sich rein auf diesen? „Der Tisch steht in der Mitte“ - Ich habe eine Bitte - Wir fahren mit dem Schlitten - Der Nachbar zahlt die Miete → Lösung: Ich habe eine Bitte
-  - Nr. 34: Welcher Vers reimt sich rein auf diesen? „Der Tisch steht in der Mitte“ - Wir fahren mit dem Schlitten - Ich habe eine Bitte - Der Nachbar zahlt die Miete → Lösung: Ich habe eine Bitte
-- Hier stehen die Nummern 1 bis 34 von 42. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 33 von 42. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe re-teilen
 
@@ -303,25 +302,25 @@ Zum Schluss ist das Raster verschwunden. Die Reime zeigen dir, wo ein Vers endet
   - Nr. 31: Aus diesem Gedicht ist ein fortlaufender Text geworden: Satzzeichen fehlen, und Verse beginnen klein. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende). Am Zaun steht eine Kuh die Tür fällt leise zu die Torte ist ganz rund im Körbchen liegt der Hund ich hole aus dem Keller für meine Mutter Saft und trage auch die Teller zum Tisch mit aller Kraft → Lösung: 1. Am Zaun steht eine Kuh 2. die Tür fällt leise zu 3. die Torte ist ganz rund 4. im Körbchen liegt der Hund 5. ich hole aus dem Keller 6. für meine Mutter Saft 7. und trage auch die Teller 8. zum Tisch mit aller Kraft
   - Nr. 32: Aus diesem Gedicht ist ein fortlaufender Text geworden: Satzzeichen fehlen, und Verse beginnen klein. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende). Die Köchin kocht den Reis das Bad ist eine Wonne der Ofen ist sehr heiß die Katze döst in der Sonne am Abend will die Tante noch einmal in die Stadt weil eine gute Bekannte für sie heut Zeit noch hat → Lösung: 1. Die Köchin kocht den Reis 2. das Bad ist eine Wonne 3. der Ofen ist sehr heiß 4. die Katze döst in der Sonne 5. am Abend will die Tante 6. noch einmal in die Stadt 7. weil eine gute Bekannte 8. für sie heut Zeit noch hat
   - Nr. 33: Aus diesem Gedicht ist ein fortlaufender Text geworden: Satzzeichen fehlen, und Verse beginnen klein. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende). Im Teich schwimmt ein Fisch das Rennen will gleich starten der Vater deckt den Tisch wir spielen heute im Garten der Nachbar hat im Garten ein Beet für uns gemacht wir müssen nicht lang warten schon blüht es voller Pracht → Lösung: 1. Im Teich schwimmt ein Fisch 2. das Rennen will gleich starten 3. der Vater deckt den Tisch 4. wir spielen heute im Garten 5. der Nachbar hat im Garten 6. ein Beet für uns gemacht 7. wir müssen nicht lang warten 8. schon blüht es voller Pracht
-  - Nr. 34: Aus diesem Gedicht ist ein fortlaufender Text geworden: Satzzeichen fehlen, und Verse beginnen klein. Jede Strophe hat vier Verse. Tippe das letzte Wort jedes Verses an (einmal: Versende, zweimal: auch Strophenende). Die Hexe übt den Fluch die Mutter trägt ein Tuch die Oma will jetzt Ruh am Zaun steht eine Kuh mein Vater geht am Morgen mit unserm Hund hinaus und kauft um vorzusorgen ein Brot im Bäckerhaus → Lösung: 1. Die Hexe übt den Fluch 2. die Mutter trägt ein Tuch 3. die Oma will jetzt Ruh 4. am Zaun steht eine Kuh 5. mein Vater geht am Morgen 6. mit unserm Hund hinaus 7. und kauft um vorzusorgen 8. ein Brot im Bäckerhaus
-- Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe re-ordnen
 
-- Aufgabe: Bring die Verse in die richtige Reihenfolge. Es sind zwei Paarreime, und die Sätze ergeben eine Geschichte.
+- Aufgabe: Bring die Verse in die richtige Reihenfolge. Immer zwei Verse hintereinander reimen sich, und die Sätze ergeben eine Geschichte.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der Igel wacht am Abend auf, 2. und schnuppert in die Luft darauf, 3. Dann findet er im Gras den Wurm, 4. und frisst ihn noch vor Wind und Sturm
-- Erklärung: Reimwörter stehen in Nachbarversen, und „Dann“ und „und“ zeigen, was danach kommt.
+- Erklärung: Die Reimwörter stehen hier in Nachbarversen, und „Dann“ und „und“ zeigen, was danach kommt.
 - Link: [../?via=tutor#re-ordnen](../?via=tutor#re-ordnen)
 
-### Aufgabe re-eigene
+### Aufgabe re-lia
 
-- Aufgabe: Schreib vier Verse. Je zwei sollen sich rein reimen. Lies sie am Ende laut.
+- Aufgabe: Deine Freundin Lia hat ein Gedicht zu Opas Geburtstag geschrieben und fragt dich: „Reimt sich alles? Opa hört so genau hin!“ Lieber Opa, du bist schlau,\ du kennst hier jeden Strauch.\ Du flickst mir auch den Reifen\ und kannst so prima pfeifen.\ Heut Abend scheint der Mond,\ dein Bart war früher blond. Schreib Lia zurück: Welche Versenden reimen sich rein, welche nicht und warum? Schlag für **ein** Paar, das nicht rein ist, einen neuen Vers vor.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe vier Zeilen. Quelle: [/verse/verse-strophen/#regel](../../../verse/verse-strophen/#regel)
-  - P2 (Inhalt) Zweimal klingen zwei Versenden ab dem betonten Vokal gleich. Quelle: [/verse/reime/#regel](../../../verse/reime/#regel)
-  - P3 (Inhalt) Ich habe die Reime laut gesprochen, nicht nur angeschaut. Quelle: [/verse/reime/#regel](../../../verse/reime/#regel)
-- Musterantwort: Zum Beispiel: Ich hole mir ein Eis,\ die Sonne brennt so heiß.\ Dann lauf ich in das Haus\ und ruhe mich dort aus.
+  - P1 (Inhalt) „Reifen“ und „pfeifen“ reimen sich rein: Ab dem ei klingt alles gleich. Quelle: [/verse/reime/#regel](../../../verse/reime/#regel)
+  - P2 (Inhalt) „schlau“ und „Strauch“ klingen nur fast gleich: „Strauch“ hat am Ende noch ein ch. Quelle: [/verse/reime/#regel](../../../verse/reime/#regel)
+  - P3 (Inhalt) „Mond“ und „blond“ sehen ähnlich aus, reimen sich aber nicht: Das o ist bei „Mond“ lang und bei „blond“ kurz. Quelle: [/verse/reime/#regel](../../../verse/reime/#regel)
+  - P4 (Inhalt) Mein neuer Vers klingt am Ende ab dem betonten Selbstlaut genau wie sein Partnervers. Quelle: [/verse/reime/#regel](../../../verse/reime/#regel)
+- Musterantwort: Liebe Lia, „Reifen“ und „pfeifen“ passen: Ab dem ei klingt alles gleich. „schlau“ und „Strauch“ klingen nur fast, denn bei „Strauch“ kommt noch ein ch. „Mond“ und „blond“ sehen ähnlich aus, aber das o klingt einmal lang und einmal kurz. Nimm als zweiten Vers: „du kennst den Garten ganz genau.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#re-eigene](../?via=tutor#re-eigene)
+- Link: [../?via=tutor#re-lia](../?via=tutor#re-lia)

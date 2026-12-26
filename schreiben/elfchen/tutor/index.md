@@ -43,9 +43,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Prüfen, ob ein Text ein Elfchen ist, und selbst eines schreiben.
 
+Du hast viele Gedichte untersucht. Nun schreibst du selbst, und zwar kurz: Ein Elfchen passt auf eine Karte,
+mit der du jemandem eine Freude machen kannst.
+
 ### Elf Wörter
 
-Nach dieser Seite kannst du ein Elfchen prüfen und selbst eines schreiben. Lies dieses hier.
+Lies dieses Gedicht und zähle dabei die Wörter.
 
 > Gelb  
 > die Sonne  
@@ -59,21 +62,14 @@ Nach dieser Seite kannst du ein Elfchen prüfen und selbst eines schreiben. Lies
 
 ### Der Bauplan
 
+Das Gedicht vom Sommertag hat elf Wörter in fünf Versen, und jeder Vers hat eine Aufgabe. Oft verteilt man sie so, dass es von einem
+Eindruck zu einem Schluss führt: zuerst eine Farbe oder Eigenschaft („Gelb“), dann ein Ding („die Sonne“), dann wo es ist
+oder was es tut („wärmt den Garten“), dann etwas über dich („ich sitze im Gras“) und am Ende ein Schlusswort
+(„Sommertag“). Ein zusammengesetztes Wort zählt als eines, „ein Tag“ sind zwei. Eine Überschrift darf neugierig machen.
+
+**Merke: 1, 2, 3, 4 und 1 Wort, und jeder Vers hat seine Aufgabe.**
+
 - **Elfchen**: Ein Gedicht aus elf Wörtern in fünf Versen, mit 1, 2, 3, 4 und 1 Wort.
-
-So baust du ein Elfchen:
-- Vers | Wörter | Inhalt
-- 1 | 1 | eine Farbe oder Eigenschaft
-- 2 | 2 | ein Ding
-- 3 | 3 | wo es ist oder was es tut
-- 4 | 4 | etwas über dich
-- 5 | 1 | ein Schlusswort
-
-Eine passende Überschrift nennt, worum es geht, oder macht neugierig, ohne alles zu verraten.
-
-**Merke: Typischer Fehler**
-
-„Sommertag“ ist ein Wort, auch wenn zwei darin stecken. „Ein Tag“ sind zwei Wörter.
 
 ### Elfchen prüfen
 
@@ -81,17 +77,24 @@ Eine passende Überschrift nennt, worum es geht, oder macht neugierig, ohne alle
 
 - Aufgabe `el-pruefen-2` (unten)
 
-Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Ordne die Karten zu.
+- Aufgabe `el-vers` (unten)
+
+### So gehst du vor
+
+Die Form kennst du. Bevor du selbst schreibst: Ein Gedicht entsteht in vier Schritten. Erst klärst du Ziel und Adressat, also für wen du schreibst. Dann planst du und sammelst Einfälle, schreibst und überarbeitest. Der Schreibfahrplan zeigt die vier Schritte als Stationen. Ordne die Karten zu.
 
 - Aufgabe `el-fahrplan` (unten)
 
-### Dein Elfchen
+### Ein Elfchen für Oma
 
-Fülle jetzt das Raster. Die App zählt mit. Schreib dein Elfchen danach ab, sie speichert nichts.
+Deine Oma hat ein Gipsbein und kann nicht hinaus. Sie schreibt dir: „Ich sehe nur noch aus dem Fenster. Der
+Kastanienbaum wird langsam bunt, unten fegt jemand Laub, und abends brennt die Laterne ganz allein.“
+
+Bau im Raster ein Elfchen für sie, mit einem sprachlichen Bild. Die App zählt mit, speichert aber nichts.
 
 Interaktiv: Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei Wörter (ein Ding), Vers 3 drei Wörter (wo oder was es tut), Vers 4 vier Wörter (etwas über dich), Vers 5 ein Schlusswort.
 
-- Aufgabe `el-eigenes` (unten)
+- Aufgabe `el-oma` (unten)
 
 ### Aufgabe el-probe
 
@@ -116,7 +119,7 @@ Interaktiv: Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei W
   - F3: Einen Menschen, der etwas tut, für eine Personifikation gehalten.
 - Link zu Nummer n: `../?el-pruefen-1=n&via=tutor#el-pruefen-1`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Krumm“ „die Gurke“ „tanzt im Regen“ „sie ist mein Freund“ „Sommer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
+  - Nr. 1: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Krumm“ „die Gurke“ „tanzt im Regen“ „sie macht mich froh“ „Sommer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 2: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weit“ „die Welle“ „kommt und geht“ „mir wird ganz leicht“ „Ferien“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 3: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Ganz weit“ „die Welle“ „glitzert im Licht“ „mir wird ganz leicht“ „Muschelzeit“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 1 stimmt nicht
   - Nr. 4: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Ganz gelb“ „das Blatt“ „dreht sich leise“ „ich mag den Herbst“ „Abschied“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 1 stimmt nicht
@@ -136,7 +139,7 @@ Interaktiv: Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei W
   - Nr. 18: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grau“ „mein Kater“ „sitzt am Fenster“ „bei ihm ist Ruhe“ „Glück“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 19: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Sehr weich“ „der Kater“ „sitzt am Fenster“ „er schnurrt für mich“ „Schnurrmotor“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 1 stimmt nicht
   - Nr. 20: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weich“ „der Kater“ „leckt die Pfote“ „er schnurrt für mich“ „Glück“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
-  - Nr. 21: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Ganz grün“ „die Gurke“ „rollt vom Tisch“ „sie ist mein Freund“ „Gurkenwalzer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 1 stimmt nicht
+  - Nr. 21: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Ganz grün“ „die Gurke“ „rollt vom Tisch“ „sie macht mich froh“ „Gurkenwalzer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 1 stimmt nicht
   - Nr. 22: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weich“ „mein Kater“ „sitzt am Fenster“ „er schnurrt für mich“ „Glück“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 23: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grau“ „der Kater“ „sitzt am Fenster“ „ich kraule sein Fell“ „Der Schnurrmotor“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 5 stimmt nicht
   - Nr. 24: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weich“ „der Kater“ „schläft im Korb“ „ich kraule sein Fell“ „Der Schnurrmotor“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 5 stimmt nicht
@@ -145,8 +148,7 @@ Interaktiv: Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei W
   - Nr. 27: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Bunt“ „das Blatt“ „dreht sich leise“ „ich hebe es auf“ „Abschied“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 28: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weich“ „der Kater“ „sitzt am Fenster“ „ich kraule sein Fell“ „Mein Glück“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 5 stimmt nicht
   - Nr. 29: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grau“ „der Kater“ „schläft im Korb“ „er schnurrt für mich“ „Mein Glück“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 5 stimmt nicht
-  - Nr. 30: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Sehr weich“ „mein Kater“ „leckt die Pfote“ „er schnurrt für mich“ „Glück“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 1 stimmt nicht
-- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe el-pruefen-2
 
@@ -161,35 +163,46 @@ Interaktiv: Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei W
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grün“ „eine Gurke“ „rollt vom Tisch“ „sie winkt“ „Salat“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 4 stimmt nicht
   - Nr. 2: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weich“ „mein dicker Kater“ „sitzt am Fenster“ „er schnurrt für mich“ „Mittagsschlaf“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
-  - Nr. 3: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Blau“ „das Meer“ „rauscht laut am Strand“ „ich höre ihm zu“ „Muschelzeit“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 3 stimmt nicht
+  - Nr. 3: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Blau“ „das Meer“ „rauscht laut am Strand“ „ich höre lange zu“ „Muschelzeit“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 3 stimmt nicht
   - Nr. 4: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grau“ „mein Kater“ „sitzt am Fenster“ „er schnurrt“ „Mittagsschlaf“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 4 stimmt nicht
   - Nr. 5: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Blau“ „das Meer“ „rauscht am Strand“ „ich will noch lange bleiben“ „Muschelzeit“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 4 stimmt nicht
   - Nr. 6: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Gelb“ „das Blatt“ „segelt“ „ich hebe es auf“ „Abschied“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 3 stimmt nicht
-  - Nr. 7: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Blau“ „das Meer“ „kommt und geht“ „ich höre ihm zu“ „Fernweh“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
+  - Nr. 7: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Blau“ „das Meer“ „kommt und geht“ „ich höre lange zu“ „Fernweh“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 8: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weit“ „Meer“ „kommt und geht“ „mir wird ganz leicht“ „Ferien“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
   - Nr. 9: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Krumm“ „die Gurke“ „liegt im Beet“ „sie winkt“ „Sommer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 4 stimmt nicht
   - Nr. 10: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grau“ „der Kater“ „schläft tief im Korb“ „ich kraule sein Fell“ „Mittagsschlaf“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 3 stimmt nicht
   - Nr. 11: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Blau“ „das Meer“ „glitzert im Licht“ „ich laufe barfuß hinein“ „Ferien“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 12: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grau“ „Kater“ „schläft im Korb“ „ich kraule sein Fell“ „Glück“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
-  - Nr. 13: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Krumm“ „die kleine Gurke“ „rollt vom Tisch“ „sie ist mein Freund“ „Gurkenwalzer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
+  - Nr. 13: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Krumm“ „die kleine Gurke“ „rollt vom Tisch“ „sie macht mich froh“ „Gurkenwalzer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
   - Nr. 14: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grau“ „Kater“ „sitzt am Fenster“ „ich kraule sein Fell“ „Schnurrmotor“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
   - Nr. 15: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weit“ „das Meer“ „rauscht“ „ich laufe barfuß hinein“ „Fernweh“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 3 stimmt nicht
-  - Nr. 16: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Blau“ „Meer“ „rauscht am Strand“ „ich höre ihm zu“ „Fernweh“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
-  - Nr. 17: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Krumm“ „die Gurke“ „rollt vom Tisch“ „sie ist mein Freund“ „Salat“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
+  - Nr. 16: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Blau“ „Meer“ „rauscht am Strand“ „ich höre lange zu“ „Fernweh“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
+  - Nr. 17: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Krumm“ „die Gurke“ „rollt vom Tisch“ „sie macht mich froh“ „Salat“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 18: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Blau“ „das Meer“ „rauscht“ „mir wird ganz leicht“ „Fernweh“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 3 stimmt nicht
-  - Nr. 19: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weit“ „das Meer“ „rauscht“ „ich höre ihm zu“ „Muschelzeit“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 3 stimmt nicht
+  - Nr. 19: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weit“ „das Meer“ „rauscht“ „ich höre lange zu“ „Muschelzeit“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 3 stimmt nicht
   - Nr. 20: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weit“ „die Welle“ „glitzert im Licht“ „ich höre“ „Ferien“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 4 stimmt nicht
   - Nr. 21: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weich“ „mein Kater“ „sitzt am Fenster“ „ich kraule sein Fell“ „Glück“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 22: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Bunt“ „ein Blatt“ „liegt am Weg“ „ich sammle Blätter“ „Herbstpost“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 4 stimmt nicht
-  - Nr. 23: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Krumm“ „die Gurke“ „liegt im Beet“ „sie ist mein Freund“ „Sommer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
+  - Nr. 23: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Krumm“ „die Gurke“ „liegt im Beet“ „sie macht mich froh“ „Sommer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 24: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weit“ „die Welle“ „glitzert im Licht“ „mir wird ganz leicht“ „Fernweh“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 25: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Gelb“ „das Blatt“ „dreht sich leise“ „ich sammle Blätter“ „Abschied“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 4 stimmt nicht
-  - Nr. 26: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grün“ „die kleine Gurke“ „rollt vom Tisch“ „sie ist mein Freund“ „Sommer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
+  - Nr. 26: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Grün“ „die kleine Gurke“ „rollt vom Tisch“ „sie macht mich froh“ „Sommer“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
   - Nr. 27: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Gelb“ „Blatt“ „dreht sich leise“ „ich hebe es auf“ „Herbstpost“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 2 stimmt nicht
   - Nr. 28: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Bunt“ „das Blatt“ „segelt zum Boden“ „ich hebe es auf“ „Abschied“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
   - Nr. 29: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Weich“ „der Kater“ „sitzt am Fenster“ „bei ihm ist Ruhe“ „Mittagsschlaf“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Ja, das ist ein Elfchen
-  - Nr. 30: Ist das ein Elfchen? Zähle die Wörter in jedem Vers. „Bunt“ „ein Blatt“ „am Weg“ „ich hebe es auf“ „Oktober“ - Ja, das ist ein Elfchen - Nein, Vers 1 stimmt nicht - Nein, Vers 2 stimmt nicht - Nein, Vers 3 stimmt nicht - Nein, Vers 4 stimmt nicht - Nein, Vers 5 stimmt nicht → Lösung: Nein, Vers 3 stimmt nicht
-- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe el-vers
+
+- Aufgabe: Gelb / die Zitrone / liegt im Korb / Bananen sind auch gelb / Frisch. Die Wortzahl stimmt. Was passt nicht zum Bauplan?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Vers 4 sagt nichts über die Person, die schreibt. – Im vierten Vers steht etwas über dich, zum Beispiel „ich rieche an ihr“.
+  - ✗ Vers 1 nennt kein Ding, sondern nur eine Farbe. – Genau das soll er. Vers 1 nennt eine Farbe oder Eigenschaft.
+  - ✗ Vers 5 ist zu kurz, um das Gedicht zu beenden. – Das Schlusswort ist immer nur ein Wort.
+- Lösung: Vers 4 sagt nichts über die Person, die schreibt.
+- Erklärung: Neben der Wortzahl zählt, was jeder Vers sagt.
+- Link: [../?via=tutor#el-vers](../?via=tutor#el-vers)
 
 ### Aufgabe el-fahrplan
 
@@ -230,18 +243,17 @@ Interaktiv: Der Bauplan: Vers 1 ein Wort (Farbe oder Eigenschaft), Vers 2 zwei W
   - Nr. 27: Du schreibst ein Gedicht. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für die Gedichtwand im Klassenzimmer schreibst du ein Gedicht. Adressat: deine Klasse Art: Gedicht nach Muster - „Vers für Vers setze ich meine Sätze ein.“ - „Ich schaue nach, wie viele Zeilen mein Gedicht haben soll.“ - „Ich stelle mir vor, wer die Zeilen später liest.“ - „Ein blasses Wort ersetze ich durch ein treffenderes.“ - „Auf einem Zettel sammle ich Einfälle.“ → Lösung: - „Vers für Vers setze ich meine Sätze ein.“ → 3 Schreiben - „Ich schaue nach, wie viele Zeilen mein Gedicht haben soll.“ → 2 Plan - „Ich stelle mir vor, wer die Zeilen später liest.“ → 1 Ziel und Adressat - „Ein blasses Wort ersetze ich durch ein treffenderes.“ → 4 Überarbeiten - „Auf einem Zettel sammle ich Einfälle.“ → 2 Plan
   - Nr. 28: Du schreibst ein Gedicht. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Zum Geburtstag verschenkst du ein selbst geschriebenes Gedicht. Adressat: ein Mensch aus deiner Familie Art: Gedicht nach Muster - „Vers für Vers setze ich meine Sätze ein.“ - „Ich kontrolliere jede Zeile auf die richtige Wortzahl.“ - „Ich schaue nach, wie viele Zeilen mein Gedicht haben soll.“ - „Ich stelle mir vor, wer die Zeilen später liest.“ - „Auf einem Zettel sammle ich Einfälle.“ → Lösung: - „Vers für Vers setze ich meine Sätze ein.“ → 3 Schreiben - „Ich kontrolliere jede Zeile auf die richtige Wortzahl.“ → 4 Überarbeiten - „Ich schaue nach, wie viele Zeilen mein Gedicht haben soll.“ → 2 Plan - „Ich stelle mir vor, wer die Zeilen später liest.“ → 1 Ziel und Adressat - „Auf einem Zettel sammle ich Einfälle.“ → 2 Plan
   - Nr. 29: Du schreibst ein Gedicht. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Für die Gedichtwand im Klassenzimmer schreibst du ein Gedicht. Adressat: deine Klasse Art: Gedicht nach Muster - „Ich kontrolliere jede Zeile auf die richtige Wortzahl.“ - „Vers für Vers setze ich meine Sätze ein.“ - „Über die Verse kommt ein Name für das Ganze.“ - „Auf einem Zettel sammle ich Einfälle.“ - „Ich stelle mir vor, wer die Zeilen später liest.“ → Lösung: - „Ich kontrolliere jede Zeile auf die richtige Wortzahl.“ → 4 Überarbeiten - „Vers für Vers setze ich meine Sätze ein.“ → 3 Schreiben - „Über die Verse kommt ein Name für das Ganze.“ → 3 Schreiben oder 4 Überarbeiten - „Auf einem Zettel sammle ich Einfälle.“ → 2 Plan - „Ich stelle mir vor, wer die Zeilen später liest.“ → 1 Ziel und Adressat
-  - Nr. 30: Du schreibst ein Gedicht. An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Zum Geburtstag verschenkst du ein selbst geschriebenes Gedicht. Adressat: ein Mensch aus deiner Familie Art: Gedicht nach Muster - „Ich kontrolliere jede Zeile auf die richtige Wortzahl.“ - „Ich stelle mir vor, wer die Zeilen später liest.“ - „Ich schaue nach, wie viele Zeilen mein Gedicht haben soll.“ - „Vers für Vers setze ich meine Sätze ein.“ - „Über die Verse kommt ein Name für das Ganze.“ → Lösung: - „Ich kontrolliere jede Zeile auf die richtige Wortzahl.“ → 4 Überarbeiten - „Ich stelle mir vor, wer die Zeilen später liest.“ → 1 Ziel und Adressat - „Ich schaue nach, wie viele Zeilen mein Gedicht haben soll.“ → 2 Plan - „Vers für Vers setze ich meine Sätze ein.“ → 3 Schreiben - „Über die Verse kommt ein Name für das Ganze.“ → 3 Schreiben oder 4 Überarbeiten
-- Hier stehen die Nummern 1 bis 30 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe el-eigenes
+### Aufgabe el-oma
 
-- Aufgabe: Schreib dein Elfchen noch einmal mit Überschrift auf, und überarbeite es mit der Liste. Baue ein Bild ein: einen Vergleich, eine Metapher oder eine Personifikation.
+- Aufgabe: Schreib das Elfchen für Oma jetzt mit Überschrift auf. Es soll von etwas aus ihrem Fenster handeln und ein sprachliches Bild enthalten.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Mein Elfchen hat 1, 2, 3, 4 und 1 Wort. Quelle: [/schreiben/elfchen/#regel](../../../schreiben/elfchen/#regel)
-  - P2 (Inhalt) Jeder Vers sagt, was der Bauplan verlangt (Farbe, Ding, wo, über mich, Schlusswort). Quelle: [/schreiben/elfchen/#regel](../../../schreiben/elfchen/#regel)
-  - P3 (Inhalt) Es gibt ein sprachliches Bild. Quelle: [/personifikation/personifikation-finden/#regel](../../../personifikation/personifikation-finden/#regel)
-  - P4 (Inhalt) Die Überschrift passt zum Gedicht. Quelle: [/schreiben/elfchen/#regel](../../../schreiben/elfchen/#regel)
-- Musterantwort: Zum Beispiel: **Die Lampe** Gelb\ die Lampe\ wacht am Bett\ sie hält mich warm\ Nachtfreundin Die Lampe „wacht“ wie ein Mensch: eine Personifikation.
+  - P1 (Inhalt) Mein Elfchen zeigt etwas, das Oma wirklich sieht: den Baum, das Laub, das Fegen oder die Laterne. Quelle: [/schreiben/elfchen/#regel](../../../schreiben/elfchen/#regel)
+  - P2 (Inhalt) Vers für Vers stimmt: Farbe oder Eigenschaft, das Ding, wo es ist oder was es tut, etwas über mich, Schlusswort, mit 1, 2, 3, 4 und 1 Wort. Quelle: [/schreiben/elfchen/#regel](../../../schreiben/elfchen/#regel)
+  - P3 (Inhalt) Ein Vers enthält einen Vergleich, eine Metapher oder eine Personifikation, etwa die Laterne, die wacht. Quelle: [/personifikation/personifikation-finden/#regel](../../../personifikation/personifikation-finden/#regel)
+  - P4 (Inhalt) Die Überschrift verrät Oma, worum es geht, oder macht neugierig. Quelle: [/schreiben/elfchen/#regel](../../../schreiben/elfchen/#regel)
+- Musterantwort: **Für dein Fenster** Gelb\ die Laterne\ wacht für dich\ ich denke an dich\ Gutenachtlicht Die Laterne „wacht“ wie ein Mensch: eine Personifikation.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#el-eigenes](../?via=tutor#el-eigenes)
+- Link: [../?via=tutor#el-oma](../?via=tutor#el-oma)

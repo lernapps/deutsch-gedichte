@@ -43,13 +43,13 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt, woran du erkennst, dass ein Gedicht zur Lyrik gehört.
 
-Epik, Lyrik, Dramatik: „Ich kann erzählende, lyrische und dramatische Texte an ihren Merkmalen unterscheiden.“ Kurz zur Erinnerung:
+Bevor du in Gedichten zählst und suchst, kurz zu Epik, Lyrik, Dramatik:
 
 - **Epik** erzählt eine Geschichte, zum Beispiel ein Märchen.
 - **Dramatik** ist zum Spielen da: Figuren sprechen mit verteilten Rollen.
 - **Lyrik** sind Gedichte. Sie stehen in Versen, sind oft kurz und reimen sich oft.
 
-Hier geht es um Lyrik.
+Hier geht es um Lyrik, also um die Texte, in denen du gleich Verse zählst.
 
 Kurztest: Welcher Text ist ein Gedicht, obwohl er sich nicht reimt?
 - Es war einmal ein Frosch. Er lebte in einem Brunnen.: Das erzählt in fortlaufenden Sätzen. Es gehört zur Epik.

@@ -43,30 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Gemeinsamkeit in einem sprachlichen Bild finden und seine Wirkung beschreiben.
 
-### Warum gerade dieses Bild?
+Du erkennst Vergleich und Metapher. Aber warum nimmt man gerade dieses Bild? Wenn du deiner Oma vom Pausenhof
+schreibst, entscheidet das Bild mit, was sie sich vorstellt.
 
-Nach dieser Seite kannst du sagen, was ein sprachliches Bild dich sehen oder fühlen lässt.
+### Ein Hof, zwei Bilder
 
-- Aufgabe `bw-probe` (unten)
+- Aufgabe `bw-hof` (unten)
 
-### In drei Schritten
+### Was das Bild hervorhebt
 
-**Beispiel: „Die Turnhalle ist laut wie ein Bahnhof.“**
+Ein Bild bringt mehr mit als seinen Namen. Beim Ameisenhaufen denkst du an viele, die durcheinanderlaufen, beim
+Gefängnis an Mauern und daran, dass man nicht hinausdarf. Was die Sache und das Bild gemeinsam haben sollen, hebt das
+Bild hervor: Das ist seine Wirkung. Um sie zu beschreiben, fragst du drei Dinge: Was wird verglichen? Was haben beide
+gemeinsam? Was sieht, hört oder fühlt man dadurch genauer? „Das Bild macht den Text schöner“ beantwortet keine davon.
 
-1. **Was wird verglichen?** Die Turnhalle und ein Bahnhof.
-2. **Was haben sie gemeinsam?** In beiden reden und rufen viele durcheinander.
-3. **Was wirkt dadurch stärker?** Man hört richtig, wie laut es in der Halle ist.
-
-**Merke: Typischer Fehler**
-
-„Das Bild macht den Text schöner“ sagt noch nichts. Nenne, was man durch das Bild genauer sieht, hört oder
-fühlt.
+**Merke: Nenne, was beide gemeinsam haben und was man dadurch genauer wahrnimmt.**
 
 ### Die Bilder markieren
 
 Markiere in der letzten Strophe von „Mondnacht“ die Bilder. Mit „Neue Aufgabe“ kommst du zur zweiten Suche.
 
 - Aufgabe `bw-markieren` (unten)
+
+- Aufgabe `bw-seele` (unten)
 
 ### Gemeinsamkeit und Wirkung
 
@@ -78,27 +77,27 @@ Erst fragst du, was gemeint ist, dann, was beide gemeinsam haben, dann, was das 
 
 - Aufgabe `bw-wirkung` (unten)
 
-Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen.
-
 - Aufgabe `bw-zuordnen` (unten)
+
+Zum Schluss findest du die Bilder wieder selbst, in vier Versen.
 
 - Aufgabe `bw-finden` (unten)
 
-- Aufgabe `bw-eigene` (unten)
+### Eine Mail an Oma
 
-- Aufgabe `bw-deuten` (unten)
+- Aufgabe `bw-mail` (unten)
 
-### Aufgabe bw-probe
+### Aufgabe bw-hof
 
-- Aufgabe: „Die Katze ist leise wie eine Feder.“ Was haben Katze und Feder hier gemeinsam?
+- Aufgabe: „Der Pausenhof ist ein Ameisenhaufen.“ – „Der Pausenhof ist ein Gefängnis.“ Beide Sätze meinen denselben Hof. Was ändert sich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beide machen kaum ein Geräusch. – Die Feder fällt lautlos, die Katze schleicht lautlos.
-  - ✗ Beide haben ein weiches Fell. – Eine Feder hat kein Fell. Außerdem geht es um „leise“.
-  - ✗ Beide können hoch fliegen. – Katzen fliegen nicht. Lies, was der Satz über die Katze sagt.
-- Lösung: Beide machen kaum ein Geräusch.
-- Erklärung: Die Gemeinsamkeit ist das, was der Satz hervorhebt.
-- Link: [../?via=tutor#bw-probe](../?via=tutor#bw-probe)
+  - ✗ Die Größe, denn ein Haufen ist kleiner als ein Gefängnis. – Über die Größe sagen die Bilder hier nichts. Gemeint ist der Hof selbst.
+  - ✓ Was man sich vorstellt, Gewimmel oder Eingesperrtsein. – Jedes Bild bringt etwas anderes mit, das du auf den Hof überträgst.
+  - ✗ Nur die Wörter, denn der Hof bleibt ja derselbe Ort. – Der Ort bleibt, aber du stellst ihn dir ganz verschieden vor.
+- Lösung: Was man sich vorstellt, Gewimmel oder Eingesperrtsein.
+- Erklärung: Ein Bild lenkt, was man an einer Sache bemerkt.
+- Link: [../?via=tutor#bw-hof](../?via=tutor#bw-hof)
 
 ### Aufgabe bw-markieren
 
@@ -111,7 +110,19 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
 - Link zu Nummer n: `../?bw-markieren=n&via=tutor#bw-markieren`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Markiere in der letzten Strophe den Vergleich. Es war, als hätt’ der Himmel Die Erde still geküsst, Dass sie im Blütenschimmer Von ihm nun träumen müsst’. Die Luft ging durch die Felder, Die Ähren wogten sacht, Es rauschten leis die Wälder, So sternklar war die Nacht. Und meine Seele spannte Weit ihre Flügel aus, Flog durch die stillen Lande, Als flöge sie nach Haus. → Lösung: - Z. 12: „Als flöge sie nach Haus.“
-  - Nr. 2: Markiere in der letzten Strophe das Nomen für etwas, das sonst ein Vogel hat und hier die Seele. Es war, als hätt’ der Himmel Die Erde still geküsst, Dass sie im Blütenschimmer Von ihm nun träumen müsst’. Die Luft ging durch die Felder, Die Ähren wogten sacht, Es rauschten leis die Wälder, So sternklar war die Nacht. Und meine Seele spannte Weit ihre Flügel aus, Flog durch die stillen Lande, Als flöge sie nach Haus. → Lösung: - Z. 10: „Flügel“
+  - Nr. 2: Markiere in der letzten Strophe das eine Nomen, das als Metapher zur Seele gehört. Es war, als hätt’ der Himmel Die Erde still geküsst, Dass sie im Blütenschimmer Von ihm nun träumen müsst’. Die Luft ging durch die Felder, Die Ähren wogten sacht, Es rauschten leis die Wälder, So sternklar war die Nacht. Und meine Seele spannte Weit ihre Flügel aus, Flog durch die stillen Lande, Als flöge sie nach Haus. → Lösung: - Z. 10: „Flügel“
+
+### Aufgabe bw-seele
+
+- Aufgabe: „Und meine Seele spannte / Weit ihre Flügel aus.“ Was haben die Seele und ein Vogel hier gemeinsam?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Beide fühlen sich frei und leicht und wollen los. – Ein Vogel, der die Flügel ausbreitet, will fliegen. So fühlt sich hier auch die Seele.
+  - ✗ Beide sitzen still und hören den Wäldern zu. – Die Wälder rauschen zwar, doch wer die Flügel ausspannt, sitzt nicht still.
+  - ✗ Beide sind klein und verstecken sich in den Ähren. – Die Ähren wogen im Feld, von Verstecken steht dort nichts.
+- Lösung: Beide fühlen sich frei und leicht und wollen los.
+- Erklärung: Die Flügel heben hervor, dass die Seele sich leicht und frei fühlt.
+- Link: [../?via=tutor#bw-seele](../?via=tutor#bw-seele)
 
 ### Aufgabe bw-gemeint
 
@@ -124,7 +135,7 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - F3: Einen Menschen, der etwas tut, für eine Personifikation gehalten.
 - Link zu Nummer n: `../?bw-gemeint=n&via=tutor#bw-gemeint`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Was ist mit dem Bild gemeint? „Auf dem Feld liegt eine dicke weiße Decke.“ - das Gras - der Nebel - der Sand - der Schnee → Lösung: der Schnee
+  - Nr. 1: Was ist mit dem Bild gemeint? „Auf dem Feld liegt eine dicke weiße Decke.“ - das Gras - der Regen - der Sand - der Schnee → Lösung: der Schnee
   - Nr. 2: Was ist mit dem Bild gemeint? „Durch die Stadt rollt eine Blechlawine.“ - die vielen Steine - die vielen Autos - die vielen Dosen - die vielen Leute → Lösung: die vielen Autos
   - Nr. 3: Was ist mit dem Bild gemeint? „Vor uns wogt ein buntes Meer bis zum Waldrand.“ - die vielen Fische - die vielen Blumen - die vielen Wellen - die vielen Vögel → Lösung: die vielen Blumen
   - Nr. 4: Was ist mit dem Bild gemeint? „Oben glitzern tausend Diamanten.“ - die Lampions - die Tropfen - die Fenster - die Sterne → Lösung: die Sterne
@@ -132,7 +143,7 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - Nr. 6: Was ist mit dem Bild gemeint? „An der Ecke hält ein Wächter sein Licht hoch.“ - der Zaun - die Laterne - der Baum - der Polizist → Lösung: die Laterne
   - Nr. 7: Was ist mit dem Bild gemeint? „Zwei Eiszapfen greifen nach der Tasse.“ - seine Ohren - seine Hände - seine Füße - seine Zähne → Lösung: seine Hände
   - Nr. 8: Was ist mit dem Bild gemeint? „In ihrem Gesicht funkeln zwei Sterne.“ - ihre Knöpfe - ihre Augen - ihre Ohrringe - ihre Zähne → Lösung: ihre Augen
-  - Nr. 9: Was ist mit dem Bild gemeint? „Auf dem Feld liegt eine dicke weiße Decke.“ - der Nebel - der Sand - der Schnee - das Gras → Lösung: der Schnee
+  - Nr. 9: Was ist mit dem Bild gemeint? „Auf dem Feld liegt eine dicke weiße Decke.“ - der Regen - der Sand - der Schnee - das Gras → Lösung: der Schnee
   - Nr. 10: Was ist mit dem Bild gemeint? „In meinem Teller brennt ein Feuer.“ - die Suppe - der Toast - der Ofen - die Kerze → Lösung: die Suppe
   - Nr. 11: Was ist mit dem Bild gemeint? „Oben glitzern tausend Diamanten.“ - die Sterne - die Lampions - die Tropfen - die Fenster → Lösung: die Sterne
   - Nr. 12: Was ist mit dem Bild gemeint? „In ihrem Gesicht funkeln zwei Sterne.“ - ihre Knöpfe - ihre Zähne - ihre Ohrringe - ihre Augen → Lösung: ihre Augen
@@ -144,7 +155,7 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - Nr. 18: Was ist mit dem Bild gemeint? „Auf meinem Rücken liegt ein Felsbrocken.“ - der Rucksack - die Jacke - der Pulli - der Mantel → Lösung: der Rucksack
   - Nr. 19: Was ist mit dem Bild gemeint? „Auf ihrem Kopf liegt pures Gold.“ - ihr Kleid - ihr Haar - ihr Ring - ihre Kette → Lösung: ihr Haar
   - Nr. 20: Was ist mit dem Bild gemeint? „An der Ecke hält ein Wächter sein Licht hoch.“ - der Baum - der Zaun - der Polizist - die Laterne → Lösung: die Laterne
-  - Nr. 21: Was ist mit dem Bild gemeint? „Auf dem Feld liegt eine dicke weiße Decke.“ - der Sand - der Nebel - das Gras - der Schnee → Lösung: der Schnee
+  - Nr. 21: Was ist mit dem Bild gemeint? „Auf dem Feld liegt eine dicke weiße Decke.“ - der Sand - der Regen - das Gras - der Schnee → Lösung: der Schnee
   - Nr. 22: Was ist mit dem Bild gemeint? „Beim Gruppenarbeiten summt ein Bienenstock.“ - die Pause - die Klasse - der Ausflug - die Küche → Lösung: die Klasse
   - Nr. 23: Was ist mit dem Bild gemeint? „Auf meinem Rücken liegt ein Felsbrocken.“ - der Mantel - der Rucksack - der Pulli - die Jacke → Lösung: der Rucksack
   - Nr. 24: Was ist mit dem Bild gemeint? „Auf ihrem Kopf liegt pures Gold.“ - ihr Kleid - ihr Ring - ihr Haar - ihre Kette → Lösung: ihr Haar
@@ -157,12 +168,10 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - Nr. 31: Was ist mit dem Bild gemeint? „In meinem Teller brennt ein Feuer.“ - der Ofen - die Kerze - der Toast - die Suppe → Lösung: die Suppe
   - Nr. 32: Was ist mit dem Bild gemeint? „In ihrem Gesicht funkeln zwei Sterne.“ - ihre Ohrringe - ihre Zähne - ihre Knöpfe - ihre Augen → Lösung: ihre Augen
   - Nr. 33: Was ist mit dem Bild gemeint? „Vor mir ragt ein Gebirge aus Stufen auf.“ - die Leiter - die Brücke - die Treppe - die Mauer → Lösung: die Treppe
-  - Nr. 34: Was ist mit dem Bild gemeint? „Auf dem Feld liegt eine dicke weiße Decke.“ - der Schnee - der Sand - der Nebel - das Gras → Lösung: der Schnee
+  - Nr. 34: Was ist mit dem Bild gemeint? „Auf dem Feld liegt eine dicke weiße Decke.“ - der Schnee - der Sand - der Regen - das Gras → Lösung: der Schnee
   - Nr. 35: Was ist mit dem Bild gemeint? „Am Himmel schwebt ein Kissen.“ - ein Flugzeug - ein Vogel - der Mond - eine Wolke → Lösung: eine Wolke
   - Nr. 36: Was ist mit dem Bild gemeint? „Am Himmel hängt ein Käse.“ - eine Wolke - eine Lampe - ein Teller - der Mond → Lösung: der Mond
-  - Nr. 37: Was ist mit dem Bild gemeint? „Auf meinem Rücken liegt ein Felsbrocken.“ - der Pulli - der Rucksack - der Mantel - die Jacke → Lösung: der Rucksack
-  - Nr. 38: Was ist mit dem Bild gemeint? „Zwei Eiszapfen greifen nach der Tasse.“ - seine Zähne - seine Hände - seine Ohren - seine Füße → Lösung: seine Hände
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe bw-gemeinsam
 
@@ -175,28 +184,28 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - F3: Einen Menschen, der etwas tut, für eine Personifikation gehalten.
 - Link zu Nummer n: `../?bw-gemeinsam=n&via=tutor#bw-gemeinsam`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Was haben die beiden in diesem Bild gemeinsam? „Die Wolke ist ein Kissen am Himmel.“ - Beide sehen weich und bauschig aus. - Beide liegen gern auf dem alten Sofa. - Beide sind fast immer ganz weiß. - Beide ziehen langsam am Himmel. → Lösung: Beide sehen weich und bauschig aus.
+  - Nr. 1: Was haben die beiden in diesem Bild gemeinsam? „Die Wolke ist ein Kissen am Himmel.“ - Beide sehen weich und bauschig aus. - Beide liegen gern auf dem alten Sofa. - Beide kann man nachts gut ausschütteln. - Beide ziehen langsam am Himmel. → Lösung: Beide sehen weich und bauschig aus.
   - Nr. 2: Was haben die beiden in diesem Bild gemeinsam? „Mein Rucksack ist ein Stein auf dem Rücken.“ - Beide sind grau und voller Moos. - Beide drücken schwer nach unten. - Beide liegen lange im Bach. - Beide haben lange Reißverschlüsse. → Lösung: Beide drücken schwer nach unten.
   - Nr. 3: Was haben die beiden in diesem Bild gemeinsam? „Die Wiese ist ein Meer aus Blumen.“ - Beide duften im Sommer ganz besonders süß. - Beide sind voller kleiner Fische darin. - Beide sind voller großer, weißer Segelschiffe. - Beide sind so weit, man sieht kein Ende. → Lösung: Beide sind so weit, man sieht kein Ende.
   - Nr. 4: Was haben die beiden in diesem Bild gemeinsam? „Mein Rucksack ist ein Stein auf dem Rücken.“ - Beide sind grau und voller Moos. - Beide drücken schwer nach unten. - Beide haben lange Reißverschlüsse. - Beide liegen lange im Bach. → Lösung: Beide drücken schwer nach unten.
   - Nr. 5: Was haben die beiden in diesem Bild gemeinsam? „Die nasse Straße ist ein Spiegel.“ - Beide hängen an der Wand. - Auf beiden fahren viele Autos. - Beide sind aus Holz. - Beide werfen ein Bild zurück. → Lösung: Beide werfen ein Bild zurück.
-  - Nr. 6: Was haben die beiden in diesem Bild gemeinsam? „Ihre Augen sind zwei Sterne.“ - Beide sind ziemlich rund. - Beide leuchten und funkeln. - Beide sind nachts weit weg. - Beide stehen am Himmel. → Lösung: Beide leuchten und funkeln.
+  - Nr. 6: Was haben die beiden in diesem Bild gemeinsam? „Ihre Augen sind zwei Sterne.“ - Beide fallen manchmal zu. - Beide leuchten und funkeln. - Beide sind nachts weit weg. - Beide stehen am Himmel. → Lösung: Beide leuchten und funkeln.
   - Nr. 7: Was haben die beiden in diesem Bild gemeinsam? „Die Wiese ist ein Meer aus Blumen.“ - Beide sind voller großer, weißer Segelschiffe. - Beide duften im Sommer ganz besonders süß. - Beide sind voller kleiner Fische darin. - Beide sind so weit, man sieht kein Ende. → Lösung: Beide sind so weit, man sieht kein Ende.
   - Nr. 8: Was haben die beiden in diesem Bild gemeinsam? „Mein Bruder ist ein Bücherwurm.“ - Beide stecken tief in Büchern. - Beide sind ziemlich dünn. - Beide graben gern in der Erde. - Beide gehen morgens zur Schule. → Lösung: Beide stecken tief in Büchern.
   - Nr. 9: Was haben die beiden in diesem Bild gemeinsam? „Der Schnee ist eine Decke auf dem Feld.“ - Beide bedecken, was darunter liegt. - Beide schmelzen schnell in der Sonne. - Beide sind aus weicher Wolle. - Beide kann man leicht waschen. → Lösung: Beide bedecken, was darunter liegt.
-  - Nr. 10: Was haben die beiden in diesem Bild gemeinsam? „Die Laterne ist ein Wächter an der Ecke.“ - Beide stehen still und passen auf. - Beide gehen die ganze Nacht auf und ab. - Beide sind ziemlich groß. - Beide tragen eine Uniform. → Lösung: Beide stehen still und passen auf.
+  - Nr. 10: Was haben die beiden in diesem Bild gemeinsam? „Die Laterne ist ein Wächter an der Ecke.“ - Beide stehen still und passen auf. - Beide gehen die ganze Nacht auf und ab. - Beide tragen eine Mütze. - Beide tragen eine Uniform. → Lösung: Beide stehen still und passen auf.
   - Nr. 11: Was haben die beiden in diesem Bild gemeinsam? „Mein Bruder ist ein Bücherwurm.“ - Beide graben gern in der Erde. - Beide sind ziemlich dünn. - Beide gehen morgens zur Schule. - Beide stecken tief in Büchern. → Lösung: Beide stecken tief in Büchern.
   - Nr. 12: Was haben die beiden in diesem Bild gemeinsam? „Die Klasse ist ein Bienenstock.“ - Überall tropft süßer Honig. - Alle tragen gelbe Streifen. - Überall summt und wuselt es. - Alle sitzen still auf Stühlen. → Lösung: Überall summt und wuselt es.
   - Nr. 13: Was haben die beiden in diesem Bild gemeinsam? „Der Mond ist ein Käse am Himmel.“ - Beide sind rund und gelb. - Beide riechen ziemlich stark. - Beide leuchten nachts. - Beide kann man essen. → Lösung: Beide sind rund und gelb.
   - Nr. 14: Was haben die beiden in diesem Bild gemeinsam? „Die Klasse ist ein Bienenstock.“ - Überall tropft süßer Honig. - Überall summt und wuselt es. - Alle tragen gelbe Streifen. - Alle sitzen still auf Stühlen. → Lösung: Überall summt und wuselt es.
   - Nr. 15: Was haben die beiden in diesem Bild gemeinsam? „Mein Bruder ist ein Bücherwurm.“ - Beide gehen morgens zur Schule. - Beide sind ziemlich dünn. - Beide stecken tief in Büchern. - Beide graben gern in der Erde. → Lösung: Beide stecken tief in Büchern.
-  - Nr. 16: Was haben die beiden in diesem Bild gemeinsam? „Die Wolke ist ein Kissen am Himmel.“ - Beide sind fast immer ganz weiß. - Beide liegen gern auf dem alten Sofa. - Beide ziehen langsam am Himmel. - Beide sehen weich und bauschig aus. → Lösung: Beide sehen weich und bauschig aus.
+  - Nr. 16: Was haben die beiden in diesem Bild gemeinsam? „Die Wolke ist ein Kissen am Himmel.“ - Beide kann man nachts gut ausschütteln. - Beide liegen gern auf dem alten Sofa. - Beide ziehen langsam am Himmel. - Beide sehen weich und bauschig aus. → Lösung: Beide sehen weich und bauschig aus.
   - Nr. 17: Was haben die beiden in diesem Bild gemeinsam? „Die Autos sind eine Blechlawine.“ - Beide sind heute ganz still. - Beide haben jeweils vier große Räder. - Beide sind eine Masse, die schiebt. - Beide sind aus lauter Schnee. → Lösung: Beide sind eine Masse, die schiebt.
   - Nr. 18: Was haben die beiden in diesem Bild gemeinsam? „Mein Bruder ist ein Bücherwurm.“ - Beide sind ziemlich dünn. - Beide graben gern in der Erde. - Beide gehen morgens zur Schule. - Beide stecken tief in Büchern. → Lösung: Beide stecken tief in Büchern.
   - Nr. 19: Was haben die beiden in diesem Bild gemeinsam? „Die Wiese ist ein Meer aus Blumen.“ - Beide sind so weit, man sieht kein Ende. - Beide sind voller kleiner Fische darin. - Beide sind voller großer, weißer Segelschiffe. - Beide duften im Sommer ganz besonders süß. → Lösung: Beide sind so weit, man sieht kein Ende.
   - Nr. 20: Was haben die beiden in diesem Bild gemeinsam? „Mein Rucksack ist ein Stein auf dem Rücken.“ - Beide drücken schwer nach unten. - Beide sind grau und voller Moos. - Beide haben lange Reißverschlüsse. - Beide liegen lange im Bach. → Lösung: Beide drücken schwer nach unten.
   - Nr. 21: Was haben die beiden in diesem Bild gemeinsam? „Die Treppe ist ein Berg.“ - Beide sind mühsam hinaufzusteigen. - Beide haben oben eine Schneedecke. - Beide haben ganz oben ein Gipfelkreuz. - Auf beiden weiden viele Kühe. → Lösung: Beide sind mühsam hinaufzusteigen.
-  - Nr. 22: Was haben die beiden in diesem Bild gemeinsam? „Die Wolke ist ein Kissen am Himmel.“ - Beide sind fast immer ganz weiß. - Beide ziehen langsam am Himmel. - Beide liegen gern auf dem alten Sofa. - Beide sehen weich und bauschig aus. → Lösung: Beide sehen weich und bauschig aus.
+  - Nr. 22: Was haben die beiden in diesem Bild gemeinsam? „Die Wolke ist ein Kissen am Himmel.“ - Beide kann man nachts gut ausschütteln. - Beide ziehen langsam am Himmel. - Beide liegen gern auf dem alten Sofa. - Beide sehen weich und bauschig aus. → Lösung: Beide sehen weich und bauschig aus.
   - Nr. 23: Was haben die beiden in diesem Bild gemeinsam? „Mein Bruder ist ein Bücherwurm.“ - Beide graben gern in der Erde. - Beide stecken tief in Büchern. - Beide sind ziemlich dünn. - Beide gehen morgens zur Schule. → Lösung: Beide stecken tief in Büchern.
   - Nr. 24: Was haben die beiden in diesem Bild gemeinsam? „Die Sterne sind Diamanten der Nacht.“ - Beide funkeln hell und klar. - Beide stecken an einem Ring. - Beide sind warm wie ein Ofen. - Beide kosten sehr viel Geld. → Lösung: Beide funkeln hell und klar.
   - Nr. 25: Was haben die beiden in diesem Bild gemeinsam? „Der Schnee ist eine Decke auf dem Feld.“ - Beide bedecken, was darunter liegt. - Beide kann man leicht waschen. - Beide sind aus weicher Wolle. - Beide schmelzen schnell in der Sonne. → Lösung: Beide bedecken, was darunter liegt.
@@ -207,11 +216,9 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - Nr. 30: Was haben die beiden in diesem Bild gemeinsam? „Seine Hände sind zwei Eiszapfen.“ - Beide haben fünf Finger. - Beide sind sehr kalt. - Beide schmelzen schnell. - Beide sind ganz glatt. → Lösung: Beide sind sehr kalt.
   - Nr. 31: Was haben die beiden in diesem Bild gemeinsam? „Die Klasse ist ein Bienenstock.“ - Alle tragen gelbe Streifen. - Überall summt und wuselt es. - Überall tropft süßer Honig. - Alle sitzen still auf Stühlen. → Lösung: Überall summt und wuselt es.
   - Nr. 32: Was haben die beiden in diesem Bild gemeinsam? „Die Treppe ist ein Berg.“ - Auf beiden weiden viele Kühe. - Beide haben ganz oben ein Gipfelkreuz. - Beide haben oben eine Schneedecke. - Beide sind mühsam hinaufzusteigen. → Lösung: Beide sind mühsam hinaufzusteigen.
-  - Nr. 33: Was haben die beiden in diesem Bild gemeinsam? „Die Wolke ist ein Kissen am Himmel.“ - Beide sehen weich und bauschig aus. - Beide liegen gern auf dem alten Sofa. - Beide ziehen langsam am Himmel. - Beide sind fast immer ganz weiß. → Lösung: Beide sehen weich und bauschig aus.
+  - Nr. 33: Was haben die beiden in diesem Bild gemeinsam? „Die Wolke ist ein Kissen am Himmel.“ - Beide sehen weich und bauschig aus. - Beide liegen gern auf dem alten Sofa. - Beide ziehen langsam am Himmel. - Beide kann man nachts gut ausschütteln. → Lösung: Beide sehen weich und bauschig aus.
   - Nr. 34: Was haben die beiden in diesem Bild gemeinsam? „Die Wiese ist ein Meer aus Blumen.“ - Beide sind voller großer, weißer Segelschiffe. - Beide sind voller kleiner Fische darin. - Beide sind so weit, man sieht kein Ende. - Beide duften im Sommer ganz besonders süß. → Lösung: Beide sind so weit, man sieht kein Ende.
-  - Nr. 35: Was haben die beiden in diesem Bild gemeinsam? „Ihre Augen sind zwei Sterne.“ - Beide leuchten und funkeln. - Beide sind ziemlich rund. - Beide stehen am Himmel. - Beide sind nachts weit weg. → Lösung: Beide leuchten und funkeln.
-  - Nr. 36: Was haben die beiden in diesem Bild gemeinsam? „Die Treppe ist ein Berg.“ - Beide haben oben eine Schneedecke. - Beide haben ganz oben ein Gipfelkreuz. - Beide sind mühsam hinaufzusteigen. - Auf beiden weiden viele Kühe. → Lösung: Beide sind mühsam hinaufzusteigen.
-- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe bw-wirkung
 
@@ -258,9 +265,7 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - Nr. 32: Was siehst oder fühlst du durch das Bild genauer? „Die Wiese ist ein Meer aus Blumen.“ - Man sieht genauer, wie hoch alles wächst. - Man sieht genauer, wie nass alles ist. - Man sieht genauer, wie endlos weit es blüht. - Man sieht genauer, wie bald schon alles verwelkt. → Lösung: Man sieht genauer, wie endlos weit es blüht.
   - Nr. 33: Was siehst oder fühlst du durch das Bild genauer? „Die Laterne ist ein Wächter an der Ecke.“ - Man sieht genauer, wie still sie wacht. - Man sieht genauer, wie alt sie ist. - Man sieht genauer, wie dünn sie ist. - Man sieht genauer, wie schief sie an der Ecke steht. → Lösung: Man sieht genauer, wie still sie wacht.
   - Nr. 34: Was siehst oder fühlst du durch das Bild genauer? „Die Wolke ist ein Kissen am Himmel.“ - Man sieht genauer, wie weich sie aussieht. - Man sieht genauer, wie dunkel sie wird. - Man sieht genauer, wie rasch sie zieht. - Man sieht genauer, wie hoch oben sie dahinfliegt. → Lösung: Man sieht genauer, wie weich sie aussieht.
-  - Nr. 35: Was siehst oder fühlst du durch das Bild genauer? „Die Suppe ist flüssiges Feuer.“ - Man spürt genauer, wie süß sie ist. - Man spürt genauer, wie salzig sie ist. - Man spürt genauer, wie dick sie ist. - Man spürt genauer, wie heiß sie ist. → Lösung: Man spürt genauer, wie heiß sie ist.
-  - Nr. 36: Was siehst oder fühlst du durch das Bild genauer? „Die Klasse ist ein Bienenstock.“ - Man hört genauer, wie lange alle danach schweigen. - Man hört genauer, wie schön alle singen. - Man hört genauer, wie leise alle flüstern. - Man hört genauer, wie alle durcheinander summen. → Lösung: Man hört genauer, wie alle durcheinander summen.
-- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe bw-zuordnen
 
@@ -281,64 +286,51 @@ Zum Schluss findest du die Bilder wieder selbst, mit zwei Bildern in vier Versen
   - F3: Vergleich und Metapher verwechselt.
 - Link zu Nummer n: `../?bw-finden=n&via=tutor#bw-finden`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Lehrerin lacht über den Witz, 2. Lea ist größer als ihr Bruder, 3. Die Straße ist am Morgen ein Spiegel, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 3: „Spiegel“, Metapher - 4: „wie ein Bär“, Vergleich
-  - Nr. 2: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Mein Turm ist höher als deiner, 2. Der Himmel ist heute ein blaues Zelt, 3. Oma singt leise ein Schlaflied, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 2: „blaues Zelt“, Metapher - 4: „wie ein Bär“, Vergleich
-  - Nr. 3: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Lehrerin lacht über den Witz, 2. Der Roboter steht da wie eine Säule, 3. Im Zimmer brennt ein Feuerwerk der Farben, 4. Der Himmel ist heute ein blaues Zelt. → Lösung: - 2: „wie eine Säule“, Vergleich - 3: „Feuerwerk“, Metapher - 4: „blaues Zelt“, Metapher
-  - Nr. 4: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Ball ist rot und neu, 2. Der Himmel ist heute ein blaues Zelt, 3. Mein Fahrrad ist schneller als der Wind, 4. Im Zimmer brennt ein Feuerwerk der Farben. → Lösung: - 2: „blaues Zelt“, Metapher - 3: „als der Wind“, Vergleich - 4: „Feuerwerk“, Metapher
-  - Nr. 5: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Oma singt leise ein Schlaflied, 3. Der Himmel ist heute ein blaues Zelt, 4. Mein Fahrrad ist schneller als der Wind. → Lösung: - 1: „wie eine Säule“, Vergleich - 3: „blaues Zelt“, Metapher - 4: „als der Wind“, Vergleich
-  - Nr. 6: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Oma singt leise ein Schlaflied, 2. Im Zimmer brennt ein Feuerwerk der Farben, 3. Die Straße ist am Morgen ein Spiegel, 4. Mein Fahrrad ist schneller als der Wind. → Lösung: - 2: „Feuerwerk“, Metapher - 3: „Spiegel“, Metapher - 4: „als der Wind“, Vergleich
-  - Nr. 7: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Straße ist am Morgen ein Spiegel, 2. Mein Fahrrad ist schneller als der Wind, 3. Die Katze trinkt ihre Milch, 4. Der Himmel ist heute ein blaues Zelt. → Lösung: - 1: „Spiegel“, Metapher - 2: „als der Wind“, Vergleich - 4: „blaues Zelt“, Metapher
-  - Nr. 8: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Straße ist am Morgen ein Spiegel, 2. Oma singt leise ein Schlaflied, 3. Mein Fahrrad ist schneller als der Wind, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 1: „Spiegel“, Metapher - 3: „als der Wind“, Vergleich - 4: „wie ein Bär“, Vergleich
-  - Nr. 9: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Im Zimmer brennt ein Feuerwerk der Farben, 2. Der Roboter steht da wie eine Säule, 3. Die Straße ist am Morgen ein Spiegel, 4. Die Katze schläft auf dem Sofa. → Lösung: - 1: „Feuerwerk“, Metapher - 2: „wie eine Säule“, Vergleich - 3: „Spiegel“, Metapher
-  - Nr. 10: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Der Hund bellt laut im Hof, 3. Die Waschmaschine brummt wie ein Bär, 4. Die Katze trinkt ihre Milch. → Lösung: - 1: „blaues Zelt“, Metapher - 3: „wie ein Bär“, Vergleich
-  - Nr. 11: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Mein Turm ist höher als deiner, 2. Mein Fahrrad ist schneller als der Wind, 3. Die Straße ist am Morgen ein Spiegel, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 2: „als der Wind“, Vergleich - 3: „Spiegel“, Metapher - 4: „wie ein Bär“, Vergleich
-  - Nr. 12: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine brummt wie ein Bär, 2. Der Ball ist rot und neu, 3. Die Straße ist am Morgen ein Spiegel, 4. Der Himmel ist heute ein blaues Zelt. → Lösung: - 1: „wie ein Bär“, Vergleich - 3: „Spiegel“, Metapher - 4: „blaues Zelt“, Metapher
-  - Nr. 13: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Straße ist am Morgen ein Spiegel, 2. Wie heißt dein neuer Hund? 3. Im Zimmer brennt ein Feuerwerk der Farben, 4. Die Katze trinkt ihre Milch. → Lösung: - 1: „Spiegel“, Metapher - 3: „Feuerwerk“, Metapher
-  - Nr. 14: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Im Zimmer brennt ein Feuerwerk der Farben, 2. Die Straße ist am Morgen ein Spiegel, 3. Der Roboter steht da wie eine Säule, 4. Wie heißt dein neuer Hund? → Lösung: - 1: „Feuerwerk“, Metapher - 2: „Spiegel“, Metapher - 3: „wie eine Säule“, Vergleich
-  - Nr. 15: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine brummt wie ein Bär, 2. Die Straße ist am Morgen ein Spiegel, 3. Die Katze schläft auf dem Sofa, 4. Mein Fahrrad ist schneller als der Wind. → Lösung: - 1: „wie ein Bär“, Vergleich - 2: „Spiegel“, Metapher - 4: „als der Wind“, Vergleich
-  - Nr. 16: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine brummt wie ein Bär, 2. Mein Fahrrad ist schneller als der Wind, 3. Im Zimmer brennt ein Feuerwerk der Farben, 4. Wie man Waffeln backt, weiß ich. → Lösung: - 1: „wie ein Bär“, Vergleich - 2: „als der Wind“, Vergleich - 3: „Feuerwerk“, Metapher
-  - Nr. 17: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Die Straße ist am Morgen ein Spiegel, 3. Wie spät ist es schon? 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 1: „wie eine Säule“, Vergleich - 2: „Spiegel“, Metapher - 4: „wie ein Bär“, Vergleich
-  - Nr. 18: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Wie spät ist es schon? 2. Der Roboter steht da wie eine Säule, 3. Die Lehrerin lacht über den Witz, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 2: „wie eine Säule“, Vergleich - 4: „wie ein Bär“, Vergleich
-  - Nr. 19: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Straße ist am Morgen ein Spiegel, 2. Der Himmel ist heute ein blaues Zelt, 3. Mein Fahrrad ist schneller als der Wind, 4. Die Lehrerin lacht über den Witz. → Lösung: - 1: „Spiegel“, Metapher - 2: „blaues Zelt“, Metapher - 3: „als der Wind“, Vergleich
-  - Nr. 20: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Die Waschmaschine brummt wie ein Bär, 3. Mein Fahrrad ist schneller als der Wind, 4. Wie heißt dein neuer Hund? → Lösung: - 1: „blaues Zelt“, Metapher - 2: „wie ein Bär“, Vergleich - 3: „als der Wind“, Vergleich
-  - Nr. 21: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Die Straße ist am Morgen ein Spiegel, 3. Mein Turm ist höher als deiner, 4. Mein Fahrrad ist schneller als der Wind. → Lösung: - 1: „wie eine Säule“, Vergleich - 2: „Spiegel“, Metapher - 4: „als der Wind“, Vergleich
-  - Nr. 22: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Lea ist größer als ihr Bruder, 2. Mein Fahrrad ist schneller als der Wind, 3. Die Straße ist am Morgen ein Spiegel, 4. Der Himmel ist heute ein blaues Zelt. → Lösung: - 2: „als der Wind“, Vergleich - 3: „Spiegel“, Metapher - 4: „blaues Zelt“, Metapher
-  - Nr. 23: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine brummt wie ein Bär, 2. Die Straße ist am Morgen ein Spiegel, 3. Der Roboter steht da wie eine Säule, 4. Am Abend regnet es stark. → Lösung: - 1: „wie ein Bär“, Vergleich - 2: „Spiegel“, Metapher - 3: „wie eine Säule“, Vergleich
-  - Nr. 24: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine brummt wie ein Bär, 2. Lea ist größer als ihr Bruder, 3. Der Ball ist rot und neu, 4. Der Himmel ist heute ein blaues Zelt. → Lösung: - 1: „wie ein Bär“, Vergleich - 4: „blaues Zelt“, Metapher
-  - Nr. 25: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Mein Fahrrad ist schneller als der Wind, 2. Wie heißt dein neuer Hund? 3. Die Waschmaschine brummt wie ein Bär, 4. Die Katze trinkt ihre Milch. → Lösung: - 1: „als der Wind“, Vergleich - 3: „wie ein Bär“, Vergleich
-  - Nr. 26: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Im Zimmer brennt ein Feuerwerk der Farben, 2. Die Straße ist am Morgen ein Spiegel, 3. Mein Vater kocht eine Suppe, 4. Mein Fahrrad ist schneller als der Wind. → Lösung: - 1: „Feuerwerk“, Metapher - 2: „Spiegel“, Metapher - 4: „als der Wind“, Vergleich
-  - Nr. 27: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine brummt wie ein Bär, 2. Der Roboter steht da wie eine Säule, 3. Mein Fahrrad ist schneller als der Wind, 4. Die Katze schläft auf dem Sofa. → Lösung: - 1: „wie ein Bär“, Vergleich - 2: „wie eine Säule“, Vergleich - 3: „als der Wind“, Vergleich
-  - Nr. 28: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Mein Turm ist höher als deiner, 3. Die Waschmaschine brummt wie ein Bär, 4. Im Zimmer brennt ein Feuerwerk der Farben. → Lösung: - 1: „blaues Zelt“, Metapher - 3: „wie ein Bär“, Vergleich - 4: „Feuerwerk“, Metapher
-  - Nr. 29: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Katze schläft auf dem Sofa, 2. Im Zimmer brennt ein Feuerwerk der Farben, 3. Lea ist größer als ihr Bruder, 4. Die Straße ist am Morgen ein Spiegel. → Lösung: - 2: „Feuerwerk“, Metapher - 4: „Spiegel“, Metapher
-  - Nr. 30: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Straße ist am Morgen ein Spiegel, 2. Der Ball ist rot und neu, 3. Mein Fahrrad ist schneller als der Wind, 4. Oma singt leise ein Schlaflied. → Lösung: - 1: „Spiegel“, Metapher - 3: „als der Wind“, Vergleich
-  - Nr. 31: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Mein Fahrrad ist schneller als der Wind, 2. Im Zimmer brennt ein Feuerwerk der Farben, 3. Am Abend regnet es stark, 4. Der Roboter steht da wie eine Säule. → Lösung: - 1: „als der Wind“, Vergleich - 2: „Feuerwerk“, Metapher - 4: „wie eine Säule“, Vergleich
-  - Nr. 32: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Die Straße ist am Morgen ein Spiegel, 3. Die Waschmaschine brummt wie ein Bär, 4. Der Hund bellt laut im Hof. → Lösung: - 1: „blaues Zelt“, Metapher - 2: „Spiegel“, Metapher - 3: „wie ein Bär“, Vergleich
-  - Nr. 33: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Der Roboter steht da wie eine Säule, 3. Am Abend regnet es stark, 4. Mein Fahrrad ist schneller als der Wind. → Lösung: - 1: „blaues Zelt“, Metapher - 2: „wie eine Säule“, Vergleich - 4: „als der Wind“, Vergleich
-  - Nr. 34: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Mein Fahrrad ist schneller als der Wind, 2. Lea ist größer als ihr Bruder, 3. Die Katze trinkt ihre Milch, 4. Der Himmel ist heute ein blaues Zelt. → Lösung: - 1: „als der Wind“, Vergleich - 4: „blaues Zelt“, Metapher
-  - Nr. 35: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild. 1. Die Katze schläft auf dem Sofa, 2. Im Zimmer brennt ein Feuerwerk der Farben, 3. Die Waschmaschine brummt wie ein Bär, 4. Die Lehrerin lacht über den Witz. → Lösung: - 2: „Feuerwerk“, Metapher - 3: „wie ein Bär“, Vergleich
-- Hier stehen die Nummern 1 bis 35 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 1: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Katze trinkt ihre Milch, 2. Lea ist größer als ihr Bruder, 3. Der Roboter steht da wie eine Säule, 4. Der Bus schnauft wie ein altes Pferd. → Lösung: - 3: „wie eine Säule“, Vergleich - 4: „wie ein altes Pferd“, Vergleich
+  - Nr. 2: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Hund bellt laut im Hof, 2. Der Nebel ist heute eine graue Wand, 3. Wie heißt dein neuer Hund? 4. Im Zimmer brennt ein Feuerwerk der Farben. → Lösung: - 2: „graue Wand“, Metapher - 4: „Feuerwerk“, Metapher
+  - Nr. 3: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Lea ist größer als ihr Bruder, 2. Die Lehrerin lacht über den Witz, 3. Mein Fahrrad ist schneller als der Wind, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 3: „als der Wind“, Vergleich - 4: „wie ein Bär“, Vergleich
+  - Nr. 4: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Nebel ist heute eine graue Wand, 2. Die Katze schläft auf dem Sofa, 3. Wie man Waffeln backt, weiß ich, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 1: „graue Wand“, Metapher - 4: „wie ein Bär“, Vergleich
+  - Nr. 5: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Straße ist am Morgen ein Spiegel, 2. Im Zimmer brennt ein Feuerwerk der Farben, 3. Mein Fahrrad ist schneller als der Wind, 4. Ich mache es so wie immer. → Lösung: - 1: „Spiegel“, Metapher - 2: „Feuerwerk“, Metapher - 3: „als der Wind“, Vergleich
+  - Nr. 6: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine brummt wie ein Bär, 2. Mein Fahrrad ist schneller als der Wind, 3. Wie heißt dein neuer Hund? 4. Die Straße ist am Morgen ein Spiegel. → Lösung: - 1: „wie ein Bär“, Vergleich - 2: „als der Wind“, Vergleich - 4: „Spiegel“, Metapher
+  - Nr. 7: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Oma singt leise ein Schlaflied, 3. Im Zimmer brennt ein Feuerwerk der Farben, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 1: „wie eine Säule“, Vergleich - 3: „Feuerwerk“, Metapher - 4: „wie ein Bär“, Vergleich
+  - Nr. 8: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Wie man Waffeln backt, weiß ich, 2. Der Roboter steht da wie eine Säule, 3. Die Stadt ist nachts ein Lichtermeer, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 2: „wie eine Säule“, Vergleich - 3: „Lichtermeer“, Metapher - 4: „wie ein Bär“, Vergleich
+  - Nr. 9: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Nebel ist heute eine graue Wand, 2. Der Bus schnauft wie ein altes Pferd, 3. Oma singt leise ein Schlaflied, 4. Der Fluss glänzt wie ein Silberband. → Lösung: - 1: „graue Wand“, Metapher - 2: „wie ein altes Pferd“, Vergleich - 4: „wie ein Silberband“, Vergleich
+  - Nr. 10: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Der Roboter steht da wie eine Säule, 3. Der Nebel ist heute eine graue Wand, 4. Lea ist größer als ihr Bruder. → Lösung: - 1: „blaues Zelt“, Metapher - 2: „wie eine Säule“, Vergleich - 3: „graue Wand“, Metapher
+  - Nr. 11: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Zug fährt um acht Uhr ab, 2. Die Waschmaschine brummt wie ein Bär, 3. Der Himmel ist heute ein blaues Zelt, 4. Der Ball ist rot und neu. → Lösung: - 2: „wie ein Bär“, Vergleich - 3: „blaues Zelt“, Metapher
+  - Nr. 12: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Der Fluss glänzt wie ein Silberband, 3. Die Straße ist am Morgen ein Spiegel, 4. Ich mache es so wie immer. → Lösung: - 1: „wie eine Säule“, Vergleich - 2: „wie ein Silberband“, Vergleich - 3: „Spiegel“, Metapher
+  - Nr. 13: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Im Zimmer brennt ein Feuerwerk der Farben, 2. Am Abend regnet es stark, 3. Die Stadt ist nachts ein Lichtermeer, 4. Mein Turm ist höher als deiner. → Lösung: - 1: „Feuerwerk“, Metapher - 3: „Lichtermeer“, Metapher
+  - Nr. 14: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Mein Fahrrad ist schneller als der Wind, 2. Ich mache es so wie immer, 3. Die Straße ist am Morgen ein Spiegel, 4. Die Lehrerin lacht über den Witz. → Lösung: - 1: „als der Wind“, Vergleich - 3: „Spiegel“, Metapher
+  - Nr. 15: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Nebel ist heute eine graue Wand, 2. Mein Turm ist höher als deiner, 3. Die Straße ist am Morgen ein Spiegel, 4. Die Katze trinkt ihre Milch. → Lösung: - 1: „graue Wand“, Metapher - 3: „Spiegel“, Metapher
+  - Nr. 16: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Der Hund bellt laut im Hof, 3. Die Waschmaschine brummt wie ein Bär, 4. Die Straße ist am Morgen ein Spiegel. → Lösung: - 1: „wie eine Säule“, Vergleich - 3: „wie ein Bär“, Vergleich - 4: „Spiegel“, Metapher
+  - Nr. 17: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Der Bus schnauft wie ein altes Pferd, 3. Die Katze trinkt ihre Milch, 4. Die Stadt ist nachts ein Lichtermeer. → Lösung: - 1: „blaues Zelt“, Metapher - 2: „wie ein altes Pferd“, Vergleich - 4: „Lichtermeer“, Metapher
+  - Nr. 18: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Bus schnauft wie ein altes Pferd, 2. Der Zug fährt um acht Uhr ab, 3. Die Stadt ist nachts ein Lichtermeer, 4. Im Zimmer brennt ein Feuerwerk der Farben. → Lösung: - 1: „wie ein altes Pferd“, Vergleich - 3: „Lichtermeer“, Metapher - 4: „Feuerwerk“, Metapher
+  - Nr. 19: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Lehrerin lacht über den Witz, 2. Die Stadt ist nachts ein Lichtermeer, 3. Der Fluss glänzt wie ein Silberband, 4. Wie heißt dein neuer Hund? → Lösung: - 2: „Lichtermeer“, Metapher - 3: „wie ein Silberband“, Vergleich
+  - Nr. 20: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Fluss glänzt wie ein Silberband, 2. Der Hund bellt laut im Hof, 3. Die Straße ist am Morgen ein Spiegel, 4. Der Zug fährt um acht Uhr ab. → Lösung: - 1: „wie ein Silberband“, Vergleich - 3: „Spiegel“, Metapher
+  - Nr. 21: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Am Abend regnet es stark, 3. Der Bus schnauft wie ein altes Pferd, 4. Der Nebel ist heute eine graue Wand. → Lösung: - 1: „wie eine Säule“, Vergleich - 3: „wie ein altes Pferd“, Vergleich - 4: „graue Wand“, Metapher
+  - Nr. 22: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Nebel ist heute eine graue Wand, 2. Der Bus schnauft wie ein altes Pferd, 3. Oma singt leise ein Schlaflied, 4. Die Katze trinkt ihre Milch. → Lösung: - 1: „graue Wand“, Metapher - 2: „wie ein altes Pferd“, Vergleich
+  - Nr. 23: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Oma singt leise ein Schlaflied, 2. Mein Fahrrad ist schneller als der Wind, 3. Der Himmel ist heute ein blaues Zelt, 4. Mein Turm ist höher als deiner. → Lösung: - 2: „als der Wind“, Vergleich - 3: „blaues Zelt“, Metapher
+  - Nr. 24: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Lea ist größer als ihr Bruder, 2. Der Fluss glänzt wie ein Silberband, 3. Der Nebel ist heute eine graue Wand, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 2: „wie ein Silberband“, Vergleich - 3: „graue Wand“, Metapher - 4: „wie ein Bär“, Vergleich
+  - Nr. 25: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Wie heißt dein neuer Hund? 2. Die Waschmaschine brummt wie ein Bär, 3. Mein Turm ist höher als deiner, 4. Der Fluss glänzt wie ein Silberband. → Lösung: - 2: „wie ein Bär“, Vergleich - 4: „wie ein Silberband“, Vergleich
+  - Nr. 26: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine brummt wie ein Bär, 2. Mein Vater kocht eine Suppe, 3. Der Roboter steht da wie eine Säule, 4. Die Straße ist am Morgen ein Spiegel. → Lösung: - 1: „wie ein Bär“, Vergleich - 3: „wie eine Säule“, Vergleich - 4: „Spiegel“, Metapher
+  - Nr. 27: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Die Katze trinkt ihre Milch, 3. Der Bus schnauft wie ein altes Pferd, 4. Mein Fahrrad ist schneller als der Wind. → Lösung: - 1: „blaues Zelt“, Metapher - 3: „wie ein altes Pferd“, Vergleich - 4: „als der Wind“, Vergleich
+  - Nr. 28: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Himmel ist heute ein blaues Zelt, 2. Mein Turm ist höher als deiner, 3. Der Fluss glänzt wie ein Silberband, 4. Wie heißt dein neuer Hund? → Lösung: - 1: „blaues Zelt“, Metapher - 3: „wie ein Silberband“, Vergleich
+  - Nr. 29: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Die Waschmaschine brummt wie ein Bär, 2. Lea ist größer als ihr Bruder, 3. Die Katze trinkt ihre Milch, 4. Der Bus schnauft wie ein altes Pferd. → Lösung: - 1: „wie ein Bär“, Vergleich - 4: „wie ein altes Pferd“, Vergleich
+  - Nr. 30: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Der Bus schnauft wie ein altes Pferd, 3. Der Fluss glänzt wie ein Silberband, 4. Ich mache es so wie immer. → Lösung: - 1: „wie eine Säule“, Vergleich - 2: „wie ein altes Pferd“, Vergleich - 3: „wie ein Silberband“, Vergleich
+  - Nr. 31: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Der Nebel ist heute eine graue Wand, 3. Der Hund bellt laut im Hof, 4. Im Zimmer brennt ein Feuerwerk der Farben. → Lösung: - 1: „wie eine Säule“, Vergleich - 2: „graue Wand“, Metapher - 4: „Feuerwerk“, Metapher
+  - Nr. 32: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Nebel ist heute eine graue Wand, 2. Der Roboter steht da wie eine Säule, 3. Ich mache es so wie immer, 4. Die Waschmaschine brummt wie ein Bär. → Lösung: - 1: „graue Wand“, Metapher - 2: „wie eine Säule“, Vergleich - 4: „wie ein Bär“, Vergleich
+  - Nr. 33: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Wie spät ist es schon? 2. Die Straße ist am Morgen ein Spiegel, 3. Die Stadt ist nachts ein Lichtermeer, 4. Der Roboter steht da wie eine Säule. → Lösung: - 2: „Spiegel“, Metapher - 3: „Lichtermeer“, Metapher - 4: „wie eine Säule“, Vergleich
+  - Nr. 34: Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild. 1. Der Roboter steht da wie eine Säule, 2. Mein Fahrrad ist schneller als der Wind, 3. Die Waschmaschine brummt wie ein Bär, 4. Wie spät ist es schon? → Lösung: - 1: „wie eine Säule“, Vergleich - 2: „als der Wind“, Vergleich - 3: „wie ein Bär“, Vergleich
+- Hier stehen die Nummern 1 bis 34 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe bw-eigene
+### Aufgabe bw-mail
 
-- Aufgabe: Schreib zu etwas in deinem Zimmer einen Vergleich und eine Metapher. Schreib dazu in einem Satz, was man dadurch genauer sieht oder fühlt.
+- Aufgabe: Du schreibst deiner Oma über die neue Schule. Dir gefällt es dort: In der Pause ist viel los, und du hast schon Freunde gefunden. Zwei Sätze stehen zur Wahl: A: „Unser Pausenhof ist ein Jahrmarkt.“\ B: „Unser Pausenhof ist eine Baustelle.“ Schreib Oma zwei bis vier Sätze: Welcher Satz passt zu deiner Stimmung, und warum der andere nicht? Schreib dann einen eigenen Vergleich für dein neues Klassenzimmer, das du gemütlich findest.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Mein Vergleich hat „wie“, „als ob“ oder „als“. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
-  - P2 (Inhalt) Meine Metapher hat kein Vergleichswort. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
-  - P3 (Inhalt) Ich nenne, was die beiden gemeinsam haben. Quelle: [/bilder/bilder-wirken/#regel](../../../bilder/bilder-wirken/#regel)
-  - P4 (Inhalt) Ich sage, was man dadurch genauer sieht oder fühlt. Quelle: [/bilder/bilder-wirken/#regel](../../../bilder/bilder-wirken/#regel)
-- Musterantwort: Zum Beispiel: **Vergleich:** Meine Lampe leuchtet wie eine kleine Sonne. **Metapher:** Meine Lampe ist eine kleine Sonne auf dem Schreibtisch. Beide leuchten warm und hell. So spürt man, wie gemütlich das Licht ist.
+  - P1 (Inhalt) Ich wähle A: Jahrmarkt und Hof haben gemeinsam, dass viele Leute da sind, es laut ist und Spaß macht. Quelle: [/bilder/bilder-wirken/#regel](../../../bilder/bilder-wirken/#regel)
+  - P2 (Inhalt) B passt nicht: Bei einer Baustelle denkt Oma an Lärm, Dreck und Unfertiges, nicht an Freude und Freunde. Quelle: [/bilder/bilder-wirken/#regel](../../../bilder/bilder-wirken/#regel)
+  - P3 (Inhalt) Mein Vergleich für das Klassenzimmer hat ein Vergleichswort und nennt etwas, das gemütlich ist. Quelle: [/bilder/vergleich-metapher/#regel](../../../bilder/vergleich-metapher/#regel)
+  - P4 (Inhalt) Ich sage, was Zimmer und Bild gemeinsam haben, zum Beispiel warm, weich oder sicher. Quelle: [/bilder/bilder-wirken/#regel](../../../bilder/bilder-wirken/#regel)
+- Musterantwort: Liebe Oma, unser Pausenhof ist ein Jahrmarkt: Überall sind Leute, es wird gerufen und gelacht. Eine Baustelle wäre falsch, da denkt man an Krach und Dreck. Unser Klassenzimmer ist gemütlich wie dein Sofa, denn dort fühle ich mich wohl und sicher.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#bw-eigene](../?via=tutor#bw-eigene)
-
-### Aufgabe bw-deuten
-
-- Aufgabe: In „Mondnacht“ heißt es von der Seele: „Flog durch die stillen Lande, / Als flöge sie nach Haus.“ Beschreibe das Bild in drei Schritten: Was wird verglichen? Was haben beide gemeinsam? Was fühlt man dadurch?
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich nenne beide Seiten: die Seele und etwas, das heimfliegt. Quelle: [/bilder/bilder-wirken/#regel](../../../bilder/bilder-wirken/#regel)
-  - P2 (Inhalt) Ich sage, was sie gemeinsam haben. Quelle: [/bilder/bilder-wirken/#regel](../../../bilder/bilder-wirken/#regel)
-  - P3 (Inhalt) Ich sage, was man dadurch fühlt, nicht nur, dass es schön ist. Quelle: [/bilder/bilder-wirken/#regel](../../../bilder/bilder-wirken/#regel)
-- Musterantwort: Zum Beispiel: Verglichen wird das Gefühl der Seele mit einem Flug nach Hause, etwa wie bei einem Vogel. Beide sind leicht und wissen, wohin sie wollen. Man fühlt sich dadurch ruhig und geborgen, als käme man endlich an.
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#bw-deuten](../?via=tutor#bw-deuten)
+- Link: [../?via=tutor#bw-mail](../?via=tutor#bw-mail)

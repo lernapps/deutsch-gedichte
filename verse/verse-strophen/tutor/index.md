@@ -43,10 +43,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Verse und Strophen eines Gedichts zählen, auch wenn Sätze anders verlaufen als die Zeilen.
 
-### Satz oder Vers?
+Gedichte sehen anders aus als Geschichten: Sie stehen in kurzen Zeilen. Wenn ihr in der Klasse ein Gedicht übt und
+jemand fragt „Ab wo liest du?“, hilft „ab da, wo er aufsteht“ wenig. „Zweite Strophe, dritter Vers“ findet jeder
+sofort. Dafür musst du wissen, was man da zählt.
 
-Nach dieser Seite kannst du die Verse und Strophen eines Gedichts zählen. Was ein Vers ist, findest du an diesem
-kleinen Gedicht heraus.
+### Ein Satz, zwei Zeilen
 
 > Die Ente watschelt heute,  
 > weil es regnet, durch das Gras.
@@ -57,13 +58,16 @@ kleinen Gedicht heraus.
 
 ### Vers und Strophe
 
+Die Zeilen mit der Ente sind ein einziger Satz, und doch sind es zwei Zeilen. Ein Gedicht hat nämlich zwei Ordnungen
+zugleich: Sätze, die mit einem Punkt, Frage- oder Ausrufezeichen enden, und Zeilen, die beim Schreiben bewusst
+umbrochen werden. Die Zeilen heißen Verse. Deshalb kann ein Satz über zwei Verse laufen, und in einem Vers können
+zwei Sätze stehen. Folgt auf einige Verse eine Leerzeile, ist eine Strophe zu Ende.
+
+**Merke: Zähle Zeilen, nicht Sätze.**
+
 - **Vers**: Eine Zeile eines Gedichts.
 
-- **Strophe**: Ein Block aus Versen, durch eine Leerzeile vom nächsten getrennt.
-
-**Merke: Zähle Zeilen, nicht Sätze**
-
-Ein Satz kann über zwei Verse laufen. In einem Vers können auch zwei Sätze stehen. Gezählt werden immer die Zeilen.
+- **Strophe**: Eine Gruppe von Versen, durch eine Leerzeile von der nächsten getrennt.
 
 ### Ein Gedicht im Raster
 
@@ -88,7 +92,9 @@ Zum Schluss stehen auch zwei Sätze in einem Vers.
 
 - Aufgabe `vs-zaehlen-3` (unten)
 
-- Aufgabe `vs-eigene` (unten)
+### Ben zählt nach
+
+- Aufgabe `vs-ben` (unten)
 
 ### Aufgabe vs-probe
 
@@ -165,8 +171,7 @@ Zum Schluss stehen auch zwei Sätze in einem Vers.
   - Nr. 37: Zähle die Verse und die Strophen. „Das Auto hat eine Panne.“ „Ein Specht klopft an die Tanne.“ „Das Bad ist eine Wonne.“ „Der Spatz sitzt auf der Tonne.“ „Die Fahne weht vom Turm.“ „Im Apfel wohnt ein Wurm.“ „Die Oma kocht den Tee.“ „Am Waldrand grast ein Reh.“ „Die Torte ist ganz rund.“ „Im Körbchen liegt der Hund.“ „Das kleine Mädchen lacht.“ „Die Suppe ist gemacht.“ → Lösung: Verse: 12, Strophen: 3
   - Nr. 38: Zähle die Verse und die Strophen. „Die Wanne ist voll Schaum.“ „Der Dackel bellt im Traum.“ „Das Kind sitzt in der Wanne.“ „Das Auto hat eine Panne.“ „Am Waldrand grast ein Reh.“ „Die Oma kocht den Tee.“ „Das Baby öffnet den Mund.“ „Die Torte ist ganz rund.“ „Der Junge sucht den Schuh.“ „Die Tür fällt leise zu.“ → Lösung: Verse: 10, Strophen: 3
   - Nr. 39: Zähle die Verse und die Strophen. „Im Apfel wohnt ein Wurm.“ „Die Fahne weht vom Turm.“ „Der Schwan schwimmt auf dem See.“ „Am Waldrand grast ein Reh.“ „Der Spatz sitzt auf der Tonne.“ „Die Katze döst in der Sonne.“ → Lösung: Verse: 6, Strophen: 3
-  - Nr. 40: Zähle die Verse und die Strophen. „Am Zaun steht eine Kuh.“ „Die Tür fällt leise zu.“ „Die Köchin kocht den Reis.“ „Die Kinder stehn im Kreis.“ „Das Baby öffnet den Mund.“ „Die Torte ist ganz rund.“ → Lösung: Verse: 6, Strophen: 2
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vs-zaehlen-2
 
@@ -217,8 +222,7 @@ Zum Schluss stehen auch zwei Sätze in einem Vers.
   - Nr. 36: Zähle die Verse und die Strophen. „Wir spielen heute im Garten.“ „Das Rennen will gleich starten.“ „Im Schrank steht eine Dose.“ „Die Schraube sitzt ganz lose.“ „Der Kater will am Abend“ „noch einmal aus dem Haus.“ „Die Amsel singt im Baum.“ „Der Dackel bellt im Traum.“ „Der Torwart hält den Ball.“ „Das Fohlen schläft im Stall.“ → Lösung: Verse: 10, Strophen: 3
   - Nr. 37: Zähle die Verse und die Strophen. „Die Kinder stehn im Kreis.“ „Die Köchin kocht den Reis.“ „Die Fahne weht vom Turm.“ „Die Lampe in der Küche“ „brennt still die halbe Nacht.“ „Im Apfel wohnt ein Wurm.“ „Der Spatz sitzt auf der Tonne.“ „Die Katze döst in der Sonne.“ „Ein Specht klopft an die Tanne.“ „Der Tee ist in der Kanne.“ „Die Tante kommt zu Besuch.“ „Die Ente watschelt heute“ „ganz langsam durch das Gras.“ → Lösung: Verse: 13, Strophen: 4
   - Nr. 38: Zähle die Verse und die Strophen. „Das Rennen will gleich starten.“ „Die Kinder spielen Karten.“ „Der Torwart hält den Ball.“ „Das Fohlen schläft im Stall.“ „Die Lampe in der Küche“ „brennt still die halbe Nacht.“ „Die Köchin kocht den Reis.“ „Die Kinder stehn im Kreis.“ „Der Kobold kriegt den Koller.“ „Das Fest wird immer toller.“ „Am Zaun steht eine Kuh.“ „Die Oma will jetzt Ruh.“ „Der Kater will am Abend“ „noch einmal aus dem Haus.“ → Lösung: Verse: 14, Strophen: 4
-  - Nr. 39: Zähle die Verse und die Strophen. „Das Brot ist heute frisch.“ „Der Vater deckt den Tisch.“ „Wir sehen, wie der Regen“ „auf unsre Dächer fällt.“ „Die Tür fällt leise zu.“ „Am Zaun steht eine Kuh.“ „Das Fest wird immer toller.“ → Lösung: Verse: 7, Strophen: 3
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vs-zaehlen-3
 
@@ -269,17 +273,16 @@ Zum Schluss stehen auch zwei Sätze in einem Vers.
   - Nr. 36: Zähle die Verse und die Strophen. „Der Igel rollt sich leise“ „im dicken Laub zusammen.“ „Es regnet. Niemand geht.“ „Mein Drachen fliegt so weit,“ „dass ich ihn kaum noch seh.“ „Die Uhr tickt. Sonst ist Ruh.“ „Der Hund will nun hinaus.“ → Lösung: Verse: 7, Strophen: 3
   - Nr. 37: Zähle die Verse und die Strophen. „Der Kater will am Abend“ „noch einmal aus dem Haus.“ „Wo bist du? Ruf doch mal.“ „Die Ente watschelt heute“ „ganz langsam durch das Gras.“ „Der Tee ist in der Kanne.“ „Ein Specht klopft an die Tanne.“ „Komm her! Die Suppe dampft.“ „Der Dackel bellt im Traum.“ „Die Wanne ist voll Schaum.“ „Mein Drachen fliegt so weit,“ „dass ich ihn kaum noch seh.“ „Im Keller piepst die Maus.“ „Der Hund will nun hinaus.“ → Lösung: Verse: 14, Strophen: 4
   - Nr. 38: Zähle die Verse und die Strophen. „Wir sehen, wie der Regen“ „auf unsre Dächer fällt.“ „Wo bist du? Ruf doch mal.“ „Die Lampe in der Küche“ „brennt still die halbe Nacht.“ „Es regnet. Niemand geht.“ „Das kleine Mädchen lacht.“ „Die Uhr schlägt leise acht.“ „Im Teich schwimmt ein Fisch.“ „Der Igel rollt sich leise“ „im dicken Laub zusammen.“ „Das Brot ist heute frisch.“ → Lösung: Verse: 12, Strophen: 4
-  - Nr. 39: Zähle die Verse und die Strophen. „Der Kater will am Abend“ „noch einmal aus dem Haus.“ „Die Uhr tickt. Sonst ist Ruh.“ „Die Köchin kocht den Reis.“ „Der Igel rollt sich leise“ „im dicken Laub zusammen.“ „Mein Freund schleckt ein Eis.“ „Der Hahn kräht. Alles schläft.“ „Der Uhu ruft bei Nacht.“ „Die Uhr schlägt leise acht.“ „Wir sehen, wie der Regen“ „auf unsre Dächer fällt.“ „Das Kind sitzt in der Wanne.“ „Das Auto hat eine Panne.“ → Lösung: Verse: 14, Strophen: 4
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe vs-eigene
+### Aufgabe vs-ben
 
-- Aufgabe: Schreib zwei Strophen mit je zwei Versen. In einer Strophe soll ein Satz über beide Verse laufen.
+- Aufgabe: Ben aus deiner Klasse will sein Gedicht an die Gedichtwand hängen und dazuschreiben, wie es gebaut ist. Er schreibt dir: „Ich glaube, es hat 4 Verse, weil es 4 Sätze sind, und 1 Strophe, weil alles von meinem Drachen handelt. Stimmt das?“ Er fliegt. Der Wind\ zieht mich ganz quer\ durch unsern Park. Auf einmal reißt\ die dünne Schnur.\ Der Drachen hängt\ im Apfelbaum. Antworte Ben in drei bis fünf Sätzen. Zeig ihm an einer Stelle seines Gedichts, warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe zwei Strophen, mit einer Leerzeile dazwischen. Quelle: [/verse/verse-strophen/#regel](../../../verse/verse-strophen/#regel)
-  - P2 (Inhalt) Jede Strophe hat genau zwei Zeilen. Quelle: [/verse/verse-strophen/#regel](../../../verse/verse-strophen/#regel)
-  - P3 (Inhalt) Ein Satz läuft über zwei Verse. Quelle: [/verse/verse-strophen/#regel](../../../verse/verse-strophen/#regel)
-- Musterantwort: Zum Beispiel: Am Morgen kräht der Hahn so laut, dass niemand weiterschläft. Ich suche meinen Schuh. Die Katze schläft darin.
+  - P1 (Inhalt) Ich habe Ben geschrieben: Es sind 7 Verse, weil jede Zeile ein Vers ist, egal wie viele Sätze es sind. Quelle: [/verse/verse-strophen/#regel](../../../verse/verse-strophen/#regel)
+  - P2 (Inhalt) Es sind 2 Strophen, weil nach „durch unsern Park.“ eine Leerzeile steht. Dass alles vom Drachen handelt, ändert daran nichts. Quelle: [/verse/verse-strophen/#regel](../../../verse/verse-strophen/#regel)
+  - P3 (Inhalt) Ich habe eine Stelle gezeigt, an der Satz und Vers nicht zusammenfallen, zum Beispiel „Auf einmal reißt / die dünne Schnur.“: ein Satz, zwei Verse. Quelle: [/verse/verse-strophen/#regel](../../../verse/verse-strophen/#regel)
+- Musterantwort: Hallo Ben, es sind 7 Verse, nicht 4, denn jede Zeile ist ein Vers. „Auf einmal reißt die dünne Schnur.“ ist zum Beispiel nur ein Satz, steht aber in zwei Zeilen. Und es sind 2 Strophen: Nach „durch unsern Park.“ kommt eine Leerzeile, auch wenn es weiter um den Drachen geht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#vs-eigene](../?via=tutor#vs-eigene)
+- Link: [../?via=tutor#vs-ben](../?via=tutor#vs-ben)
