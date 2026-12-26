@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -33,6 +33,7 @@ Kinder wissen auf jeder Seite, wozu sie Vers, Reim und sprachliche Bilder lernen
 
 - Branch `ueberarbeitung` statt `increment/…`: Auftrag des Orchestrators.
 - Umbau nach Nachtrag 7 (Teile A und B); Generatoren, Lesegedichte, Daten und Quellen bleiben.
+- Auf den Personifikationsseiten ein Satz: Die Personifikation ist eine besondere Art der Metapher (Orchestrator).
 - Checkpoints beantwortet der Orchestrator; nach dem Ja zum Plan kein weiterer Zwischenstopp.
 
 ## Notes
@@ -65,8 +66,9 @@ Kinder wissen auf jeder Seite, wozu sie Vers, Reim und sprachliche Bilder lernen
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja zu Recherche und Plan. Die Festlegung „tut ein Ding, was nur Menschen tun → Personifikation“ ist richtig. Sag auf der Seite auch in einem Satz, dass die Personifikation eine besondere Art der Metapher ist. Mit dem Bauen wartest du auf mein „Weiter“.
 
 ### Answers
 
