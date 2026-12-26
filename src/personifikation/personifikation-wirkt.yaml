@@ -189,11 +189,11 @@ blocks:
       - type: open-task
         id: pw-grusel
         task: |
-          Für die Lesenacht schreibt Jan den Anfang einer Gruselgeschichte. Er fragt dich: „Es soll richtig unheimlich sein.
+          Für die Lesenacht schreibt dein Freund Jan den Anfang einer Gruselgeschichte. Er fragt dich: „Es soll richtig unheimlich sein.
           Passt alles?“
 
-          (1) Der Nebel kroch in den Hof. (2) Die alte Tür ächzte. (3) Die Lampe über dem Eingang zwinkerte fröhlich. (4) Der
-          Wind rüttelte an den Läden.
+          (1) Die alten Bäume tuschelten im Dunkeln. (2) Die alte Tür ächzte. (3) Die Lampe über dem Eingang zwinkerte fröhlich. (4) Der
+          Wind heulte vor Wut.
 
           Schreib Jan: Welcher Satz stört die Stimmung und warum? Wie wirkt einer der anderen Sätze? Schreib den störenden Satz
           neu, ohne „wie“.
@@ -202,7 +202,7 @@ blocks:
               Satz 3 stört: Wer fröhlich zwinkert, hat gute Laune. Das wirkt freundlich, nicht unheimlich.
             source: /personifikation/personifikation-wirkt/#regel
           - text: |-
-              Bei einem anderen Satz nenne ich das Tun und das Gefühl, zum Beispiel: Wer kriecht, schleicht sich heimlich an.
+              Bei einem anderen Satz nenne ich das Tun und das Gefühl, zum Beispiel: Wer tuschelt, hat etwas zu verbergen.
             source: /personifikation/personifikation-wirkt/#regel
           - text: |-
               In meinem neuen Satz tut die Lampe etwas Menschliches, das Angst oder Spannung macht.
@@ -212,4 +212,4 @@ blocks:
             source: /personifikation/personifikation-finden/#regel
         solution: |
           Jan, Satz 3 passt nicht: Wer fröhlich zwinkert, meint es nett, da gruselt sich niemand. Satz 1 ist gut, denn wer
-          kriecht, schleicht sich heimlich an. Schreib lieber: „Die Lampe über dem Eingang zitterte und hielt den Atem an.“
+          tuschelt, hat etwas zu verbergen. Schreib lieber: „Die Lampe über dem Eingang zitterte vor Angst.“

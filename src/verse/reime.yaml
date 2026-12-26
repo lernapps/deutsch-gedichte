@@ -48,7 +48,7 @@ blocks:
           **Merke: Sprich beide Wörter laut und vergleiche ab dem betonten Selbstlaut.**
       - type: definition
         term: reiner Reim
-        explanation: Zwei Wörter klingen ab dem betonten Selbstlaut gleich.
+        explanation: Zwei Wörter klingen ab dem betonten Selbstlaut (Vokal) gleich.
   - type: section
     id: beispiel
     title: Zwei Ameisen
@@ -85,7 +85,7 @@ blocks:
           - text: Altona
             correct: false
             info: „Altona“ steht mitten im Vers und endet auf a.
-        explanation: "Der Reim sitzt am Versende, und es zählt der Klang, nicht die Schrift. Ein Paar schummelt übrigens: „Ameisen“ betont man vorne, nur die Enden klingen wie „reisen“."
+        explanation: "Der Reim sitzt am Versende, und es zählt der Klang, nicht die Schrift. „Ameisen“ und „reisen“ sind übrigens kein reiner Reim: „Ameisen“ betont man vorne, nur die Enden klingen gleich."
   - type: section
     id: uebung
     title: Reime hören
@@ -258,7 +258,7 @@ blocks:
       - type: open-task
         id: re-lia
         task: |
-          Lia hat ein Gedicht zu Opas Geburtstag geschrieben und fragt dich: „Reimt sich alles? Opa hört so genau hin!“
+          Deine Freundin Lia hat ein Gedicht zu Opas Geburtstag geschrieben und fragt dich: „Reimt sich alles? Opa hört so genau hin!“
 
           Lieber Opa, du bist schlau,\
           du kennst hier jeden Strauch.\

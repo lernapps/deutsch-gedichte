@@ -33,7 +33,11 @@
     "sacheFalsch": ["ein Vogel", "ein Flugzeug", "der Mond"],
     "gemeinsam": "Beide sehen weich und bauschig aus.",
     "falsch":
-      ["Beide liegen gern auf dem alten Sofa.", "Beide ziehen langsam am Himmel.", "Beide sind fast immer ganz weiß."],
+      [
+        "Beide liegen gern auf dem alten Sofa.",
+        "Beide ziehen langsam am Himmel.",
+        "Beide kann man nachts gut ausschütteln.",
+      ],
     "wirkung": "Man sieht genauer, wie weich sie aussieht.",
     "wirkungFalsch":
       [
@@ -335,7 +339,7 @@
     "sache": "ihre Augen",
     "sacheFalsch": ["ihre Zähne", "ihre Ohrringe", "ihre Knöpfe"],
     "gemeinsam": "Beide leuchten und funkeln.",
-    "falsch": ["Beide stehen am Himmel.", "Beide sind nachts weit weg.", "Beide sind ziemlich rund."],
+    "falsch": ["Beide stehen am Himmel.", "Beide sind nachts weit weg.", "Beide fallen manchmal zu."],
     "wirkung": "Man sieht genauer, wie froh sie strahlen.",
     "wirkungFalsch":
       [

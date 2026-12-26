@@ -44,7 +44,7 @@
   }
 - {
     "id": "bild.aufgabe",
-    "text": "Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Nicht jeder Vers hat ein Bild.",
+    "text": "Finde die sprachlichen Bilder. Tippe in einem Vers das erste und das letzte Wort des Bildes an und wähle das Etikett. Die Sache, über die das Bild etwas sagt, darf mit markiert sein. Nicht jeder Vers hat ein Bild.",
   }
 - { "id": "bild.vergleich", "text": "Vergleich" }
 - { "id": "bild.metapher", "text": "Metapher" }
@@ -94,7 +94,7 @@
   }
 - {
     "id": "art.falschPerso",
-    "text": "{grund} Probe: Steht ein Vergleichswort da? Steht ein Bild an der Stelle der Sache? Tut ein Ding etwas, das nur Menschen tun?",
+    "text": "{grund} Probe: Steht ein Vergleichswort da? Steht ein Bild an der Stelle der Sache? Tut dabei etwas, das kein Mensch ist, was nur Menschen tun, heißt das Bild Personifikation und nicht bloß Metapher.",
   }
 - { "id": "gemeinsam.aufgabe", "text": "Was haben die beiden in diesem Bild gemeinsam?" }
 - { "id": "gemeinsam.falsch", "text": "Prüfe beide Seiten: Gilt „{wahl}“ für die Sache und auch für das Bild?" }
@@ -160,4 +160,3 @@
     "text": "Das ist ein Vergleich, aber mit einem anderen Bild. Behalte das Bild der Metapher.",
   }
 - { "id": "teilen.strophe", "text": "Hier endet auch die Strophe. Tippe nach „{wort}“ noch einmal." }
-- { "id": "bild.zuWeit", "text": "In Vers {nr} hast du zu viel markiert. Nimm nur die Wörter, die zum Bild gehören." }

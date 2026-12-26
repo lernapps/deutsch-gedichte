@@ -43,7 +43,7 @@ blocks:
           - text: Vier Verse, der erste reimt mit dem letzten
             correct: false
             info: Zähle die Verse noch einmal.
-        explanation: Die Form ist dreimal Paarreim, also aabbcc.
+        explanation: Die Form ist dreimal Paarreim, also aabbcc, auch wenn beim ersten Paar nur die Enden klingen.
   - type: section
     id: regel
     title: Form behalten, Inhalt neu
@@ -56,7 +56,7 @@ blocks:
           Australien reisen.“ wird zum Beispiel „Zwei Kinder aus der Stadt am Rhein, / die wollten einmal Forscher sein.“
           Reimen sich die Nachbarn nicht mehr, hast du die Form verlassen.
 
-          **Merke: Die Form bleibt, die Wörter und die Geschichte sind deine.**
+          **Merke: Die Form bleibt, die Wörter und die Geschichte sind deine. Ein eigenes sprachliches Bild darf dazukommen.**
       - type: definition
         term: Parallelgedicht
         explanation: Ein eigenes Gedicht in der Form eines Vorbilds.
@@ -66,7 +66,7 @@ blocks:
     blocks:
       - type: single-choice
         id: pg-weiter
-        text: "Ein neues Gedicht beginnt: „Zwei Kinder aus der Stadt am Rhein, die wollten einmal Forscher sein.“ Welche zwei Verse gehen so weiter wie das Vorbild?"
+        text: "Ein neues Gedicht beginnt: „Zwei Kinder aus der Stadt am Rhein, die wollten einmal Forscher sein.“ Das Vorbild „Die Ameisen“ geht so: Aufbruch, Problem unterwegs, Aufgeben, immer in Paarreimen. Welche zwei Verse gehen so weiter?"
         options:
           - text: "Schon bald, da waren beide dort / und blieben lange an dem Ort."
             correct: false
@@ -80,7 +80,7 @@ blocks:
         explanation: Die Form besteht aus Paarreimen und aus den Schritten Aufbruch, Problem unterwegs, Aufgeben.
       - type: single-choice
         id: pg-ende
-        text: "Die neuen Forscher sind im Wald, und ihnen ist kalt. Welche zwei Verse passen als Schluss zum Vorbild?"
+        text: "Angenommen, die zwei Kinder sind bis in den Wald gekommen und frieren dort. Welche zwei Verse passen als Schluss zum Vorbild?"
         options:
           - text: "Da kehrten sie beim Abendschein / noch um und ließen alles Forschen sein."
             correct: true
@@ -129,7 +129,7 @@ blocks:
               - { nr: 3, name: Schreiben, frage: "Wie fülle ich das Raster?" }
               - { nr: 4, name: Überarbeiten, frage: "Was muss ich noch ändern?" }
           checkliste:
-            - Stimmt die Form des Musters (Versanzahl, Wortzahl oder Reimform)?
+            - Stimmt die Form (Versanzahl, Länge der Verse, Reime)?
             - Gibt es ein Bild?
             - Passt die Überschrift?
         nojs: "Der Schreibfahrplan: Ziel und Adressat, Plan, Schreiben, Überarbeiten."
@@ -154,12 +154,12 @@ blocks:
       - type: open-task
         id: pg-radtour
         task: |
-          Mira schreibt dir: „Ich will unsere Radtour als Gedicht wie ‚Die Ameisen‘ in die Klassenzeitung bringen. Hilfst du?“
+          Mira aus deiner Klasse schreibt dir: „Ich will unsere Radtour als Gedicht wie ‚Die Ameisen‘ in die Klassenzeitung bringen. Hilfst du?“
 
           Miras Notiz: „Ben und ich, Sonntagfrüh los, wir wollten bis zum See. Hinter dem Dorf kam Regen, meine Kette sprang ab.
           Wir sind umgekehrt. Zu Hause gab es Waffeln.“
 
-          Schreib das Gedicht mit Überschrift.
+          Schreib das Gedicht mit Überschrift und bau ein sprachliches Bild ein.
         points:
           - text: |-
               Aus Miras Notiz: Zwei brechen zum See auf, unterwegs kommen Regen oder die kaputte Kette, am Ende kehren sie um.
@@ -180,5 +180,5 @@ blocks:
           sie radelten durch Gras und Klee.\
           Da sprang die Kette ab, o Schreck,\
           sie standen mitten tief im Dreck.\
-          Sie kehrten um, so nass wie Fische,\
-          und saßen bald am Küchentische.
+          Sie kehrten um, nass wie zwei Fische,\
+          und aßen Waffeln froh am Tische.

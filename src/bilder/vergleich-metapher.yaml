@@ -80,7 +80,7 @@ blocks:
         id: vm-mond
         text: „Und meine Seele spannte weit ihre Flügel aus.“ Welches Bild steckt darin?
         options:
-          - text: Ein Vergleich, denn die Seele ist in diesem Vers wie ein kleiner Vogel.
+          - text: Ein Vergleich, denn die Seele ist in diesen Versen wie ein kleiner Vogel.
             correct: false
             info: Im Satz steht kein „wie“. Der Vogel wird nicht einmal genannt.
           - text: Kein Bild, denn auch eine Seele hat Flügel, die sie ausbreiten kann.
@@ -211,16 +211,16 @@ blocks:
       - type: open-task
         id: vm-ela
         task: |
-          Ela schreibt für die Schülerzeitung und bittet dich: „Ich will nur die Sätze behalten, die ein Bild malen. Welche sind
+          Deine Freundin Ela schreibt für die Schülerzeitung und bittet dich: „Ich will nur die Sätze behalten, die ein Bild malen. Welche sind
           das?“
 
-          (1) Die Turnhalle war ein Bienenstock. (2) Der Kuchen ging schneller weg als letztes Jahr. (3) Herr Kaya tanzte wie ein
+          (1) Die Turnhalle war ein Taubenschlag. (2) Der Kuchen ging schneller weg als letztes Jahr. (3) Herr Brandt tanzte wie ein
           Pinguin. (4) Und wie voll es war!
 
           Antworte Ela zu jedem der vier Sätze: Bild oder nicht, welche Art, und woran du es siehst.
         points:
           - text: |-
-              Satz 1 ist eine Metapher: Die Turnhalle wird ohne „wie“ zum Bienenstock, weil dort viele durcheinanderschwirren.
+              Satz 1 ist eine Metapher: Die Turnhalle wird ohne „wie“ zum Taubenschlag, weil dort ständig viele kommen und gehen.
             source: /bilder/vergleich-metapher/#regel
           - text: |-
               Satz 3 ist ein Vergleich: „wie“ stellt den tanzenden Herrn Kaya neben einen Pinguin.
@@ -232,6 +232,6 @@ blocks:
               Satz 4 malt kein Bild: Das „wie“ sagt nur, dass es sehr voll war, nichts aus einem anderen Bereich kommt dazu.
             source: /bilder/vergleich-metapher/#regel
         solution: |
-          Ela, behalte Satz 1 und 3. Satz 1 ist eine Metapher: Die Halle ist ein Bienenstock, ohne „wie“, weil alle
-          durcheinanderschwirren. Satz 3 ist ein Vergleich mit „wie“. Satz 2 vergleicht nur dieses Jahr mit dem letzten, und in
+          Ela, behalte Satz 1 und 3. Satz 1 ist eine Metapher: Die Halle ist ein Taubenschlag, ohne „wie“, weil ständig
+          alle kommen und gehen. Satz 3 ist ein Vergleich mit „wie“. Satz 2 vergleicht nur dieses Jahr mit dem letzten, und in
           Satz 4 bedeutet „wie“ nur „sehr“.

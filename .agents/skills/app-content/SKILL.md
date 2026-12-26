@@ -77,7 +77,7 @@ Vergleich; die Überschneidung („als hätt’ der Himmel die Erde geküsst“)
 - Hinweise, Einleitungen und Aufgabentexte nennen keine Lösung und keinen Begriff, den erst eine spätere Seite einführt.
 - Feste Fragen wechseln die Art: `ordering` (Verse ordnen: `reime`, `strophen-bauen`), `matching` (Metapher und
   Bedeutung: `bilder-wirken`), `multiple-choice` (Deutung mit Begründung: `personifikation-wirkt`).
-- Markieren hat Grenzen: `GedichtRaster` bild bis drei Wörter davor und eines danach; K-16 `share` 0.5 bei einem
+- Markieren hat Grenzen: `GedichtRaster` bild nimmt jede Stelle, die `kern` enthält; K-16 `share` 0.5 bei einem
   Wort, 0.8 bei einer Wortgruppe. `kern` in `saetze` ist das kleinste Wort, das das Bild macht (ohne Artikel).
 
 ## Figures

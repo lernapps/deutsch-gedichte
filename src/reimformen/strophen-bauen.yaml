@@ -127,7 +127,7 @@ blocks:
       - type: open-task
         id: sb-tom
         task: |
-          Für die Gedichtwand braucht Tom eine Strophe im **umarmenden** Reim. Er schickt dir seinen Entwurf: „Passt das so?“
+          Für die Gedichtwand braucht Tom aus deiner Klasse eine Strophe im **umarmenden** Reim. Er schickt dir seinen Entwurf: „Passt das so?“
 
           Im Winter liegt der Schnee\
           ganz dick auf unserm Dach.\
@@ -144,6 +144,9 @@ blocks:
             source: /reimformen/strophen-bauen/#regel
           - text: |-
               In meiner Strophe reimen sich Vers 1 und 4 rein und Vers 2 und 3 auch, also a b b a.
+            source: /reimformen/strophen-bauen/#regel
+          - text: |-
+              Meine Strophe ergibt auch mit der neuen Reihenfolge Sinn.
             source: /reimformen/strophen-bauen/#regel
         solution: |
           Tom, tausche Vers 3 und 4 und ändere das Wort „satt“: Es reimt sich nicht rein auf „Dach“. So geht es:
