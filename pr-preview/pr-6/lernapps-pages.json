@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "verse/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/epik-lyrik-dramatik"
+    },
+    {
+      "path": "verse/verse-strophen/",
+      "title": "Verse und Strophen",
+      "competencies": [
+        "vers-strophe-reim"
+      ]
+    },
+    {
+      "path": "verse/reime/",
+      "title": "Reime finden",
+      "competencies": [
+        "vers-strophe-reim"
+      ]
+    },
+    {
+      "path": "reimformen/reimformen/",
+      "title": "Paarreim, Kreuzreim, umarmender Reim",
+      "competencies": [
+        "reimformen"
+      ]
+    },
+    {
+      "path": "reimformen/strophen-bauen/",
+      "title": "Strophen bauen",
+      "competencies": [
+        "reimformen"
+      ]
+    },
+    {
+      "path": "bilder/vergleich-metapher/",
+      "title": "Vergleich oder Metapher?",
+      "competencies": [
+        "vergleich-und-metapher"
+      ]
+    },
+    {
+      "path": "bilder/bilder-wirken/",
+      "title": "Was ein Bild zeigt",
+      "competencies": [
+        "vergleich-und-metapher"
+      ]
+    },
+    {
+      "path": "personifikation/personifikation-finden/",
+      "title": "Personifikation finden",
+      "competencies": [
+        "personifikation"
+      ]
+    },
+    {
+      "path": "personifikation/personifikation-wirkt/",
+      "title": "Wie Personifikationen wirken",
+      "competencies": [
+        "personifikation"
+      ]
+    },
+    {
+      "path": "schreiben/elfchen/",
+      "title": "Ein Elfchen",
+      "competencies": [
+        "gedicht-schreiben"
+      ]
+    },
+    {
+      "path": "schreiben/parallelgedicht/",
+      "title": "Ein Parallelgedicht",
+      "competencies": [
+        "gedicht-schreiben"
+      ]
+    }
+  ]
+}
